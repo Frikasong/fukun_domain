@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T23:33:00.025Z",
+  "generatedAt": "2026-11-30T05:22:52.795Z",
   "highlights": {
     "na": [],
     "cn": [],
@@ -1210,11 +1210,51 @@
     ],
     "cn": [
       {
-        "id": "InfoQ China:www.infoq.cn/article/zrubhycrbmtrovzjlpqn",
-        "title": "瞄准“走偏”与“健忘”两道难题：蚂蚁灵波发布两大模型，补齐机器人空间导航能力",
-        "url": "https://www.infoq.cn/article/zRubhYcrBMTrOvzjlPQN?utm_source=rss&utm_medium=article",
+        "id": "InfoQ China:www.infoq.cn/article/xa1eejy3z43wguuwnkdw",
+        "title": "Uno Platform 7.0 押注统一渲染：WebGPU 来了，原生渲染退场",
+        "url": "https://www.infoq.cn/article/xA1EeJY3z43WGUUWNKDW?utm_source=rss&utm_medium=article",
         "source": "InfoQ China",
-        "publishedAt": "2026-11-27T16:15:06.000Z",
+        "publishedAt": "2026-11-30T13:00:00.000Z",
+        "summary": "点击查看原文>",
+        "category": "tools",
+        "region": "cn"
+      },
+      {
+        "id": "InfoQ China:www.infoq.cn/article/b0lgqxtxjwt0pq2etacu",
+        "title": "禁止密码登录也不一定安全？OpenSSH 漏洞已遭实际利用",
+        "url": "https://www.infoq.cn/article/b0LGQxtxjwT0PQ2ETaCu?utm_source=rss&utm_medium=article",
+        "source": "InfoQ China",
+        "publishedAt": "2026-11-30T12:00:00.000Z",
+        "summary": "点击查看原文>",
+        "category": "updates",
+        "region": "cn"
+      },
+      {
+        "id": "InfoQ China:www.infoq.cn/article/p1t4gmo9eic6lz1akswu",
+        "title": "Shopify 推出 Remote Dev，协调 AI 驱动的移动应用开发",
+        "url": "https://www.infoq.cn/article/p1T4GMO9EiC6Lz1AKswu?utm_source=rss&utm_medium=article",
+        "source": "InfoQ China",
+        "publishedAt": "2026-11-30T11:00:00.000Z",
+        "summary": "点击查看原文>",
+        "category": "updates",
+        "region": "cn"
+      },
+      {
+        "id": "InfoQ China:www.infoq.cn/article/muvdzxxz31yqeu027alx",
+        "title": "Arm NSS 助力《无限暖暖》3.0 版本，开启更绚丽生动的移动游戏体验",
+        "url": "https://www.infoq.cn/article/mUVdzXxz31yQeu027alx?utm_source=rss&utm_medium=article",
+        "source": "InfoQ China",
+        "publishedAt": "2026-11-30T10:51:12.000Z",
+        "summary": "点击查看原文>",
+        "category": "updates",
+        "region": "cn"
+      },
+      {
+        "id": "InfoQ China:www.infoq.cn/article/yuzfnzzd8czqqfjagbl6",
+        "title": "从可信身份到可控访问：AI Agent 访问企业资源的身份、权限与审计实践｜AICon北京",
+        "url": "https://www.infoq.cn/article/YUzfNZZD8CZQqfJAGBl6?utm_source=rss&utm_medium=article",
+        "source": "InfoQ China",
+        "publishedAt": "2026-11-30T10:00:00.000Z",
         "summary": "点击查看原文>",
         "category": "updates",
         "region": "cn"
