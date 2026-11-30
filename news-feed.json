@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T05:22:52.795Z",
+  "generatedAt": "2026-11-30T17:54:07.969Z",
   "highlights": {
     "na": [],
     "cn": [],
@@ -7,6 +7,106 @@
   },
   "panels": {
     "na": [
+      {
+        "id": "ABA Journal:www.abajournal.com/news/article/amazon&",
+        "title": "Amazon Web Services rolls out AI agents for lawyers",
+        "url": "https://www.abajournal.com/news/article/amazon&#45;web&#45;services&#45;rolls&#45;out&#45;ai&#45;agents&#45;for&#45;lawyers/?utm_source=feeds&utm_medium=rss&utm_campaign=site_rss_feeds",
+        "source": "ABA Journal",
+        "publishedAt": "2026-11-30T17:14:00.000Z",
+        "summary": "",
+        "category": "updates",
+        "region": "na"
+      },
+      {
+        "id": "ABA Journal:www.abajournal.com/news/article/former&",
+        "title": "Former top prosecutor in St. Louis disbarred by Missouri Supreme Court",
+        "url": "https://www.abajournal.com/news/article/former&#45;prosecutor&#45;disbarred&#45;by&#45;missouri&#45;supreme&#45;court/?utm_source=feeds&utm_medium=rss&utm_campaign=site_rss_feeds",
+        "source": "ABA Journal",
+        "publishedAt": "2026-11-30T16:56:00.000Z",
+        "summary": "",
+        "category": "updates",
+        "region": "na"
+      },
+      {
+        "id": "ABA Journal:www.abajournal.com/news/article/minnesota&",
+        "title": "Man&#8217;s manifesto on killing federal judge gets him 6.5 years in prison",
+        "url": "https://www.abajournal.com/news/article/minnesota&#45;mans&#45;manifesto&#45;on&#45;killing&#45;a&#45;federal&#45;judge&#45;gets&#45;him&#45;6.5&#45;years&#45;in&#45;prison/?utm_source=feeds&utm_medium=rss&utm_campaign=site_rss_feeds",
+        "source": "ABA Journal",
+        "publishedAt": "2026-11-30T16:26:00.000Z",
+        "summary": "",
+        "category": "updates",
+        "region": "na"
+      },
+      {
+        "id": "ABA Journal:www.abajournal.com/news/article/angelina&",
+        "title": "Angelina Jolie, Brad Pitt settle protracted legal fight over sale of French winery",
+        "url": "https://www.abajournal.com/news/article/angelina&#45;jolie&#45;brad&#45;pitt&#45;settle&#45;protracted&#45;legal&#45;fight/?utm_source=feeds&utm_medium=rss&utm_campaign=site_rss_feeds",
+        "source": "ABA Journal",
+        "publishedAt": "2026-11-30T16:01:00.000Z",
+        "summary": "",
+        "category": "updates",
+        "region": "na"
+      },
+      {
+        "id": "ABA Journal:www.abajournal.com/news/article/lawyer&",
+        "title": "Lawyer discipline cases rise in this state",
+        "url": "https://www.abajournal.com/news/article/lawyer&#45;discipline&#45;cases&#45;rise&#45;in&#45;california/?utm_source=feeds&utm_medium=rss&utm_campaign=site_rss_feeds",
+        "source": "ABA Journal",
+        "publishedAt": "2026-11-30T15:47:00.000Z",
+        "summary": "",
+        "category": "updates",
+        "region": "na"
+      },
+      {
+        "id": "ABA Journal:www.abajournal.com/web/article/rolling&",
+        "title": "Rolling With It: Lawyer leverages skills as sushi chef to teach others art of making delicacy, honor Japanese roots",
+        "url": "https://www.abajournal.com/web/article/rolling&#45;with&#45;it/?utm_source=feeds&utm_medium=rss&utm_campaign=site_rss_feeds",
+        "source": "ABA Journal",
+        "publishedAt": "2026-11-30T15:27:00.000Z",
+        "summary": "",
+        "category": "updates",
+        "region": "na"
+      },
+      {
+        "id": "ABA Journal:www.abajournal.com/web/article/labor&",
+        "title": "Labor Showdown: Baseball lockout looms with collective bargaining agreement set to expire",
+        "url": "https://www.abajournal.com/web/article/labor&#45;showdown&#45;baseball&#45;lockout&#45;looms&#45;with&#45;collective&#45;bargarining&#45;agreement&#45;set&#45;to&#45;expire/?utm_source=feeds&utm_medium=rss&utm_campaign=site_rss_feeds",
+        "source": "ABA Journal",
+        "publishedAt": "2026-11-30T15:00:00.000Z",
+        "summary": "",
+        "category": "updates",
+        "region": "na"
+      },
+      {
+        "id": "Artificial Lawyer:www.artificiallawyer.com/2026/11/30/aws-quick-for-legal-thomson-reuters-interview",
+        "title": "AWS Quick for Legal + Thomson Reuters Interview",
+        "url": "https://www.artificiallawyer.com/2026/11/30/aws-quick-for-legal-thomson-reuters-interview/",
+        "source": "Artificial Lawyer",
+        "publishedAt": "2026-11-30T12:07:01.000Z",
+        "summary": "Amazon’s AWS is launching an AI workspace built for specific industries, including legal, via its Quick platform for enterprise, which includes connectors to many legal ...",
+        "category": "tools",
+        "region": "na"
+      },
+      {
+        "id": "Artificial Lawyer:www.artificiallawyer.com/2026/11/30/aws-quick-launches-ai-workspace-for-legal",
+        "title": "AWS Quick Launches AI Workspace for Legal",
+        "url": "https://www.artificiallawyer.com/2026/11/30/aws-quick-launches-ai-workspace-for-legal/",
+        "source": "Artificial Lawyer",
+        "publishedAt": "2026-11-30T11:24:33.000Z",
+        "summary": "Amazon’s AWS is launching an AI workspace built for specific industries, including legal, via its Quick platform for enterprise. This includes some of their own ...",
+        "category": "tools",
+        "region": "na"
+      },
+      {
+        "id": "Artificial Lawyer:www.artificiallawyer.com/2026/11/30/anthropic-high-value-ai-demands-organisational-change",
+        "title": "Anthropic: High-Value AI Demands Organisational Change",
+        "url": "https://www.artificiallawyer.com/2026/11/30/anthropic-high-value-ai-demands-organisational-change/",
+        "source": "Artificial Lawyer",
+        "publishedAt": "2026-11-30T08:04:06.000Z",
+        "summary": "A new study by Anthropic – which included several law firms and inhouse teams – found that ‘high value deployments’ of AI demand organisational change; ...",
+        "category": "updates",
+        "region": "na"
+      },
       {
         "id": "ABA Journal:www.abajournal.com/news/article/in&",
         "title": "In-house lawyers return to BigLaw as firms search for senior talent",
@@ -48,16 +148,6 @@
         "region": "na"
       },
       {
-        "id": "ABA Journal:www.abajournal.com/news/article/chinese&",
-        "title": "Chinese tech giant Huawei convicted of stealing trade secrets",
-        "url": "https://www.abajournal.com/news/article/chinese&#45;tech&#45;giant&#45;huawei&#45;convicted&#45;of&#45;stealing&#45;trade&#45;secrets/?utm_source=feeds&utm_medium=rss&utm_campaign=site_rss_feeds",
-        "source": "ABA Journal",
-        "publishedAt": "2026-11-25T12:06:00.000Z",
-        "summary": "",
-        "category": "updates",
-        "region": "na"
-      },
-      {
         "id": "Artificial Lawyer:www.artificiallawyer.com/2026/11/25/simmons-simmons-launches-lex-ray-legislation-tool",
         "title": "Simmons &#038; Simmons Launches Lex-Ray Legislation Tool",
         "url": "https://www.artificiallawyer.com/2026/11/25/simmons-simmons-launches-lex-ray-legislation-tool/",
@@ -84,56 +174,6 @@
         "source": "Artificial Lawyer",
         "publishedAt": "2026-11-25T07:54:42.000Z",
         "summary": "A new legal AI clinic, Conclusive, has launched to provide fixed price litigation help for SMBs – so far so good. But the key thing ...",
-        "category": "updates",
-        "region": "na"
-      },
-      {
-        "id": "ABA Journal:www.abajournal.com/columns/article/two&",
-        "title": "2 Montgomery County magnet stories raise 1 question about access",
-        "url": "https://www.abajournal.com/columns/article/two&#45;montgomery&#45;county&#45;magnet&#45;stories&#45;raise&#45;one&#45;question&#45;about&#45;access/?utm_source=feeds&utm_medium=rss&utm_campaign=site_rss_feeds",
-        "source": "ABA Journal",
-        "publishedAt": "2026-11-24T19:04:00.000Z",
-        "summary": "",
-        "category": "updates",
-        "region": "na"
-      },
-      {
-        "id": "ABA Journal:www.abajournal.com/news/article/the&",
-        "title": "The Burton Book Review: &#8216;Department of Fate&#8217; by Rachel Maddow",
-        "url": "https://www.abajournal.com/news/article/the&#45;burton&#45;book&#45;review&#45;department&#45;of&#45;fate&#45;by&#45;rachel&#45;maddow/?utm_source=feeds&utm_medium=rss&utm_campaign=site_rss_feeds",
-        "source": "ABA Journal",
-        "publishedAt": "2026-11-24T18:51:00.000Z",
-        "summary": "",
-        "category": "updates",
-        "region": "na"
-      },
-      {
-        "id": "ABA Journal:www.abajournal.com/news/article/washington&",
-        "title": "Judge receives admonishment for offensive comment about Native Americans",
-        "url": "https://www.abajournal.com/news/article/washington&#45;judge&#45;receives&#45;admonishment&#45;for&#45;offensive&#45;native&#45;american&#45;comments/?utm_source=feeds&utm_medium=rss&utm_campaign=site_rss_feeds",
-        "source": "ABA Journal",
-        "publishedAt": "2026-11-24T17:32:00.000Z",
-        "summary": "",
-        "category": "updates",
-        "region": "na"
-      },
-      {
-        "id": "ABA Journal:www.abajournal.com/web/article/supreme&",
-        "title": "Supreme Court considers whether bans on semiautomatic rifles violate Second Amendment",
-        "url": "https://www.abajournal.com/web/article/supreme&#45;court&#45;considers&#45;whether&#45;bans&#45;on&#45;semiautomatic&#45;rifles&#45;violate&#45;2nd&#45;amendment/?utm_source=feeds&utm_medium=rss&utm_campaign=site_rss_feeds",
-        "source": "ABA Journal",
-        "publishedAt": "2026-11-24T17:12:00.000Z",
-        "summary": "",
-        "category": "updates",
-        "region": "na"
-      },
-      {
-        "id": "ABA Journal:www.abajournal.com/news/article/ethics&",
-        "title": "Ethics case against judge dismissed after he retires",
-        "url": "https://www.abajournal.com/news/article/ethics&#45;case&#45;against&#45;florida&#45;judge&#45;dismissed&#45;after&#45;he&#45;retires/?utm_source=feeds&utm_medium=rss&utm_campaign=site_rss_feeds",
-        "source": "ABA Journal",
-        "publishedAt": "2026-11-24T16:16:00.000Z",
-        "summary": "",
         "category": "updates",
         "region": "na"
       },
@@ -174,26 +214,6 @@
         "source": "Artificial Lawyer",
         "publishedAt": "2026-11-24T07:42:08.000Z",
         "summary": "By Peter Duffy, CEO, TITANS. For years, legal tech adoption was measured in licences and logins. GenAI added prompts and tokens. This data shows who ...",
-        "category": "updates",
-        "region": "na"
-      },
-      {
-        "id": "Artificial Lawyer:www.artificiallawyer.com/2026/11/23/is-going-ai-native-incompatible-with-big-law",
-        "title": "Is Going AI Native Incompatible with Big Law?",
-        "url": "https://www.artificiallawyer.com/2026/11/23/is-going-ai-native-incompatible-with-big-law/",
-        "source": "Artificial Lawyer",
-        "publishedAt": "2026-11-23T08:54:55.000Z",
-        "summary": "Major law firms are embracing legal AI tools at scale, yet where that use gets very deep the goal is often a spinout, or a ...",
-        "category": "updates",
-        "region": "na"
-      },
-      {
-        "id": "Artificial Lawyer:www.artificiallawyer.com/2026/11/23/right-about-the-law-wrong-for-the-company",
-        "title": "Right About the Law, Wrong for the Company",
-        "url": "https://www.artificiallawyer.com/2026/11/23/right-about-the-law-wrong-for-the-company/",
-        "source": "Artificial Lawyer",
-        "publishedAt": "2026-11-23T07:46:25.000Z",
-        "summary": "By Robb Hern, General Manager, Corporate Legal, LexisNexis. With businesses moving incredibly fast in the age of AI, many questions landing on in-house legal desks ...",
         "category": "updates",
         "region": "na"
       },
@@ -244,16 +264,6 @@
         "source": "LawSites",
         "publishedAt": "2026-11-18T14:53:20.000Z",
         "summary": "Law firms are moving past the “buy everything” phase of AI adoption and starting to ask how the technology maps to their strategy and brand, says Heath Harris, vice president of applied AI and enterprise transformation a",
-        "category": "updates",
-        "region": "na"
-      },
-      {
-        "id": "Artificial Lawyer:www.artificiallawyer.com/2026/11/18/how-a-matter-is-staffed-decides-ais-commercial-value",
-        "title": "How a Matter Is Staffed Decides AI’s Commercial Value",
-        "url": "https://www.artificiallawyer.com/2026/11/18/how-a-matter-is-staffed-decides-ais-commercial-value/",
-        "source": "Artificial Lawyer",
-        "publishedAt": "2026-11-18T11:54:35.000Z",
-        "summary": "By Alex Tring, BigHand. Law firms are investing heavily in AI, paying more for their lawyers, and being asked by the companies that hire them ...",
         "category": "updates",
         "region": "na"
       },
@@ -1196,55 +1206,25 @@
         "summary": "Learn how Cursor uses GPT-5.",
         "category": "updates",
         "region": "na"
-      },
-      {
-        "id": "OpenAI News:openai.com/index/color-health",
-        "title": "Using GPT-4o reasoning to transform cancer care",
-        "url": "https://openai.com/index/color-health",
-        "source": "OpenAI News",
-        "publishedAt": "2024-06-17T04:15:00.000Z",
-        "summary": "Color Health is working with OpenAI to pioneer a new way of accelerating cancer patients’ access to treatment. Their new Cancer Copilot application uses GPT-4o to identify missing diagnostics and create tailored workup p",
-        "category": "tools",
-        "region": "na"
       }
     ],
     "cn": [
       {
-        "id": "InfoQ China:www.infoq.cn/article/xa1eejy3z43wguuwnkdw",
-        "title": "Uno Platform 7.0 押注统一渲染：WebGPU 来了，原生渲染退场",
-        "url": "https://www.infoq.cn/article/xA1EeJY3z43WGUUWNKDW?utm_source=rss&utm_medium=article",
+        "id": "InfoQ China:www.infoq.cn/article/l28zwjrlfelam0fskxph",
+        "title": "被中国网友扒出“偷数据”，7.7 万星开源AI编程神器创始人当场破防：今晚就闭源！",
+        "url": "https://www.infoq.cn/article/l28ZwJrLFELAm0fsKxpH?utm_source=rss&utm_medium=article",
         "source": "InfoQ China",
-        "publishedAt": "2026-11-30T13:00:00.000Z",
-        "summary": "点击查看原文>",
-        "category": "tools",
-        "region": "cn"
-      },
-      {
-        "id": "InfoQ China:www.infoq.cn/article/b0lgqxtxjwt0pq2etacu",
-        "title": "禁止密码登录也不一定安全？OpenSSH 漏洞已遭实际利用",
-        "url": "https://www.infoq.cn/article/b0LGQxtxjwT0PQ2ETaCu?utm_source=rss&utm_medium=article",
-        "source": "InfoQ China",
-        "publishedAt": "2026-11-30T12:00:00.000Z",
+        "publishedAt": "2026-11-30T15:18:38.000Z",
         "summary": "点击查看原文>",
         "category": "updates",
         "region": "cn"
       },
       {
-        "id": "InfoQ China:www.infoq.cn/article/p1t4gmo9eic6lz1akswu",
-        "title": "Shopify 推出 Remote Dev，协调 AI 驱动的移动应用开发",
-        "url": "https://www.infoq.cn/article/p1T4GMO9EiC6Lz1AKswu?utm_source=rss&utm_medium=article",
+        "id": "InfoQ China:www.infoq.cn/article/xaz0jdcxjeyadocu2ahf",
+        "title": "让 AI Agent 学会数据可视化：15 条设计规则与实战经验 ｜ 技术实践",
+        "url": "https://www.infoq.cn/article/Xaz0JDCXJEyAdoCu2ahF?utm_source=rss&utm_medium=article",
         "source": "InfoQ China",
-        "publishedAt": "2026-11-30T11:00:00.000Z",
-        "summary": "点击查看原文>",
-        "category": "updates",
-        "region": "cn"
-      },
-      {
-        "id": "InfoQ China:www.infoq.cn/article/muvdzxxz31yqeu027alx",
-        "title": "Arm NSS 助力《无限暖暖》3.0 版本，开启更绚丽生动的移动游戏体验",
-        "url": "https://www.infoq.cn/article/mUVdzXxz31yQeu027alx?utm_source=rss&utm_medium=article",
-        "source": "InfoQ China",
-        "publishedAt": "2026-11-30T10:51:12.000Z",
+        "publishedAt": "2026-11-30T14:39:25.000Z",
         "summary": "点击查看原文>",
         "category": "updates",
         "region": "cn"
