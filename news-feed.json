@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T09:24:47.741Z",
+  "generatedAt": "2026-12-04T20:07:32.827Z",
   "highlights": {
     "na": [],
     "cn": [],
@@ -7,6 +7,46 @@
   },
   "panels": {
     "na": [
+      {
+        "id": "ABA Journal:www.abajournal.com/news/article/double&",
+        "title": "Double Trouble Dismissed: Tyler Perry sexual assault accusers drop cases",
+        "url": "https://www.abajournal.com/news/article/double&#45;trouble&#45;sexual&#45;assault&#45;cases&#45;against&#45;tyler&#45;perry&#45;dismissed/?utm_source=feeds&utm_medium=rss&utm_campaign=site_rss_feeds",
+        "source": "ABA Journal",
+        "publishedAt": "2026-12-04T16:27:00.000Z",
+        "summary": "",
+        "category": "updates",
+        "region": "na"
+      },
+      {
+        "id": "ABA Journal:www.abajournal.com/news/article/which&",
+        "title": "Which firm is most recommended by clients in US market?",
+        "url": "https://www.abajournal.com/news/article/which&#45;firm&#45;is&#45;most&#45;recommended&#45;by&#45;clients&#45;in&#45;the&#45;u.s&#45;market/?utm_source=feeds&utm_medium=rss&utm_campaign=site_rss_feeds",
+        "source": "ABA Journal",
+        "publishedAt": "2026-12-04T16:10:00.000Z",
+        "summary": "",
+        "category": "updates",
+        "region": "na"
+      },
+      {
+        "id": "ABA Journal:www.abajournal.com/news/article/prison&",
+        "title": "Lawyer who stole from client, moved to Greece gets prison sentence",
+        "url": "https://www.abajournal.com/news/article/prison&#45;sentence&#45;for&#45;lawyer&#45;who&#45;stole&#45;from&#45;client&#45;and&#45;moved&#45;to&#45;greece/?utm_source=feeds&utm_medium=rss&utm_campaign=site_rss_feeds",
+        "source": "ABA Journal",
+        "publishedAt": "2026-12-04T15:47:00.000Z",
+        "summary": "",
+        "category": "updates",
+        "region": "na"
+      },
+      {
+        "id": "ABA Journal:www.abajournal.com/news/article/fired&",
+        "title": "Fired Yale law librarian sues university, claiming racial discrimination",
+        "url": "https://www.abajournal.com/news/article/fired&#45;yale&#45;law&#45;librarian&#45;sues&#45;university&#45;claiming&#45;racial&#45;discrimination/?utm_source=feeds&utm_medium=rss&utm_campaign=site_rss_feeds",
+        "source": "ABA Journal",
+        "publishedAt": "2026-12-04T15:29:00.000Z",
+        "summary": "",
+        "category": "updates",
+        "region": "na"
+      },
       {
         "id": "Artificial Lawyer:www.artificiallawyer.com/2026/12/04/thomson-1-1-llm-simpson-does-ai-netdocuments",
         "title": "Thomson 1.1 LLM, Simpson Does AI, Netdocuments +",
@@ -78,16 +118,6 @@
         "region": "na"
       },
       {
-        "id": "ABA Journal:www.abajournal.com/web/article/florida&",
-        "title": "Florida Bar takes aim at agentic AI in new proposed guidelines",
-        "url": "https://www.abajournal.com/web/article/florida&#45;bar&#45;takes&#45;aim&#45;at&#45;agentic&#45;ai&#45;in&#45;new&#45;proposed&#45;guidelines/?utm_source=feeds&utm_medium=rss&utm_campaign=site_rss_feeds",
-        "source": "ABA Journal",
-        "publishedAt": "2026-12-03T15:32:00.000Z",
-        "summary": "",
-        "category": "updates",
-        "region": "na"
-      },
-      {
         "id": "LawSites:www.lawnext.com/2026/12/nitro-releases-no-code-desktop-app-for-automating-document-workflows-along-with-mcp-for-copilot.html",
         "title": "Nitro Releases No-Code Desktop App for Automating Document Workflows, Along with MCP for Copilot",
         "url": "https://www.lawnext.com/2026/12/nitro-releases-no-code-desktop-app-for-automating-document-workflows-along-with-mcp-for-copilot.html",
@@ -128,42 +158,12 @@
         "region": "na"
       },
       {
-        "id": "ABA Journal:www.abajournal.com/news/article/accessing&",
-        "title": "Accessing the Model Rules during the ABA website outage",
-        "url": "https://www.abajournal.com/news/article/accessing&#45;the&#45;model&#45;rules&#45;during&#45;the&#45;aba&#45;website&#45;outage/?utm_source=feeds&utm_medium=rss&utm_campaign=site_rss_feeds",
-        "source": "ABA Journal",
-        "publishedAt": "2026-12-02T23:00:00.000Z",
-        "summary": "",
-        "category": "updates",
-        "region": "na"
-      },
-      {
-        "id": "ABA Journal:www.abajournal.com/news/article/kentucky&",
-        "title": "Law school offers law prof spring class as investigative report comes out",
-        "url": "https://www.abajournal.com/news/article/kentucky&#45;law&#45;offers&#45;professor&#45;spring&#45;class&#45;as&#45;investigative&#45;report&#45;comes&#45;out/?utm_source=feeds&utm_medium=rss&utm_campaign=site_rss_feeds",
-        "source": "ABA Journal",
-        "publishedAt": "2026-12-02T19:23:00.000Z",
-        "summary": "",
-        "category": "articles",
-        "region": "na"
-      },
-      {
         "id": "LawSites:www.lawnext.com/2026/12/spellbook-unveils-new-brand-identity-positions-itself-as-infrastructure-for-contracts.html",
         "title": "Spellbook Unveils New Brand Identity, Positions Itself as &#8216;Infrastructure for Contracts&#8217;",
         "url": "https://www.lawnext.com/2026/12/spellbook-unveils-new-brand-identity-positions-itself-as-infrastructure-for-contracts.html",
         "source": "LawSites",
         "publishedAt": "2026-12-02T19:03:25.000Z",
         "summary": "The contract AI company Spellbook yesterday launched a new brand identity built around the tagline, &#8220;Contract AI that drives business impact,&#8221; along with a refreshed website. &#8220;This is not just a visual ",
-        "category": "updates",
-        "region": "na"
-      },
-      {
-        "id": "ABA Journal:www.abajournal.com/web/article/interested&",
-        "title": "Interested in law school? How about a trial run?",
-        "url": "https://www.abajournal.com/web/article/interested&#45;in&#45;law&#45;school&#45;how&#45;about&#45;a&#45;trial&#45;run/?utm_source=feeds&utm_medium=rss&utm_campaign=site_rss_feeds",
-        "source": "ABA Journal",
-        "publishedAt": "2026-12-02T18:46:00.000Z",
-        "summary": "",
         "category": "updates",
         "region": "na"
       },
@@ -1210,21 +1210,21 @@
     ],
     "cn": [
       {
-        "id": "InfoQ China:www.infoq.cn/article/w0qrzuhl44d7w774uwlw",
-        "title": "超越OpenRouter，百度盯上AI模型交易：不只比价格，还要给供应商算信用账",
-        "url": "https://www.infoq.cn/article/W0QrZuHl44D7W774UWLw?utm_source=rss&utm_medium=article",
+        "id": "InfoQ China:www.infoq.cn/article/lohzsy8mwjkddf4nxeur",
+        "title": "OpenAI和Anthropic底层架构接近Kimi，后训练全靠30人熬夜打补丁｜前核心研究员万字揭秘",
+        "url": "https://www.infoq.cn/article/lohZSy8mWjkDdF4NXeUr?utm_source=rss&utm_medium=article",
         "source": "InfoQ China",
-        "publishedAt": "2026-12-04T16:16:12.000Z",
+        "publishedAt": "2026-12-04T18:11:03.000Z",
         "summary": "点击查看原文>",
         "category": "updates",
         "region": "cn"
       },
       {
-        "id": "InfoQ China:www.infoq.cn/article/sv3k1cqbpgtwbopfdayl",
-        "title": "从固定编排到自进化蜂群：EvoMap 如何让 Agent 继承经验",
-        "url": "https://www.infoq.cn/article/sv3K1cqbPgtwBoPfdAyL?utm_source=rss&utm_medium=article",
+        "id": "InfoQ China:www.infoq.cn/article/quvj2kgakqtjd2ysweam",
+        "title": "数据治理、AI Agent、系统安全如何协同演进？观测未来大会给出新答案",
+        "url": "https://www.infoq.cn/article/Quvj2kgAkqTjD2ysWeAm?utm_source=rss&utm_medium=article",
         "source": "InfoQ China",
-        "publishedAt": "2026-12-04T15:17:03.000Z",
+        "publishedAt": "2026-12-04T17:21:24.000Z",
         "summary": "点击查看原文>",
         "category": "updates",
         "region": "cn"
@@ -1252,23 +1252,13 @@
     ],
     "cn_en": [
       {
-        "id": "SCMP China Business:www.scmp.com/business/banking-finance/article/3376813/bitcoins-11-plunge-warren-buffetts-legacy-5-figures-investors-are-watching-week",
-        "title": "Bitcoin’s 11% plunge, Warren Buffett’s legacy: 5 figures investors are watching this week",
-        "url": "https://www.scmp.com/business/banking-finance/article/3376813/bitcoins-11-plunge-warren-buffetts-legacy-5-figures-investors-are-watching-week",
+        "id": "SCMP China Business:www.scmp.com/economy/china-economy/article/3376873/first-chinese-court-cites-data-sovereignty-block-multimillion-dollar-us-claim",
+        "title": "In a first, Chinese court cites data sovereignty to block multimillion-dollar US claim",
+        "url": "https://www.scmp.com/economy/china-economy/article/3376873/first-chinese-court-cites-data-sovereignty-block-multimillion-dollar-us-claim",
         "source": "SCMP China Business",
-        "publishedAt": "2026-12-04T07:00:15.000Z",
-        "summary": "After fears of an AI valuation bubble rattled global capital markets in November, this week warnings over AI disruptions to cybersecurity sent bitcoin and other cryptocurrencies tumbling. Here are five figures that captu",
+        "publishedAt": "2026-12-04T12:00:14.000Z",
+        "summary": "In a first publicly reported ruling of its kind, a Chinese court has cited data sovereignty to block the enforcement of a US$70 million American arbitration award, setting a precedent for cross-border tech disputes. Hand",
         "category": "updates",
-        "region": "cn_en"
-      },
-      {
-        "id": "SCMP China Business:www.scmp.com/tech/big-tech/article/3376802/minimax-shares-soar-after-debut-ai-model-built-huawei-alibaba-other-chinese-chips",
-        "title": "MiniMax shares soar after debut of AI model built for Huawei, Alibaba, other Chinese chips",
-        "url": "https://www.scmp.com/tech/big-tech/article/3376802/minimax-shares-soar-after-debut-ai-model-built-huawei-alibaba-other-chinese-chips",
-        "source": "SCMP China Business",
-        "publishedAt": "2026-12-04T04:00:54.000Z",
-        "summary": "Shares of Chinese artificial intelligence firm MiniMax surged as much as 42 per cent on Friday after the debut of its M4 model, which it says offers full compatibility and high efficiency on domestic chips, including Hua",
-        "category": "tools",
         "region": "cn_en"
       },
       {
