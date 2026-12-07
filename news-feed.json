@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T23:46:12.499Z",
+  "generatedAt": "2026-12-07T05:25:32.560Z",
   "highlights": {
     "na": [],
     "cn": [],
@@ -1210,6 +1210,76 @@
     ],
     "cn": [
       {
+        "id": "InfoQ China:www.infoq.cn/article/ymwvaacbzmqtcqu1qfez",
+        "title": "1400 万 Token 上下文怎么训练？谷歌给 MaxText 加了四种并行策略",
+        "url": "https://www.infoq.cn/article/YMwVAaCbZMqtCQU1Qfez?utm_source=rss&utm_medium=article",
+        "source": "InfoQ China",
+        "publishedAt": "2026-12-07T13:00:00.000Z",
+        "summary": "点击查看原文>",
+        "category": "updates",
+        "region": "cn"
+      },
+      {
+        "id": "InfoQ China:www.infoq.cn/article/yeuoluxkgdbjuqgyuhre",
+        "title": "5100枚中本聪时代比特币连夜出逃、八大巨头紧急联署，全网99%加密锁面临大修",
+        "url": "https://www.infoq.cn/article/YEuOLUXkGDBjuqGyuhRE?utm_source=rss&utm_medium=article",
+        "source": "InfoQ China",
+        "publishedAt": "2026-12-07T12:17:20.000Z",
+        "summary": "点击查看原文>",
+        "category": "updates",
+        "region": "cn"
+      },
+      {
+        "id": "InfoQ China:www.infoq.cn/article/tzv3octbhi9edjk65gy0",
+        "title": "那个狂了一辈子的美国天才黑客，向 AI 认输后，转头把梁文锋夸上了天",
+        "url": "https://www.infoq.cn/article/TZV3OCtBHI9eDjk65GY0?utm_source=rss&utm_medium=article",
+        "source": "InfoQ China",
+        "publishedAt": "2026-12-07T12:11:32.000Z",
+        "summary": "点击查看原文>",
+        "category": "updates",
+        "region": "cn"
+      },
+      {
+        "id": "InfoQ China:www.infoq.cn/article/gegepcajkxrhcayanphu",
+        "title": "快了 3 到 10 倍，但“Cursor”没了：马斯克把最受程序员欢迎的名字改成了 Grok Build",
+        "url": "https://www.infoq.cn/article/geGEpCAjKxRhcAyANPhu?utm_source=rss&utm_medium=article",
+        "source": "InfoQ China",
+        "publishedAt": "2026-12-07T12:01:07.000Z",
+        "summary": "点击查看原文>",
+        "category": "updates",
+        "region": "cn"
+      },
+      {
+        "id": "InfoQ China:www.infoq.cn/article/jvtsttauhx5owuehw0fq",
+        "title": "AI 修 CI、AI 批 PR：开发者担心测试被悄悄削弱",
+        "url": "https://www.infoq.cn/article/JvTsTTauhx5oWuehW0fQ?utm_source=rss&utm_medium=article",
+        "source": "InfoQ China",
+        "publishedAt": "2026-12-07T12:00:00.000Z",
+        "summary": "点击查看原文>",
+        "category": "updates",
+        "region": "cn"
+      },
+      {
+        "id": "InfoQ China:www.infoq.cn/video/evrd1aielierebnssanu",
+        "title": "企业自建 AI 应用开发平台，有哪些绕不开的工程问题？",
+        "url": "https://www.infoq.cn/video/Evrd1AiElIereBNsSaNu?utm_source=rss&utm_medium=article",
+        "source": "InfoQ China",
+        "publishedAt": "2026-12-07T11:52:08.000Z",
+        "summary": "点击查看原文>",
+        "category": "updates",
+        "region": "cn"
+      },
+      {
+        "id": "InfoQ China:www.infoq.cn/article/gifvjytamrq1oowvsna1",
+        "title": "让合成语音摆脱“AI 味”，讯飞 TTS 进化到哪一步了",
+        "url": "https://www.infoq.cn/article/GiFVJYtamrq1oowvsNA1?utm_source=rss&utm_medium=article",
+        "source": "InfoQ China",
+        "publishedAt": "2026-12-07T11:33:50.000Z",
+        "summary": "点击查看原文>",
+        "category": "updates",
+        "region": "cn"
+      },
+      {
         "id": "InfoQ China:www.infoq.cn/article/p3ua2qttmwhiszcagava",
         "title": "大模型后训练：AReno 训推一体架构设计｜AICon北京",
         "url": "https://www.infoq.cn/article/P3Ua2QtTMwhiszcaGAva?utm_source=rss&utm_medium=article",
@@ -1258,49 +1328,8 @@
         "summary": "点击查看原文>",
         "category": "updates",
         "region": "cn"
-      },
-      {
-        "id": "InfoQ China:www.infoq.cn/article/tuclksbhee0g6vxggbop",
-        "title": "Agoda 借助模块化架构将 API 代码评审时长缩短 64%",
-        "url": "https://www.infoq.cn/article/tUCLKSBhEe0g6vxGgbOp?utm_source=rss&utm_medium=article",
-        "source": "InfoQ China",
-        "publishedAt": "2026-12-04T14:00:00.000Z",
-        "summary": "点击查看原文>",
-        "category": "updates",
-        "region": "cn"
-      },
-      {
-        "id": "InfoQ China:www.infoq.cn/article/oequz00owqbqwnlcajgz",
-        "title": "Claude Code 被曝其“不再询问”功能会泄露密钥",
-        "url": "https://www.infoq.cn/article/OequZ00OwqBQwNlcaJgz?utm_source=rss&utm_medium=article",
-        "source": "InfoQ China",
-        "publishedAt": "2026-12-04T11:00:00.000Z",
-        "summary": "点击查看原文>",
-        "category": "updates",
-        "region": "cn"
       }
     ],
-    "cn_en": [
-      {
-        "id": "SCMP China Business:www.scmp.com/economy/china-economy/article/3376873/first-chinese-court-cites-data-sovereignty-block-multimillion-dollar-us-claim",
-        "title": "In a first, Chinese court cites data sovereignty to block multimillion-dollar US claim",
-        "url": "https://www.scmp.com/economy/china-economy/article/3376873/first-chinese-court-cites-data-sovereignty-block-multimillion-dollar-us-claim",
-        "source": "SCMP China Business",
-        "publishedAt": "2026-12-04T12:00:14.000Z",
-        "summary": "In a first publicly reported ruling of its kind, a Chinese court has cited data sovereignty to block the enforcement of a US$70 million American arbitration award, setting a precedent for cross-border tech disputes. Hand",
-        "category": "updates",
-        "region": "cn_en"
-      },
-      {
-        "id": "SCMP China Business:www.scmp.com/presented/business/banking-finance/topics/tapping-cross-border-opportunities/article/3376057/when-artificial-intelligence-meets-programmable-finance",
-        "title": "When artificial intelligence meets programmable finance",
-        "url": "https://www.scmp.com/presented/business/banking-finance/topics/tapping-cross-border-opportunities/article/3376057/when-artificial-intelligence-meets-programmable-finance",
-        "source": "SCMP China Business",
-        "publishedAt": "2026-12-02T08:00:12.000Z",
-        "summary": "[The content of this article has been produced by our advertising partner.] For years, artificial intelligence and digital assets have largely developed on separate tracks, but that is starting to change. AI introduces i",
-        "category": "updates",
-        "region": "cn_en"
-      }
-    ]
+    "cn_en": []
   }
 }
