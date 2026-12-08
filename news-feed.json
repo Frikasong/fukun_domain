@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T17:58:20.552Z",
+  "generatedAt": "2026-12-08T05:58:49.445Z",
   "highlights": {
     "na": [],
     "cn": [],
@@ -7,6 +7,16 @@
   },
   "panels": {
     "na": [
+      {
+        "id": "ABA Journal:www.abajournal.com/web/article/arkansas&",
+        "title": "Arkansas finds 82 who shouldn&#8217;t have passed the bar, including state chief justice&#8217;s son",
+        "url": "https://www.abajournal.com/web/article/arkansas&#45;finds&#45;82&#45;who&#45;shouldnt&#45;have&#45;passed&#45;the&#45;bar&#45;including&#45;state&#45;chief&#45;justices&#45;son/?utm_source=feeds&utm_medium=rss&utm_campaign=site_rss_feeds",
+        "source": "ABA Journal",
+        "publishedAt": "2026-12-07T18:51:00.000Z",
+        "summary": "",
+        "category": "updates",
+        "region": "na"
+      },
       {
         "id": "ABA Journal:www.abajournal.com/news/article/legal&",
         "title": "Legal industry job growth continues, according to new labor statistics",
@@ -49,7 +59,7 @@
       },
       {
         "id": "ABA Journal:www.abajournal.com/news/article/three&",
-        "title": "Three independent law schools gain accreditation, guaranteeing ability to offer student loans",
+        "title": "3 independent law schools gain accreditation, guaranteeing ability to offer student loans",
         "url": "https://www.abajournal.com/news/article/three&#45;independent&#45;law&#45;schools&#45;gain&#45;accreditation&#45;guaranteeing&#45;students&#45;ability&#45;to&#45;offer&#45;student&#45;loans/?utm_source=feeds&utm_medium=rss&utm_campaign=site_rss_feeds",
         "source": "ABA Journal",
         "publishedAt": "2026-12-07T15:18:00.000Z",
@@ -133,16 +143,6 @@
         "url": "https://www.abajournal.com/news/article/prison&#45;sentence&#45;for&#45;lawyer&#45;who&#45;stole&#45;from&#45;client&#45;and&#45;moved&#45;to&#45;greece/?utm_source=feeds&utm_medium=rss&utm_campaign=site_rss_feeds",
         "source": "ABA Journal",
         "publishedAt": "2026-12-04T15:47:00.000Z",
-        "summary": "",
-        "category": "updates",
-        "region": "na"
-      },
-      {
-        "id": "ABA Journal:www.abajournal.com/news/article/fired&",
-        "title": "Fired Yale law librarian sues university, claiming racial discrimination",
-        "url": "https://www.abajournal.com/news/article/fired&#45;yale&#45;law&#45;librarian&#45;sues&#45;university&#45;claiming&#45;racial&#45;discrimination/?utm_source=feeds&utm_medium=rss&utm_campaign=site_rss_feeds",
-        "source": "ABA Journal",
-        "publishedAt": "2026-12-04T15:29:00.000Z",
         "summary": "",
         "category": "updates",
         "region": "na"
@@ -1210,6 +1210,46 @@
     ],
     "cn": [
       {
+        "id": "InfoQ China:www.infoq.cn/article/bnuhmws1jjwu6iafz2wa",
+        "title": "Hugging Face 推出 Harness 适配器，用于将开源模型优化为适用于代理运行时的专用模型",
+        "url": "https://www.infoq.cn/article/bNUHmWs1JJWu6iAfz2wA?utm_source=rss&utm_medium=article",
+        "source": "InfoQ China",
+        "publishedAt": "2026-12-08T13:00:00.000Z",
+        "summary": "点击查看原文>",
+        "category": "updates",
+        "region": "cn"
+      },
+      {
+        "id": "InfoQ China:www.infoq.cn/article/lgtymlztrcii008nnck2",
+        "title": "GPU 没凑齐，训练就先等？KubeRay 如何借助 Kubernetes 调度器让一组 Pod 一起启动",
+        "url": "https://www.infoq.cn/article/lgTyMLzTRCiI008NNck2?utm_source=rss&utm_medium=article",
+        "source": "InfoQ China",
+        "publishedAt": "2026-12-08T12:00:00.000Z",
+        "summary": "点击查看原文>",
+        "category": "updates",
+        "region": "cn"
+      },
+      {
+        "id": "InfoQ China:www.infoq.cn/article/6ycu80r9lffbdbbjsakh",
+        "title": "从评测到生产：快手广告私信智能客服的质量治理实践｜AICon北京",
+        "url": "https://www.infoq.cn/article/6ycU80R9lfFbdBBjsAkH?utm_source=rss&utm_medium=article",
+        "source": "InfoQ China",
+        "publishedAt": "2026-12-08T12:00:00.000Z",
+        "summary": "点击查看原文>",
+        "category": "updates",
+        "region": "cn"
+      },
+      {
+        "id": "InfoQ China:www.infoq.cn/article/s1lvii4xjtjpczc0x1el",
+        "title": "Java 近期资讯：Quarkus 4.0、Hibernate Reactive 5、Apache Juneau 10、Vector API、Lottie4J",
+        "url": "https://www.infoq.cn/article/s1lvII4XjtJpcZC0X1eL?utm_source=rss&utm_medium=article",
+        "source": "InfoQ China",
+        "publishedAt": "2026-12-08T11:00:00.000Z",
+        "summary": "点击查看原文>",
+        "category": "updates",
+        "region": "cn"
+      },
+      {
         "id": "InfoQ China:www.infoq.cn/article/4zljkqcu4hyoyeekpnze",
         "title": "瞄准智能体算力底座：Arm AGI CPU 与 OpenCloudOS 9 完成兼容认证",
         "url": "https://www.infoq.cn/article/4zlJkqCU4hYoyeEkPNZE?utm_source=rss&utm_medium=article",
@@ -1225,16 +1265,6 @@
         "url": "https://www.infoq.cn/article/jKU9MO29OZJRYs9HGfLs?utm_source=rss&utm_medium=article",
         "source": "InfoQ China",
         "publishedAt": "2026-12-07T18:32:58.000Z",
-        "summary": "点击查看原文>",
-        "category": "updates",
-        "region": "cn"
-      },
-      {
-        "id": "InfoQ China:www.infoq.cn/article/gegepcajkxrhcayanphu",
-        "title": "快了 3 到 10 倍，但“Cursor”没了：马斯克把最受程序员欢迎的名字改成了 Grok Build",
-        "url": "https://www.infoq.cn/article/geGEpCAjKxRhcAyANPhu?utm_source=rss&utm_medium=article",
-        "source": "InfoQ China",
-        "publishedAt": "2026-12-07T12:01:07.000Z",
         "summary": "点击查看原文>",
         "category": "updates",
         "region": "cn"
