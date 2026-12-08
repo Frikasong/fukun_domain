@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T05:58:49.445Z",
+  "generatedAt": "2026-12-08T17:48:13.641Z",
   "highlights": {
     "na": [],
     "cn": [],
@@ -7,6 +7,86 @@
   },
   "panels": {
     "na": [
+      {
+        "id": "ABA Journal:www.abajournal.com/news/article/mariah&",
+        "title": "Mariah Carey&#8217;s holiday classic &#8216;All I Want for Christmas Is You&#8217; wins nearly $600K in attorney fees",
+        "url": "https://www.abajournal.com/news/article/mariah&#45;carey&#45;christmas&#45;classic&#45;wins&#45;600k&#45;in&#45;attorneys&#45;fees/?utm_source=feeds&utm_medium=rss&utm_campaign=site_rss_feeds",
+        "source": "ABA Journal",
+        "publishedAt": "2026-12-08T17:09:00.000Z",
+        "summary": "",
+        "category": "updates",
+        "region": "na"
+      },
+      {
+        "id": "ABA Journal:www.abajournal.com/news/article/bar&",
+        "title": "Bar candidates impacted by Washington exam cancellation receive refunds",
+        "url": "https://www.abajournal.com/news/article/bar&#45;candidates&#45;impacted&#45;by&#45;washington&#45;cancellation&#45;receive&#45;refunds/?utm_source=feeds&utm_medium=rss&utm_campaign=site_rss_feeds",
+        "source": "ABA Journal",
+        "publishedAt": "2026-12-08T16:34:00.000Z",
+        "summary": "",
+        "category": "updates",
+        "region": "na"
+      },
+      {
+        "id": "ABA Journal:www.abajournal.com/news/article/clios&",
+        "title": "Clio&#8217;s new AI platform aims to ease burden on judges, court staff",
+        "url": "https://www.abajournal.com/news/article/clios&#45;new&#45;AI&#45;platform&#45;aims&#45;to&#45;ease&#45;burden&#45;on&#45;judges&#45;and&#45;court&#45;staff/?utm_source=feeds&utm_medium=rss&utm_campaign=site_rss_feeds",
+        "source": "ABA Journal",
+        "publishedAt": "2026-12-08T16:23:00.000Z",
+        "summary": "",
+        "category": "tools",
+        "region": "na"
+      },
+      {
+        "id": "ABA Journal:www.abajournal.com/news/article/new&",
+        "title": "New York City named this year’s top &#8216;judicial hellhole&#8217; by tort reform group",
+        "url": "https://www.abajournal.com/news/article/new&#45;york&#45;city&#45;named&#45;this&#45;years&#45;top&#45;judicial&#45;hellhole&#45;by&#45;tort&#45;reform&#45;group/?utm_source=feeds&utm_medium=rss&utm_campaign=site_rss_feeds",
+        "source": "ABA Journal",
+        "publishedAt": "2026-12-08T15:34:00.000Z",
+        "summary": "",
+        "category": "updates",
+        "region": "na"
+      },
+      {
+        "id": "LawSites:www.lawnext.com/2026/12/study-estimates-2-of-federal-court-opinions-are-written-with-the-assistance-of-ai.html",
+        "title": "Study Estimates 2% of Federal Court Opinions are Written with the Assistance of AI",
+        "url": "https://www.lawnext.com/2026/12/study-estimates-2-of-federal-court-opinions-are-written-with-the-assistance-of-ai.html",
+        "source": "LawSites",
+        "publishedAt": "2026-12-08T13:10:14.000Z",
+        "summary": "Some 2% of the opinions issued by federal courts in the first nine months of this year show signs of AI-assisted writing, and the percentage is higher in state supreme courts, according to a study published Dec. 3 by Pri",
+        "category": "updates",
+        "region": "na"
+      },
+      {
+        "id": "Artificial Lawyer:www.artificiallawyer.com/2026/12/08/legora-builds-irish-team-after-japan-move",
+        "title": "Legora Builds Irish Team After Japan Move",
+        "url": "https://www.artificiallawyer.com/2026/12/08/legora-builds-irish-team-after-japan-move/",
+        "source": "Artificial Lawyer",
+        "publishedAt": "2026-12-08T10:08:24.000Z",
+        "summary": "Looks like it’s Legora’s month&#8230;.They’ve now announced they plan to launch a permanent team in Ireland after serving the market remotely. This also follows the ...",
+        "category": "tools",
+        "region": "na"
+      },
+      {
+        "id": "Artificial Lawyer:www.artificiallawyer.com/2026/12/08/beamon-ai-launches-deepjur-legal-research-platform",
+        "title": "Beamon AI Launches DeepJur Legal Research Platform",
+        "url": "https://www.artificiallawyer.com/2026/12/08/beamon-ai-launches-deepjur-legal-research-platform/",
+        "source": "Artificial Lawyer",
+        "publishedAt": "2026-12-08T09:09:01.000Z",
+        "summary": "Beamon AI – which is part of Bryter &#8211; has launched a new legal research platform, DeepJur, designed to work with AI agents. The move ...",
+        "category": "tools",
+        "region": "na"
+      },
+      {
+        "id": "Artificial Lawyer:www.artificiallawyer.com/2026/12/08/everyone-in-legal-is-getting-faster-thats-the-problem",
+        "title": "Everyone in Legal is Getting Faster, That&#8217;s the Problem",
+        "url": "https://www.artificiallawyer.com/2026/12/08/everyone-in-legal-is-getting-faster-thats-the-problem/",
+        "source": "Artificial Lawyer",
+        "publishedAt": "2026-12-08T07:43:33.000Z",
+        "summary": "By Jerry Zhou, Co-Founder &#38; CEO, Supio. When every firm can buy the same speed, speed stops being the advantage. I grew up reading Isaac ...",
+        "category": "updates",
+        "region": "na"
+      },
       {
         "id": "ABA Journal:www.abajournal.com/web/article/arkansas&",
         "title": "Arkansas finds 82 who shouldn&#8217;t have passed the bar, including state chief justice&#8217;s son",
@@ -58,16 +138,6 @@
         "region": "na"
       },
       {
-        "id": "ABA Journal:www.abajournal.com/news/article/three&",
-        "title": "3 independent law schools gain accreditation, guaranteeing ability to offer student loans",
-        "url": "https://www.abajournal.com/news/article/three&#45;independent&#45;law&#45;schools&#45;gain&#45;accreditation&#45;guaranteeing&#45;students&#45;ability&#45;to&#45;offer&#45;student&#45;loans/?utm_source=feeds&utm_medium=rss&utm_campaign=site_rss_feeds",
-        "source": "ABA Journal",
-        "publishedAt": "2026-12-07T15:18:00.000Z",
-        "summary": "",
-        "category": "updates",
-        "region": "na"
-      },
-      {
         "id": "LawSites:www.lawnext.com/2026/12/clio-releases-clio-bench-a-judiciary-grade-ai-platform-for-judges-and-court-staff.html",
         "title": "Clio Releases Clio Bench, A &#8216;Judiciary-Grade AI&#8217; Platform for Judges and Court Staff",
         "url": "https://www.lawnext.com/2026/12/clio-releases-clio-bench-a-judiciary-grade-ai-platform-for-judges-and-court-staff.html",
@@ -75,16 +145,6 @@
         "publishedAt": "2026-12-07T14:00:08.000Z",
         "summary": "Well, that was quick. Barely three months after announcing its expansion into the judiciary, Clio today is launching its first product for that market. Called Clio Bench, it is a platform that provides &#8220;judiciary-g",
         "category": "tools",
-        "region": "na"
-      },
-      {
-        "id": "ABA Journal:www.abajournal.com/columns/article/ai&",
-        "title": "AI Efficiency vs. the Billable Hour: Impact on firm revenue",
-        "url": "https://www.abajournal.com/columns/article/ai&#45;efficiency&#45;vs&#45;the&#45;billable&#45;hour&#45;impact&#45;on&#45;firm&#45;revenue/?utm_source=feeds&utm_medium=rss&utm_campaign=site_rss_feeds",
-        "source": "ABA Journal",
-        "publishedAt": "2026-12-07T13:00:00.000Z",
-        "summary": "",
-        "category": "updates",
         "region": "na"
       },
       {
@@ -114,36 +174,6 @@
         "source": "Artificial Lawyer",
         "publishedAt": "2026-12-07T07:42:45.000Z",
         "summary": "Famously outspoken billionaire investor, Bill Ackman, who runs Pershing Square, shook the legal AI market last night by announcing his inhouse team was switching from ...",
-        "category": "updates",
-        "region": "na"
-      },
-      {
-        "id": "ABA Journal:www.abajournal.com/news/article/double&",
-        "title": "Double Trouble Dismissed: Tyler Perry sexual assault accusers drop cases",
-        "url": "https://www.abajournal.com/news/article/double&#45;trouble&#45;sexual&#45;assault&#45;cases&#45;against&#45;tyler&#45;perry&#45;dismissed/?utm_source=feeds&utm_medium=rss&utm_campaign=site_rss_feeds",
-        "source": "ABA Journal",
-        "publishedAt": "2026-12-04T16:27:00.000Z",
-        "summary": "",
-        "category": "updates",
-        "region": "na"
-      },
-      {
-        "id": "ABA Journal:www.abajournal.com/news/article/which&",
-        "title": "Which firm is most recommended by clients in US market?",
-        "url": "https://www.abajournal.com/news/article/which&#45;firm&#45;is&#45;most&#45;recommended&#45;by&#45;clients&#45;in&#45;the&#45;u.s&#45;market/?utm_source=feeds&utm_medium=rss&utm_campaign=site_rss_feeds",
-        "source": "ABA Journal",
-        "publishedAt": "2026-12-04T16:10:00.000Z",
-        "summary": "",
-        "category": "updates",
-        "region": "na"
-      },
-      {
-        "id": "ABA Journal:www.abajournal.com/news/article/prison&",
-        "title": "Lawyer who stole from client, moved to Greece gets prison sentence",
-        "url": "https://www.abajournal.com/news/article/prison&#45;sentence&#45;for&#45;lawyer&#45;who&#45;stole&#45;from&#45;client&#45;and&#45;moved&#45;to&#45;greece/?utm_source=feeds&utm_medium=rss&utm_campaign=site_rss_feeds",
-        "source": "ABA Journal",
-        "publishedAt": "2026-12-04T15:47:00.000Z",
-        "summary": "",
         "category": "updates",
         "region": "na"
       },
@@ -218,26 +248,6 @@
         "region": "na"
       },
       {
-        "id": "Artificial Lawyer:www.artificiallawyer.com/2026/12/02/legoras-kyle-poe-ais-impact-on-the-business-of-law",
-        "title": "Legora’s Kyle Poe: AI&#8217;s Impact on the Business of Law",
-        "url": "https://www.artificiallawyer.com/2026/12/02/legoras-kyle-poe-ais-impact-on-the-business-of-law/",
-        "source": "Artificial Lawyer",
-        "publishedAt": "2026-12-02T08:42:14.000Z",
-        "summary": "Artificial Lawyer spoke to Kyle Poe, VP Legal Innovation at Legora, about how AI is changing the business of law, and the fast-growing company’s part ...",
-        "category": "updates",
-        "region": "na"
-      },
-      {
-        "id": "Artificial Lawyer:www.artificiallawyer.com/2026/12/02/your-contract-has-three-authors-who-have-never-met",
-        "title": "Your Contract Has Three Authors Who Have Never Met",
-        "url": "https://www.artificiallawyer.com/2026/12/02/your-contract-has-three-authors-who-have-never-met/",
-        "source": "Artificial Lawyer",
-        "publishedAt": "2026-12-02T07:41:30.000Z",
-        "summary": "By Suzanna O’Donohue, VP of Corporate Legal Sales, LexisNexis. One of the most interesting parts of my job is hearing firsthand from in-house legal teams ...",
-        "category": "updates",
-        "region": "na"
-      },
-      {
         "id": "LawSites:www.lawnext.com/2026/12/on-lawnext-ed-walters-on-clios-ai-bet-across-every-dimension-it-worked.html",
         "title": "On LawNext: Ed Walters on Clio&#8217;s AI Bet &#8212; &#8216;Across Every Dimension, It Worked&#8217;",
         "url": "https://www.lawnext.com/2026/12/on-lawnext-ed-walters-on-clios-ai-bet-across-every-dimension-it-worked.html",
@@ -255,16 +265,6 @@
         "publishedAt": "2026-12-01T14:07:16.000Z",
         "summary": "Last year, I wrote about how students in the University of Chicago Law School&#8217;s inaugural AI Lab developed and launched LeaseChat, a free AI tool designed to help renters across the United States analyze their leas",
         "category": "tools",
-        "region": "na"
-      },
-      {
-        "id": "Artificial Lawyer:www.artificiallawyer.com/2026/12/01/can-the-battle-for-centrality-ever-be-won",
-        "title": "Can the Battle for Centrality Ever Be Won?",
-        "url": "https://www.artificiallawyer.com/2026/12/01/can-the-battle-for-centrality-ever-be-won/",
-        "source": "Artificial Lawyer",
-        "publishedAt": "2026-12-01T09:56:29.000Z",
-        "summary": "The legal AI battle for centrality – to own a lawyer’s workspace – is growing ever more intense. It’s become a maelstrom of providers, a ...",
-        "category": "updates",
         "region": "na"
       },
       {
@@ -1178,16 +1178,6 @@
         "region": "na"
       },
       {
-        "id": "LawSites:www.lawnext.com/2026/08/after-his-own-trademark-fight-revealed-gaps-in-trademark-tools-this-fintech-founder-built-his-own.html",
-        "title": "After His Own Trademark Fight Revealed Gaps in Trademark Tools, This Fintech Founder Built His Own",
-        "url": "https://www.lawnext.com/2026/08/after-his-own-trademark-fight-revealed-gaps-in-trademark-tools-this-fintech-founder-built-his-own.html",
-        "source": "LawSites",
-        "publishedAt": "2026-08-10T12:02:26.000Z",
-        "summary": "Howard Katzenberg’s idea for a trademark software company began with a trademark fight of his own. Today, he is formally launching that software, called GleanMark, a U.S. trademark research and workflow platform for lawy",
-        "category": "articles",
-        "region": "na"
-      },
-      {
         "id": "OpenAI News:openai.com/index/gpt-5-6-preferred-model-microsoft-365-copilot",
         "title": "GPT-5.6 is now the preferred model in Microsoft 365 Copilot",
         "url": "https://openai.com/index/gpt-5-6-preferred-model-microsoft-365-copilot",
@@ -1206,15 +1196,25 @@
         "summary": "Learn how Cursor uses GPT-5.",
         "category": "updates",
         "region": "na"
+      },
+      {
+        "id": "OpenAI News:openai.com/index/color-health",
+        "title": "Using GPT-4o reasoning to transform cancer care",
+        "url": "https://openai.com/index/color-health",
+        "source": "OpenAI News",
+        "publishedAt": "2024-06-17T04:15:00.000Z",
+        "summary": "Color Health is working with OpenAI to pioneer a new way of accelerating cancer patients’ access to treatment. Their new Cancer Copilot application uses GPT-4o to identify missing diagnostics and create tailored workup p",
+        "category": "tools",
+        "region": "na"
       }
     ],
     "cn": [
       {
-        "id": "InfoQ China:www.infoq.cn/article/bnuhmws1jjwu6iafz2wa",
-        "title": "Hugging Face 推出 Harness 适配器，用于将开源模型优化为适用于代理运行时的专用模型",
-        "url": "https://www.infoq.cn/article/bNUHmWs1JJWu6iAfz2wA?utm_source=rss&utm_medium=article",
+        "id": "InfoQ China:www.infoq.cn/article/dakbfmi3nslxcryimkrp",
+        "title": "【技术开放麦】202 种方言、99 种语言，讯飞语音大模型到底有多能听？",
+        "url": "https://www.infoq.cn/article/dAKBfMI3NSLxcRyimKrp?utm_source=rss&utm_medium=article",
         "source": "InfoQ China",
-        "publishedAt": "2026-12-08T13:00:00.000Z",
+        "publishedAt": "2026-12-08T16:44:41.000Z",
         "summary": "点击查看原文>",
         "category": "updates",
         "region": "cn"
@@ -1230,41 +1230,11 @@
         "region": "cn"
       },
       {
-        "id": "InfoQ China:www.infoq.cn/article/6ycu80r9lffbdbbjsakh",
-        "title": "从评测到生产：快手广告私信智能客服的质量治理实践｜AICon北京",
-        "url": "https://www.infoq.cn/article/6ycU80R9lfFbdBBjsAkH?utm_source=rss&utm_medium=article",
-        "source": "InfoQ China",
-        "publishedAt": "2026-12-08T12:00:00.000Z",
-        "summary": "点击查看原文>",
-        "category": "updates",
-        "region": "cn"
-      },
-      {
         "id": "InfoQ China:www.infoq.cn/article/s1lvii4xjtjpczc0x1el",
         "title": "Java 近期资讯：Quarkus 4.0、Hibernate Reactive 5、Apache Juneau 10、Vector API、Lottie4J",
         "url": "https://www.infoq.cn/article/s1lvII4XjtJpcZC0X1eL?utm_source=rss&utm_medium=article",
         "source": "InfoQ China",
         "publishedAt": "2026-12-08T11:00:00.000Z",
-        "summary": "点击查看原文>",
-        "category": "updates",
-        "region": "cn"
-      },
-      {
-        "id": "InfoQ China:www.infoq.cn/article/4zljkqcu4hyoyeekpnze",
-        "title": "瞄准智能体算力底座：Arm AGI CPU 与 OpenCloudOS 9 完成兼容认证",
-        "url": "https://www.infoq.cn/article/4zlJkqCU4hYoyeEkPNZE?utm_source=rss&utm_medium=article",
-        "source": "InfoQ China",
-        "publishedAt": "2026-12-07T19:00:32.000Z",
-        "summary": "点击查看原文>",
-        "category": "updates",
-        "region": "cn"
-      },
-      {
-        "id": "InfoQ China:www.infoq.cn/article/jku9mo29ozjrys9hgfls",
-        "title": "从代码生成到工程交付：一场企业级 AI Coding 挑战赛的实践观察",
-        "url": "https://www.infoq.cn/article/jKU9MO29OZJRYs9HGfLs?utm_source=rss&utm_medium=article",
-        "source": "InfoQ China",
-        "publishedAt": "2026-12-07T18:32:58.000Z",
         "summary": "点击查看原文>",
         "category": "updates",
         "region": "cn"
