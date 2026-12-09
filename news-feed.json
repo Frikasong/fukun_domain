@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T17:48:13.641Z",
+  "generatedAt": "2026-12-09T03:05:42.354Z",
   "highlights": {
     "na": [],
     "cn": [],
@@ -1210,6 +1210,36 @@
     ],
     "cn": [
       {
+        "id": "InfoQ China:www.infoq.cn/article/1aiahlldfnvmrdi7eamg",
+        "title": "当 Agent 轨迹成为核心数据：蚂蚁 Stargazer 数据引擎实践｜AICon北京",
+        "url": "https://www.infoq.cn/article/1aiAhllDfNvmrdI7eAmg?utm_source=rss&utm_medium=article",
+        "source": "InfoQ China",
+        "publishedAt": "2026-12-09T10:00:00.000Z",
+        "summary": "点击查看原文>",
+        "category": "updates",
+        "region": "cn"
+      },
+      {
+        "id": "InfoQ China:www.infoq.cn/article/x9zgk2th5tvrls90qamn",
+        "title": "Cloudflare 面向 AI 智能体开源 Kitesurf 浏览器引擎",
+        "url": "https://www.infoq.cn/article/X9zGk2th5TVrLs90qAMN?utm_source=rss&utm_medium=article",
+        "source": "InfoQ China",
+        "publishedAt": "2026-12-09T10:00:00.000Z",
+        "summary": "点击查看原文>",
+        "category": "updates",
+        "region": "cn"
+      },
+      {
+        "id": "InfoQ China:www.infoq.cn/article/ii7pnvzruroneogufpfm",
+        "title": "谷歌 Gemini 4 Neon缓存搬上SSD：免费存储12小时，命中直接打0.5折",
+        "url": "https://www.infoq.cn/article/II7PNvZrUrONEogUFpfM?utm_source=rss&utm_medium=article",
+        "source": "InfoQ China",
+        "publishedAt": "2026-12-09T08:45:54.000Z",
+        "summary": "点击查看原文>",
+        "category": "updates",
+        "region": "cn"
+      },
+      {
         "id": "InfoQ China:www.infoq.cn/article/dakbfmi3nslxcryimkrp",
         "title": "【技术开放麦】202 种方言、99 种语言，讯飞语音大模型到底有多能听？",
         "url": "https://www.infoq.cn/article/dAKBfMI3NSLxcRyimKrp?utm_source=rss&utm_medium=article",
@@ -1218,29 +1248,19 @@
         "summary": "点击查看原文>",
         "category": "updates",
         "region": "cn"
-      },
-      {
-        "id": "InfoQ China:www.infoq.cn/article/lgtymlztrcii008nnck2",
-        "title": "GPU 没凑齐，训练就先等？KubeRay 如何借助 Kubernetes 调度器让一组 Pod 一起启动",
-        "url": "https://www.infoq.cn/article/lgTyMLzTRCiI008NNck2?utm_source=rss&utm_medium=article",
-        "source": "InfoQ China",
-        "publishedAt": "2026-12-08T12:00:00.000Z",
-        "summary": "点击查看原文>",
-        "category": "updates",
-        "region": "cn"
-      },
-      {
-        "id": "InfoQ China:www.infoq.cn/article/s1lvii4xjtjpczc0x1el",
-        "title": "Java 近期资讯：Quarkus 4.0、Hibernate Reactive 5、Apache Juneau 10、Vector API、Lottie4J",
-        "url": "https://www.infoq.cn/article/s1lvII4XjtJpcZC0X1eL?utm_source=rss&utm_medium=article",
-        "source": "InfoQ China",
-        "publishedAt": "2026-12-08T11:00:00.000Z",
-        "summary": "点击查看原文>",
-        "category": "updates",
-        "region": "cn"
       }
     ],
     "cn_en": [
+      {
+        "id": "SCMP China Business:www.scmp.com/business/cryptocurrency/article/3377278/crypto-sees-poor-performance-year-top-investors-remain-split-over-bitcoin",
+        "title": "As crypto sees poor performance this year, top investors remain split over bitcoin",
+        "url": "https://www.scmp.com/business/cryptocurrency/article/3377278/crypto-sees-poor-performance-year-top-investors-remain-split-over-bitcoin",
+        "source": "SCMP China Business",
+        "publishedAt": "2026-12-08T23:00:15.000Z",
+        "summary": "Cryptocurrencies have become one of this year’s worst-performing asset classes amid concerns over AI’s threat to encryption, hitting Hong Kong’s growing digital-asset investor base as market heavyweights remain divided o",
+        "category": "updates",
+        "region": "cn_en"
+      },
       {
         "id": "SCMP China Business:www.scmp.com/plus/business/article/3377136/ais-cybersecurity-concerns-just-keep-growing",
         "title": "AI’s cybersecurity concerns just keep on growing",
