@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T03:05:42.354Z",
+  "generatedAt": "2026-12-09T19:45:07.621Z",
   "highlights": {
     "na": [],
     "cn": [],
@@ -7,6 +7,96 @@
   },
   "panels": {
     "na": [
+      {
+        "id": "ABA Journal:www.abajournal.com/news/article/texas&",
+        "title": "Attorney pleads guilty to cyberstalking BigLaw lawyer",
+        "url": "https://www.abajournal.com/news/article/texas&#45;attorney&#45;pleads&#45;guilty&#45;to&#45;cyberstalking&#45;biglaw&#45;lawyer/?utm_source=feeds&utm_medium=rss&utm_campaign=site_rss_feeds",
+        "source": "ABA Journal",
+        "publishedAt": "2026-12-09T18:06:00.000Z",
+        "summary": "",
+        "category": "updates",
+        "region": "na"
+      },
+      {
+        "id": "ABA Journal:www.abajournal.com/web/article/want&",
+        "title": "Want to support the ABA&#8217;s charitable work this holiday season?",
+        "url": "https://www.abajournal.com/web/article/want&#45;to&#45;support&#45;the&#45;abas&#45;charitable&#45;work&#45;this&#45;holiday&#45;season/?utm_source=feeds&utm_medium=rss&utm_campaign=site_rss_feeds",
+        "source": "ABA Journal",
+        "publishedAt": "2026-12-09T17:52:00.000Z",
+        "summary": "",
+        "category": "updates",
+        "region": "na"
+      },
+      {
+        "id": "ABA Journal:www.abajournal.com/news/article/nearly&",
+        "title": "Nearly half of US workers aren&#8217;t telling lawyers they use AI, new research shows",
+        "url": "https://www.abajournal.com/news/article/nearly&#45;half&#45;of&#45;u.s&#45;workers&#45;arent&#45;telling&#45;lawyers&#45;they&#45;use&#45;ai&#45;new&#45;research&#45;shows/?utm_source=feeds&utm_medium=rss&utm_campaign=site_rss_feeds",
+        "source": "ABA Journal",
+        "publishedAt": "2026-12-09T17:40:00.000Z",
+        "summary": "",
+        "category": "articles",
+        "region": "na"
+      },
+      {
+        "id": "LawSites:www.lawnext.com/2026/12/jason-boehmig-on-building-agi-for-law-at-openai.html",
+        "title": "Jason Boehmig on Building AGI for Law at OpenAI",
+        "url": "https://www.lawnext.com/2026/12/jason-boehmig-on-building-agi-for-law-at-openai.html",
+        "source": "LawSites",
+        "publishedAt": "2026-12-09T17:09:04.000Z",
+        "summary": "Last June, Jason Boehmig took on a new job, joining OpenAI as the general manager leading the company&#8217;s push into the legal industry. His LinkedIn tagline puts it more bluntly. It says he&#8217;s building AGI for l",
+        "category": "updates",
+        "region": "na"
+      },
+      {
+        "id": "ABA Journal:www.abajournal.com/news/article/trump&",
+        "title": "Trump federal court nominee rated &#8216;not qualified&#8217; by ABA committee advances",
+        "url": "https://www.abajournal.com/news/article/trump&#45;federal&#45;court&#45;nominee&#45;rated&#45;not&#45;qualified&#45;by&#45;aba&#45;advances/?utm_source=feeds&utm_medium=rss&utm_campaign=site_rss_feeds",
+        "source": "ABA Journal",
+        "publishedAt": "2026-12-09T16:59:00.000Z",
+        "summary": "",
+        "category": "updates",
+        "region": "na"
+      },
+      {
+        "id": "ABA Journal:www.abajournal.com/news/article/city&",
+        "title": "City College of San Francisco&#8217;s top attorney quits as state bar clarifies rules",
+        "url": "https://www.abajournal.com/news/article/city&#45;college&#45;of&#45;san&#45;franciscos&#45;top&#45;attorney&#45;quits&#45;as&#45;state&#45;bar&#45;clarifies&#45;rules/?utm_source=feeds&utm_medium=rss&utm_campaign=site_rss_feeds",
+        "source": "ABA Journal",
+        "publishedAt": "2026-12-09T16:08:00.000Z",
+        "summary": "",
+        "category": "updates",
+        "region": "na"
+      },
+      {
+        "id": "ABA Journal:www.abajournal.com/legalrebels/article/rebels&",
+        "title": "The Year That Was in Legal Tech: AI, money and more AI",
+        "url": "https://www.abajournal.com/legalrebels/article/rebels&#45;podcast&#45;episode&#45;131/?utm_source=feeds&utm_medium=rss&utm_campaign=site_rss_feeds",
+        "source": "ABA Journal",
+        "publishedAt": "2026-12-09T15:22:00.000Z",
+        "summary": "",
+        "category": "updates",
+        "region": "na"
+      },
+      {
+        "id": "Artificial Lawyer:www.artificiallawyer.com/2026/12/09/legal-ai-has-won-the-inhouse-battle-survey",
+        "title": "Legal AI Has Won the Inhouse Battle – Survey",
+        "url": "https://www.artificiallawyer.com/2026/12/09/legal-ai-has-won-the-inhouse-battle-survey/",
+        "source": "Artificial Lawyer",
+        "publishedAt": "2026-12-09T09:11:58.000Z",
+        "summary": "While inhouse lawyers were once sceptical about AI, or simply didn’t deploy tools that used the technology, a new survey by Relativity shows that 87% ...",
+        "category": "updates",
+        "region": "na"
+      },
+      {
+        "id": "Artificial Lawyer:www.artificiallawyer.com/2026/12/09/bighand-predictions-ai-will-reshape-the-law-firm-pyramid",
+        "title": "BigHand Predictions: AI Will Reshape the Law Firm Pyramid",
+        "url": "https://www.artificiallawyer.com/2026/12/09/bighand-predictions-ai-will-reshape-the-law-firm-pyramid/",
+        "source": "Artificial Lawyer",
+        "publishedAt": "2026-12-09T07:40:17.000Z",
+        "summary": "By David Jones, BD Director, UK Legal, BigHand. For generations, the law firm pyramid has been the industry’s basic operating model. A relatively small number ...",
+        "category": "updates",
+        "region": "na"
+      },
       {
         "id": "ABA Journal:www.abajournal.com/news/article/mariah&",
         "title": "Mariah Carey&#8217;s holiday classic &#8216;All I Want for Christmas Is You&#8217; wins nearly $600K in attorney fees",
@@ -35,16 +125,6 @@
         "publishedAt": "2026-12-08T16:23:00.000Z",
         "summary": "",
         "category": "tools",
-        "region": "na"
-      },
-      {
-        "id": "ABA Journal:www.abajournal.com/news/article/new&",
-        "title": "New York City named this year’s top &#8216;judicial hellhole&#8217; by tort reform group",
-        "url": "https://www.abajournal.com/news/article/new&#45;york&#45;city&#45;named&#45;this&#45;years&#45;top&#45;judicial&#45;hellhole&#45;by&#45;tort&#45;reform&#45;group/?utm_source=feeds&utm_medium=rss&utm_campaign=site_rss_feeds",
-        "source": "ABA Journal",
-        "publishedAt": "2026-12-08T15:34:00.000Z",
-        "summary": "",
-        "category": "updates",
         "region": "na"
       },
       {
@@ -84,56 +164,6 @@
         "source": "Artificial Lawyer",
         "publishedAt": "2026-12-08T07:43:33.000Z",
         "summary": "By Jerry Zhou, Co-Founder &#38; CEO, Supio. When every firm can buy the same speed, speed stops being the advantage. I grew up reading Isaac ...",
-        "category": "updates",
-        "region": "na"
-      },
-      {
-        "id": "ABA Journal:www.abajournal.com/web/article/arkansas&",
-        "title": "Arkansas finds 82 who shouldn&#8217;t have passed the bar, including state chief justice&#8217;s son",
-        "url": "https://www.abajournal.com/web/article/arkansas&#45;finds&#45;82&#45;who&#45;shouldnt&#45;have&#45;passed&#45;the&#45;bar&#45;including&#45;state&#45;chief&#45;justices&#45;son/?utm_source=feeds&utm_medium=rss&utm_campaign=site_rss_feeds",
-        "source": "ABA Journal",
-        "publishedAt": "2026-12-07T18:51:00.000Z",
-        "summary": "",
-        "category": "updates",
-        "region": "na"
-      },
-      {
-        "id": "ABA Journal:www.abajournal.com/news/article/legal&",
-        "title": "Legal industry job growth continues, according to new labor statistics",
-        "url": "https://www.abajournal.com/news/article/Legal&#45;industry&#45;job&#45;growth&#45;continues&#45;according&#45;to&#45;new&#45;labor&#45;statistics/?utm_source=feeds&utm_medium=rss&utm_campaign=site_rss_feeds",
-        "source": "ABA Journal",
-        "publishedAt": "2026-12-07T17:05:00.000Z",
-        "summary": "",
-        "category": "updates",
-        "region": "na"
-      },
-      {
-        "id": "ABA Journal:www.abajournal.com/news/article/weil&",
-        "title": "Weil Gotshal merchandise sells for a premium online",
-        "url": "https://www.abajournal.com/news/article/weil&#45;gotshal&#45;merchandise&#45;sells&#45;for&#45;a&#45;premium&#45;online/?utm_source=feeds&utm_medium=rss&utm_campaign=site_rss_feeds",
-        "source": "ABA Journal",
-        "publishedAt": "2026-12-07T16:06:00.000Z",
-        "summary": "",
-        "category": "updates",
-        "region": "na"
-      },
-      {
-        "id": "ABA Journal:www.abajournal.com/news/article/north&",
-        "title": "North Carolina legal nonprofit uses AI to assist clients following state budget cuts",
-        "url": "https://www.abajournal.com/news/article/north&#45;carolina&#45;legal&#45;aid&#45;nonprofit&#45;uses&#45;ai&#45;to&#45;assist&#45;clients&#45;following&#45;budget&#45;cuts/?utm_source=feeds&utm_medium=rss&utm_campaign=site_rss_feeds",
-        "source": "ABA Journal",
-        "publishedAt": "2026-12-07T15:40:00.000Z",
-        "summary": "",
-        "category": "updates",
-        "region": "na"
-      },
-      {
-        "id": "ABA Journal:www.abajournal.com/news/article/texas&",
-        "title": "Texas Supreme Court clears way for AI deposition transcripts",
-        "url": "https://www.abajournal.com/news/article/texas&#45;supreme&#45;court&#45;clears&#45;way&#45;for&#45;ai&#45;deposition&#45;transcripts/?utm_source=feeds&utm_medium=rss&utm_campaign=site_rss_feeds",
-        "source": "ABA Journal",
-        "publishedAt": "2026-12-07T15:29:00.000Z",
-        "summary": "",
         "category": "updates",
         "region": "na"
       },
@@ -214,26 +244,6 @@
         "source": "Artificial Lawyer",
         "publishedAt": "2026-12-03T10:00:11.000Z",
         "summary": "On December 17, Netdocuments, in association with Artificial Lawyer, will be holding a special knowledge management webinar all about ‘Tackling the Taxonomy Challenge’. In this ...",
-        "category": "updates",
-        "region": "na"
-      },
-      {
-        "id": "Artificial Lawyer:www.artificiallawyer.com/2026/12/03/newmods-move-centre-stage-as-manifest-buys-law-firm",
-        "title": "NewMods Move Centre Stage As Manifest Buys Law Firm",
-        "url": "https://www.artificiallawyer.com/2026/12/03/newmods-move-centre-stage-as-manifest-buys-law-firm/",
-        "source": "Artificial Lawyer",
-        "publishedAt": "2026-12-03T08:43:07.000Z",
-        "summary": "The new model firms have proliferated this year. Now, Manifest, an AI native handling immigration, has in a pioneering move bought another – traditional – ...",
-        "category": "updates",
-        "region": "na"
-      },
-      {
-        "id": "Artificial Lawyer:www.artificiallawyer.com/2026/12/03/the-agreement-layer-is-where-agents-earn-trust",
-        "title": "The Agreement Layer Is Where Agents Earn Trust",
-        "url": "https://www.artificiallawyer.com/2026/12/03/the-agreement-layer-is-where-agents-earn-trust/",
-        "source": "Artificial Lawyer",
-        "publishedAt": "2026-12-03T07:40:45.000Z",
-        "summary": "By Ken Priore, Deputy GC, Docusign. Trust in agreement work behaves like infrastructure. It gets built slowly, through repeated use without failure, and nobody notices ...",
         "category": "updates",
         "region": "na"
       },
@@ -1168,16 +1178,6 @@
         "region": "na"
       },
       {
-        "id": "LawSites:www.lawnext.com/2026/08/ken-crutchfield-when-ai-models-become-commodities-what-open-weight-ai-could-mean-for-legaltech.html",
-        "title": "Ken Crutchfield: When AI Models Become Commodities &#8212; What Open-Weight AI Could Mean For LegalTech",
-        "url": "https://www.lawnext.com/2026/08/ken-crutchfield-when-ai-models-become-commodities-what-open-weight-ai-could-mean-for-legaltech.html",
-        "source": "LawSites",
-        "publishedAt": "2026-08-11T12:42:21.000Z",
-        "summary": "We are rapidly approaching budget season and planning for contingencies in 2027. Perhaps open-weight models should be part of your fall planning. Last year, DeepSeek created a scare for the American AI industry when it c",
-        "category": "updates",
-        "region": "na"
-      },
-      {
         "id": "OpenAI News:openai.com/index/gpt-5-6-preferred-model-microsoft-365-copilot",
         "title": "GPT-5.6 is now the preferred model in Microsoft 365 Copilot",
         "url": "https://openai.com/index/gpt-5-6-preferred-model-microsoft-365-copilot",
@@ -1210,47 +1210,47 @@
     ],
     "cn": [
       {
-        "id": "InfoQ China:www.infoq.cn/article/1aiahlldfnvmrdi7eamg",
-        "title": "当 Agent 轨迹成为核心数据：蚂蚁 Stargazer 数据引擎实践｜AICon北京",
-        "url": "https://www.infoq.cn/article/1aiAhllDfNvmrdI7eAmg?utm_source=rss&utm_medium=article",
+        "id": "InfoQ China:www.infoq.cn/article/21oodbfcfk9s5hm8grxk",
+        "title": "“Vibe Coding 坑死人”：明星平台突然停服，留给150万用户一堆跑不通的AI代码",
+        "url": "https://www.infoq.cn/article/21oodbFCfk9S5Hm8GRxK?utm_source=rss&utm_medium=article",
         "source": "InfoQ China",
-        "publishedAt": "2026-12-09T10:00:00.000Z",
+        "publishedAt": "2026-12-09T15:37:16.000Z",
         "summary": "点击查看原文>",
         "category": "updates",
         "region": "cn"
       },
       {
-        "id": "InfoQ China:www.infoq.cn/article/x9zgk2th5tvrls90qamn",
-        "title": "Cloudflare 面向 AI 智能体开源 Kitesurf 浏览器引擎",
-        "url": "https://www.infoq.cn/article/X9zGk2th5TVrLs90qAMN?utm_source=rss&utm_medium=article",
+        "id": "InfoQ China:www.infoq.cn/article/4f6lmwhr64pry1heo9fz",
+        "title": "基于 Amazon Bedrock AgentCore，SailPoint 如何实现 AI Agent 的身份安全治理",
+        "url": "https://www.infoq.cn/article/4f6lMwhr64pRY1hEo9FZ?utm_source=rss&utm_medium=article",
         "source": "InfoQ China",
-        "publishedAt": "2026-12-09T10:00:00.000Z",
+        "publishedAt": "2026-12-09T14:07:45.000Z",
         "summary": "点击查看原文>",
         "category": "updates",
         "region": "cn"
       },
       {
-        "id": "InfoQ China:www.infoq.cn/article/ii7pnvzruroneogufpfm",
-        "title": "谷歌 Gemini 4 Neon缓存搬上SSD：免费存储12小时，命中直接打0.5折",
-        "url": "https://www.infoq.cn/article/II7PNvZrUrONEogUFpfM?utm_source=rss&utm_medium=article",
+        "id": "InfoQ China:www.infoq.cn/article/caeqbkgbtj8qbehobdei",
+        "title": "Amazon Bedrock AgentCore Identity 正式推出：为 AI Agent 规模化应用提供身份安全保障",
+        "url": "https://www.infoq.cn/article/CaeqbkGbTJ8qbeHOBdeI?utm_source=rss&utm_medium=article",
         "source": "InfoQ China",
-        "publishedAt": "2026-12-09T08:45:54.000Z",
-        "summary": "点击查看原文>",
-        "category": "updates",
-        "region": "cn"
-      },
-      {
-        "id": "InfoQ China:www.infoq.cn/article/dakbfmi3nslxcryimkrp",
-        "title": "【技术开放麦】202 种方言、99 种语言，讯飞语音大模型到底有多能听？",
-        "url": "https://www.infoq.cn/article/dAKBfMI3NSLxcRyimKrp?utm_source=rss&utm_medium=article",
-        "source": "InfoQ China",
-        "publishedAt": "2026-12-08T16:44:41.000Z",
+        "publishedAt": "2026-12-09T11:31:22.000Z",
         "summary": "点击查看原文>",
         "category": "updates",
         "region": "cn"
       }
     ],
     "cn_en": [
+      {
+        "id": "SCMP China Business:www.scmp.com/tech/big-tech/article/3377415/alibaba-overhauls-operations-ai-driven-restructuring-uniting-enterprise-teams",
+        "title": "Alibaba overhauls operations in AI-driven restructuring, uniting enterprise teams",
+        "url": "https://www.scmp.com/tech/big-tech/article/3377415/alibaba-overhauls-operations-ai-driven-restructuring-uniting-enterprise-teams",
+        "source": "SCMP China Business",
+        "publishedAt": "2026-12-09T08:30:10.000Z",
+        "summary": "Alibaba Group Holding is bringing its workplace and developer software businesses into a single unit in a major artificial intelligence-driven restructuring. The new enterprise AI division, CEO Eddie Wu Yongming announce",
+        "category": "tools",
+        "region": "cn_en"
+      },
       {
         "id": "SCMP China Business:www.scmp.com/business/cryptocurrency/article/3377278/crypto-sees-poor-performance-year-top-investors-remain-split-over-bitcoin",
         "title": "As crypto sees poor performance this year, top investors remain split over bitcoin",
