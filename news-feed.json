@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T19:45:07.621Z",
+  "generatedAt": "2026-12-10T12:15:17.395Z",
   "highlights": {
     "na": [],
     "cn": [],
@@ -7,6 +7,66 @@
   },
   "panels": {
     "na": [
+      {
+        "id": "Artificial Lawyer:www.artificiallawyer.com/2026/12/10/when-institutional-knowledge-becomes-a-single-point-of-failure",
+        "title": "When Institutional Knowledge Becomes a Single Point of Failure",
+        "url": "https://www.artificiallawyer.com/2026/12/10/when-institutional-knowledge-becomes-a-single-point-of-failure/",
+        "source": "Artificial Lawyer",
+        "publishedAt": "2026-12-10T11:00:24.000Z",
+        "summary": "By Robb Hern, VP &#38; General Manager, Corporate Legal, LexisNexis. Picture a busy Tuesday. A sales leader needs a customer agreement reviewed by Friday. The ...",
+        "category": "updates",
+        "region": "na"
+      },
+      {
+        "id": "Artificial Lawyer:www.artificiallawyer.com/2026/12/10/proskauer-joins-ai-enabled-services-trend",
+        "title": "Proskauer Joins AI-Enabled Services Trend",
+        "url": "https://www.artificiallawyer.com/2026/12/10/proskauer-joins-ai-enabled-services-trend/",
+        "source": "Artificial Lawyer",
+        "publishedAt": "2026-12-10T09:07:33.000Z",
+        "summary": "The list of law firms now developing AI-enabled special modules or productised service lines is growing rapidly, with Proskauer joining in with the launch of ...",
+        "category": "tools",
+        "region": "na"
+      },
+      {
+        "id": "Artificial Lawyer:www.artificiallawyer.com/2026/12/10/full-stack-ai-what-it-takes-to-complete-legal-work",
+        "title": "Full-Stack AI: What It Takes to Complete Legal Work",
+        "url": "https://www.artificiallawyer.com/2026/12/10/full-stack-ai-what-it-takes-to-complete-legal-work/",
+        "source": "Artificial Lawyer",
+        "publishedAt": "2026-12-10T07:40:44.000Z",
+        "summary": "By Niko Grupen and Julio Pereyra, Harvey. Building AI for complex legal work requires teams to test what an agent produces and use the results ...",
+        "category": "updates",
+        "region": "na"
+      },
+      {
+        "id": "ABA Journal:www.abajournal.com/web/article/from&",
+        "title": "From Barre to Bar: Ballet dancer who leaped to law career has all the right moves",
+        "url": "https://www.abajournal.com/web/article/from&#45;barre&#45;to&#45;bar/?utm_source=feeds&utm_medium=rss&utm_campaign=site_rss_feeds",
+        "source": "ABA Journal",
+        "publishedAt": "2026-12-09T21:04:00.000Z",
+        "summary": "",
+        "category": "updates",
+        "region": "na"
+      },
+      {
+        "id": "ABA Journal:www.abajournal.com/voice/article/are&",
+        "title": "Are lawyers subject to excessive ethical obligations?",
+        "url": "https://www.abajournal.com/voice/article/are&#45;lawyers&#45;subject&#45;to&#45;excessive&#45;ethical&#45;obligations/?utm_source=feeds&utm_medium=rss&utm_campaign=site_rss_feeds",
+        "source": "ABA Journal",
+        "publishedAt": "2026-12-09T20:19:00.000Z",
+        "summary": "",
+        "category": "updates",
+        "region": "na"
+      },
+      {
+        "id": "ABA Journal:www.abajournal.com/web/article/lawyer&",
+        "title": "Lawyer faces suspension after being accused of selling client drugs, receiving them as payment",
+        "url": "https://www.abajournal.com/web/article/lawyer&#45;faces&#45;suspension&#45;after&#45;being&#45;accused&#45;of&#45;selling&#45;client&#45;drugs&#45;and&#45;receiving&#45;them&#45;as&#45;a&#45;payment/?utm_source=feeds&utm_medium=rss&utm_campaign=site_rss_feeds",
+        "source": "ABA Journal",
+        "publishedAt": "2026-12-09T19:54:00.000Z",
+        "summary": "",
+        "category": "updates",
+        "region": "na"
+      },
       {
         "id": "ABA Journal:www.abajournal.com/news/article/texas&",
         "title": "Attorney pleads guilty to cyberstalking BigLaw lawyer",
@@ -108,26 +168,6 @@
         "region": "na"
       },
       {
-        "id": "ABA Journal:www.abajournal.com/news/article/bar&",
-        "title": "Bar candidates impacted by Washington exam cancellation receive refunds",
-        "url": "https://www.abajournal.com/news/article/bar&#45;candidates&#45;impacted&#45;by&#45;washington&#45;cancellation&#45;receive&#45;refunds/?utm_source=feeds&utm_medium=rss&utm_campaign=site_rss_feeds",
-        "source": "ABA Journal",
-        "publishedAt": "2026-12-08T16:34:00.000Z",
-        "summary": "",
-        "category": "updates",
-        "region": "na"
-      },
-      {
-        "id": "ABA Journal:www.abajournal.com/news/article/clios&",
-        "title": "Clio&#8217;s new AI platform aims to ease burden on judges, court staff",
-        "url": "https://www.abajournal.com/news/article/clios&#45;new&#45;AI&#45;platform&#45;aims&#45;to&#45;ease&#45;burden&#45;on&#45;judges&#45;and&#45;court&#45;staff/?utm_source=feeds&utm_medium=rss&utm_campaign=site_rss_feeds",
-        "source": "ABA Journal",
-        "publishedAt": "2026-12-08T16:23:00.000Z",
-        "summary": "",
-        "category": "tools",
-        "region": "na"
-      },
-      {
         "id": "LawSites:www.lawnext.com/2026/12/study-estimates-2-of-federal-court-opinions-are-written-with-the-assistance-of-ai.html",
         "title": "Study Estimates 2% of Federal Court Opinions are Written with the Assistance of AI",
         "url": "https://www.lawnext.com/2026/12/study-estimates-2-of-federal-court-opinions-are-written-with-the-assistance-of-ai.html",
@@ -198,26 +238,6 @@
         "region": "na"
       },
       {
-        "id": "Artificial Lawyer:www.artificiallawyer.com/2026/12/07/bill-ackmans-pershing-square-switches-to-legora-pre-ipo",
-        "title": "Bill Ackman’s Pershing Square Switches to Legora Pre-IPO",
-        "url": "https://www.artificiallawyer.com/2026/12/07/bill-ackmans-pershing-square-switches-to-legora-pre-ipo/",
-        "source": "Artificial Lawyer",
-        "publishedAt": "2026-12-07T07:42:45.000Z",
-        "summary": "Famously outspoken billionaire investor, Bill Ackman, who runs Pershing Square, shook the legal AI market last night by announcing his inhouse team was switching from ...",
-        "category": "updates",
-        "region": "na"
-      },
-      {
-        "id": "Artificial Lawyer:www.artificiallawyer.com/2026/12/04/thomson-1-1-llm-simpson-does-ai-netdocuments",
-        "title": "Thomson 1.1 LLM, Simpson Does AI, Netdocuments +",
-        "url": "https://www.artificiallawyer.com/2026/12/04/thomson-1-1-llm-simpson-does-ai-netdocuments/",
-        "source": "Artificial Lawyer",
-        "publishedAt": "2026-12-04T08:50:35.000Z",
-        "summary": "We start this week’s Wrap with news that Thomson Reuters has rolled out a faster and improved version of its own LLM &#8211; Thomson 1.1, ...",
-        "category": "updates",
-        "region": "na"
-      },
-      {
         "id": "LawSites:www.lawnext.com/2026/12/aba-website-goes-down-due-to-ai-powered-attacks.html",
         "title": "ABA Website Goes Down Due to AI-Powered Attacks",
         "url": "https://www.lawnext.com/2026/12/aba-website-goes-down-due-to-ai-powered-attacks.html",
@@ -235,16 +255,6 @@
         "publishedAt": "2026-12-03T15:00:32.000Z",
         "summary": "Nitro Software today released the Nitro Automate App, a desktop application that lets users build automated PDF document workflows without writing code. The company also released a Model Context Protocol (MCP) integratio",
         "category": "tools",
-        "region": "na"
-      },
-      {
-        "id": "Artificial Lawyer:www.artificiallawyer.com/2026/12/03/netdocuments-webinar-the-taxonomy-challenge-dec-17",
-        "title": "Netdocuments Webinar: The Taxonomy Challenge – Dec 17",
-        "url": "https://www.artificiallawyer.com/2026/12/03/netdocuments-webinar-the-taxonomy-challenge-dec-17/",
-        "source": "Artificial Lawyer",
-        "publishedAt": "2026-12-03T10:00:11.000Z",
-        "summary": "On December 17, Netdocuments, in association with Artificial Lawyer, will be holding a special knowledge management webinar all about ‘Tackling the Taxonomy Challenge’. In this ...",
-        "category": "updates",
         "region": "na"
       },
       {
@@ -1196,19 +1206,69 @@
         "summary": "Learn how Cursor uses GPT-5.",
         "category": "updates",
         "region": "na"
-      },
-      {
-        "id": "OpenAI News:openai.com/index/color-health",
-        "title": "Using GPT-4o reasoning to transform cancer care",
-        "url": "https://openai.com/index/color-health",
-        "source": "OpenAI News",
-        "publishedAt": "2024-06-17T04:15:00.000Z",
-        "summary": "Color Health is working with OpenAI to pioneer a new way of accelerating cancer patients’ access to treatment. Their new Cancer Copilot application uses GPT-4o to identify missing diagnostics and create tailored workup p",
-        "category": "tools",
-        "region": "na"
       }
     ],
     "cn": [
+      {
+        "id": "InfoQ China:www.infoq.cn/article/pzokzfrtertru2h4xtdh",
+        "title": "跑分不及GPT Image 2.6，但网友实测发现 Nano Banana 3 更有生产力",
+        "url": "https://www.infoq.cn/article/PZOkZFrteRTrU2H4XtDH?utm_source=rss&utm_medium=article",
+        "source": "InfoQ China",
+        "publishedAt": "2026-12-10T18:41:51.000Z",
+        "summary": "点击查看原文>",
+        "category": "updates",
+        "region": "cn"
+      },
+      {
+        "id": "InfoQ China:www.infoq.cn/article/cnexhxqg6zpa3wlmqh6k",
+        "title": "Claude 写了 800 行脚完成迁移，备份却挂了 48 小时：Yelp 复盘 EKS 上云的隐藏风险",
+        "url": "https://www.infoq.cn/article/CNexhxQG6zPA3WLMQH6K?utm_source=rss&utm_medium=article",
+        "source": "InfoQ China",
+        "publishedAt": "2026-12-10T14:00:00.000Z",
+        "summary": "点击查看原文>",
+        "category": "updates",
+        "region": "cn"
+      },
+      {
+        "id": "InfoQ China:www.infoq.cn/article/dd9ekweqlqqyxirdajyf",
+        "title": "谷歌全面放开企业级 Agent，把 OpenAI 和 Claude 变成自家插件",
+        "url": "https://www.infoq.cn/article/dd9EKWeQLqQYxIRDAJYf?utm_source=rss&utm_medium=article",
+        "source": "InfoQ China",
+        "publishedAt": "2026-12-10T12:00:00.000Z",
+        "summary": "点击查看原文>",
+        "category": "updates",
+        "region": "cn"
+      },
+      {
+        "id": "InfoQ China:www.infoq.cn/article/sivvaxns3e0tku0zd0ry",
+        "title": "AI Infra 的下一场效率革命：从极致优化到自我进化",
+        "url": "https://www.infoq.cn/article/SiVVAXNS3e0tKu0zD0rY?utm_source=rss&utm_medium=article",
+        "source": "InfoQ China",
+        "publishedAt": "2026-12-10T10:00:00.000Z",
+        "summary": "点击查看原文>",
+        "category": "updates",
+        "region": "cn"
+      },
+      {
+        "id": "InfoQ China:www.infoq.cn/article/yo0cece8fejujzodrfm2",
+        "title": "谷歌如何将 GKE API 超时问题追溯到 Linux 内核中的一个 TCP 漏洞",
+        "url": "https://www.infoq.cn/article/yO0cECe8FEjuJZODrFM2?utm_source=rss&utm_medium=article",
+        "source": "InfoQ China",
+        "publishedAt": "2026-12-10T10:00:00.000Z",
+        "summary": "点击查看原文>",
+        "category": "updates",
+        "region": "cn"
+      },
+      {
+        "id": "InfoQ China:www.infoq.cn/article/kgvshfx3oedckq0rxelm",
+        "title": "机器人开始自己改代码了！港大罗平团队成功率提升近40%，超越 GPT-6 Astra",
+        "url": "https://www.infoq.cn/article/KgVsHfX3OEDCkQ0rXELM?utm_source=rss&utm_medium=article",
+        "source": "InfoQ China",
+        "publishedAt": "2026-12-10T08:00:00.000Z",
+        "summary": "点击查看原文>",
+        "category": "updates",
+        "region": "cn"
+      },
       {
         "id": "InfoQ China:www.infoq.cn/article/21oodbfcfk9s5hm8grxk",
         "title": "“Vibe Coding 坑死人”：明星平台突然停服，留给150万用户一堆跑不通的AI代码",
@@ -1218,29 +1278,29 @@
         "summary": "点击查看原文>",
         "category": "updates",
         "region": "cn"
-      },
-      {
-        "id": "InfoQ China:www.infoq.cn/article/4f6lmwhr64pry1heo9fz",
-        "title": "基于 Amazon Bedrock AgentCore，SailPoint 如何实现 AI Agent 的身份安全治理",
-        "url": "https://www.infoq.cn/article/4f6lMwhr64pRY1hEo9FZ?utm_source=rss&utm_medium=article",
-        "source": "InfoQ China",
-        "publishedAt": "2026-12-09T14:07:45.000Z",
-        "summary": "点击查看原文>",
-        "category": "updates",
-        "region": "cn"
-      },
-      {
-        "id": "InfoQ China:www.infoq.cn/article/caeqbkgbtj8qbehobdei",
-        "title": "Amazon Bedrock AgentCore Identity 正式推出：为 AI Agent 规模化应用提供身份安全保障",
-        "url": "https://www.infoq.cn/article/CaeqbkGbTJ8qbeHOBdeI?utm_source=rss&utm_medium=article",
-        "source": "InfoQ China",
-        "publishedAt": "2026-12-09T11:31:22.000Z",
-        "summary": "点击查看原文>",
-        "category": "updates",
-        "region": "cn"
       }
     ],
     "cn_en": [
+      {
+        "id": "SCMP China Business:www.scmp.com/tech/article/3377612/chinese-ai-champion-deepseek-said-target-us250-billion-valuation-shanghai-ipo",
+        "title": "Chinese AI champion DeepSeek said to target US$250 billion valuation in Shanghai IPO",
+        "url": "https://www.scmp.com/tech/article/3377612/chinese-ai-champion-deepseek-said-target-us250-billion-valuation-shanghai-ipo",
+        "source": "SCMP China Business",
+        "publishedAt": "2026-12-10T10:42:05.000Z",
+        "summary": "Chinese ⁠artificial intelligence start-up DeepSeek is seeking a valuation of around US$250 billion in an initial public offering (IPO) and aims to file documents for the planned Shanghai listing by early February next ye",
+        "category": "updates",
+        "region": "cn_en"
+      },
+      {
+        "id": "SCMP China Business:www.scmp.com/tech/policy/article/3377526/southeast-asias-data-centre-boom-hits-wall-amid-us-curbs-chinas-chip-access-sources",
+        "title": "Southeast Asia’s data centre boom hits wall amid US curbs on China’s chip access: sources",
+        "url": "https://www.scmp.com/tech/policy/article/3377526/southeast-asias-data-centre-boom-hits-wall-amid-us-curbs-chinas-chip-access-sources",
+        "source": "SCMP China Business",
+        "publishedAt": "2026-12-10T08:00:21.000Z",
+        "summary": "A wave of construction halts has swept through Southeast Asia’s booming data centre sector – a key offshore computing hub for Chinese tech giants – as developers pause projects following new US restrictions on remote acc",
+        "category": "updates",
+        "region": "cn_en"
+      },
       {
         "id": "SCMP China Business:www.scmp.com/tech/big-tech/article/3377415/alibaba-overhauls-operations-ai-driven-restructuring-uniting-enterprise-teams",
         "title": "Alibaba overhauls operations in AI-driven restructuring, uniting enterprise teams",
