@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T12:15:17.395Z",
+  "generatedAt": "2026-12-11T08:46:14.246Z",
   "highlights": {
     "na": [],
     "cn": [],
@@ -7,6 +7,106 @@
   },
   "panels": {
     "na": [
+      {
+        "id": "ABA Journal:www.abajournal.com/web/article/arkansas&",
+        "title": "Arkansas law schools, bar prep companies will support lawyers needing to retake bar exam",
+        "url": "https://www.abajournal.com/web/article/arkansas&#45;law&#45;schools&#45;bar&#45;prep&#45;companies&#45;will&#45;support&#45;lawyers&#45;needing&#45;to&#45;retake&#45;bar&#45;exam/?utm_source=feeds&utm_medium=rss&utm_campaign=site_rss_feeds",
+        "source": "ABA Journal",
+        "publishedAt": "2026-12-10T18:49:00.000Z",
+        "summary": "",
+        "category": "updates",
+        "region": "na"
+      },
+      {
+        "id": "ABA Journal:www.abajournal.com/news/article/arkansas&",
+        "title": "Arkansas attorneys suspended in bar exam scandal want answers",
+        "url": "https://www.abajournal.com/news/article/arkansas&#45;attorneys&#45;suspended&#45;in&#45;bar&#45;exam&#45;scandal&#45;want&#45;answers/?utm_source=feeds&utm_medium=rss&utm_campaign=site_rss_feeds",
+        "source": "ABA Journal",
+        "publishedAt": "2026-12-10T16:42:00.000Z",
+        "summary": "",
+        "category": "updates",
+        "region": "na"
+      },
+      {
+        "id": "ABA Journal:www.abajournal.com/news/article/judge&",
+        "title": "Judge resigns from bench following threats of ‘should be hung’",
+        "url": "https://www.abajournal.com/news/article/judge&#45;retires&#45;from&#45;florida&#45;5th&#45;circuit&#45;following&#45;threats&#45;of&#45;should&#45;be&#45;hung/?utm_source=feeds&utm_medium=rss&utm_campaign=site_rss_feeds",
+        "source": "ABA Journal",
+        "publishedAt": "2026-12-10T16:12:00.000Z",
+        "summary": "",
+        "category": "updates",
+        "region": "na"
+      },
+      {
+        "id": "ABA Journal:www.abajournal.com/news/article/ncbe&",
+        "title": "Arkansas used bad data in suspension orders, NCBE says",
+        "url": "https://www.abajournal.com/news/article/ncbe&#45;says&#45;arkansas&#45;used&#45;bad&#45;data&#45;in&#45;suspension&#45;orders/?utm_source=feeds&utm_medium=rss&utm_campaign=site_rss_feeds",
+        "source": "ABA Journal",
+        "publishedAt": "2026-12-10T15:41:00.000Z",
+        "summary": "",
+        "category": "updates",
+        "region": "na"
+      },
+      {
+        "id": "ABA Journal:www.abajournal.com/news/article/law&",
+        "title": "Law students pass on first-choice schools because of federal loan caps, new survey finds",
+        "url": "https://www.abajournal.com/news/article/law&#45;students&#45;are&#45;passing&#45;on&#45;first&#45;choice&#45;schools&#45;due&#45;to&#45;federal&#45;loan&#45;caps&#45;survey&#45;finds/?utm_source=feeds&utm_medium=rss&utm_campaign=site_rss_feeds",
+        "source": "ABA Journal",
+        "publishedAt": "2026-12-10T15:24:00.000Z",
+        "summary": "",
+        "category": "updates",
+        "region": "na"
+      },
+      {
+        "id": "ABA Journal:www.abajournal.com/news/article/milbank&",
+        "title": "Milbank ups the ante with &#8216;supplemental special bonus&#8217; for associates",
+        "url": "https://www.abajournal.com/news/article/milbank&#45;ups&#45;the&#45;ante&#45;with&#45;supplemental&#45;special&#45;bonus&#45;for&#45;associates/?utm_source=feeds&utm_medium=rss&utm_campaign=site_rss_feeds",
+        "source": "ABA Journal",
+        "publishedAt": "2026-12-10T15:13:00.000Z",
+        "summary": "",
+        "category": "updates",
+        "region": "na"
+      },
+      {
+        "id": "Artificial Lawyer:www.artificiallawyer.com/2026/12/10/proof-that-ai-is-changing-how-inhouse-lawyers-work",
+        "title": "Proof That AI Is Changing How Inhouse Lawyers Work",
+        "url": "https://www.artificiallawyer.com/2026/12/10/proof-that-ai-is-changing-how-inhouse-lawyers-work/",
+        "source": "Artificial Lawyer",
+        "publishedAt": "2026-12-10T14:09:11.000Z",
+        "summary": "A major report by Spellbook provides solid proof that AI is changing how inhouse lawyers work. The pioneering company noted that lawyers using the platform ...",
+        "category": "tools",
+        "region": "na"
+      },
+      {
+        "id": "LawSites:www.lawnext.com/2026/12/introhive-adds-new-task-specific-relationship-tools-to-its-mcp-server-for-faster-answers-in-claude-and-copilot.html",
+        "title": "Introhive Adds New Task-Specific Relationship Tools to Its MCP Server, for Faster Answers in Claude and Copilot",
+        "url": "https://www.lawnext.com/2026/12/introhive-adds-new-task-specific-relationship-tools-to-its-mcp-server-for-faster-answers-in-claude-and-copilot.html",
+        "source": "LawSites",
+        "publishedAt": "2026-12-10T14:08:47.000Z",
+        "summary": "Introhive, a relationship-intelligence platform for professional services firms, has added new workflow capabilities to its Model Context Protocol (MCP) server designed to more specifically address the questions professi",
+        "category": "tools",
+        "region": "na"
+      },
+      {
+        "id": "ABA Journal:www.abajournal.com/web/article/game&",
+        "title": "Game On! Move over, Grand Theft Auto VI, there’s a new Supreme Court game in town",
+        "url": "https://www.abajournal.com/web/article/game&#45;on/?utm_source=feeds&utm_medium=rss&utm_campaign=site_rss_feeds",
+        "source": "ABA Journal",
+        "publishedAt": "2026-12-10T13:23:00.000Z",
+        "summary": "",
+        "category": "updates",
+        "region": "na"
+      },
+      {
+        "id": "ABA Journal:www.abajournal.com/web/article/department&",
+        "title": "Department of Education revokes ABA council&#8217;s accreditation powers",
+        "url": "https://www.abajournal.com/web/article/department&#45;of&#45;education&#45;strips&#45;aba&#45;council&#45;of&#45;accreditation&#45;powers/?utm_source=feeds&utm_medium=rss&utm_campaign=site_rss_feeds",
+        "source": "ABA Journal",
+        "publishedAt": "2026-12-10T13:00:00.000Z",
+        "summary": "",
+        "category": "updates",
+        "region": "na"
+      },
       {
         "id": "Artificial Lawyer:www.artificiallawyer.com/2026/12/10/when-institutional-knowledge-becomes-a-single-point-of-failure",
         "title": "When Institutional Knowledge Becomes a Single Point of Failure",
@@ -58,82 +158,12 @@
         "region": "na"
       },
       {
-        "id": "ABA Journal:www.abajournal.com/web/article/lawyer&",
-        "title": "Lawyer faces suspension after being accused of selling client drugs, receiving them as payment",
-        "url": "https://www.abajournal.com/web/article/lawyer&#45;faces&#45;suspension&#45;after&#45;being&#45;accused&#45;of&#45;selling&#45;client&#45;drugs&#45;and&#45;receiving&#45;them&#45;as&#45;a&#45;payment/?utm_source=feeds&utm_medium=rss&utm_campaign=site_rss_feeds",
-        "source": "ABA Journal",
-        "publishedAt": "2026-12-09T19:54:00.000Z",
-        "summary": "",
-        "category": "updates",
-        "region": "na"
-      },
-      {
-        "id": "ABA Journal:www.abajournal.com/news/article/texas&",
-        "title": "Attorney pleads guilty to cyberstalking BigLaw lawyer",
-        "url": "https://www.abajournal.com/news/article/texas&#45;attorney&#45;pleads&#45;guilty&#45;to&#45;cyberstalking&#45;biglaw&#45;lawyer/?utm_source=feeds&utm_medium=rss&utm_campaign=site_rss_feeds",
-        "source": "ABA Journal",
-        "publishedAt": "2026-12-09T18:06:00.000Z",
-        "summary": "",
-        "category": "updates",
-        "region": "na"
-      },
-      {
-        "id": "ABA Journal:www.abajournal.com/web/article/want&",
-        "title": "Want to support the ABA&#8217;s charitable work this holiday season?",
-        "url": "https://www.abajournal.com/web/article/want&#45;to&#45;support&#45;the&#45;abas&#45;charitable&#45;work&#45;this&#45;holiday&#45;season/?utm_source=feeds&utm_medium=rss&utm_campaign=site_rss_feeds",
-        "source": "ABA Journal",
-        "publishedAt": "2026-12-09T17:52:00.000Z",
-        "summary": "",
-        "category": "updates",
-        "region": "na"
-      },
-      {
-        "id": "ABA Journal:www.abajournal.com/news/article/nearly&",
-        "title": "Nearly half of US workers aren&#8217;t telling lawyers they use AI, new research shows",
-        "url": "https://www.abajournal.com/news/article/nearly&#45;half&#45;of&#45;u.s&#45;workers&#45;arent&#45;telling&#45;lawyers&#45;they&#45;use&#45;ai&#45;new&#45;research&#45;shows/?utm_source=feeds&utm_medium=rss&utm_campaign=site_rss_feeds",
-        "source": "ABA Journal",
-        "publishedAt": "2026-12-09T17:40:00.000Z",
-        "summary": "",
-        "category": "articles",
-        "region": "na"
-      },
-      {
         "id": "LawSites:www.lawnext.com/2026/12/jason-boehmig-on-building-agi-for-law-at-openai.html",
         "title": "Jason Boehmig on Building AGI for Law at OpenAI",
         "url": "https://www.lawnext.com/2026/12/jason-boehmig-on-building-agi-for-law-at-openai.html",
         "source": "LawSites",
         "publishedAt": "2026-12-09T17:09:04.000Z",
         "summary": "Last June, Jason Boehmig took on a new job, joining OpenAI as the general manager leading the company&#8217;s push into the legal industry. His LinkedIn tagline puts it more bluntly. It says he&#8217;s building AGI for l",
-        "category": "updates",
-        "region": "na"
-      },
-      {
-        "id": "ABA Journal:www.abajournal.com/news/article/trump&",
-        "title": "Trump federal court nominee rated &#8216;not qualified&#8217; by ABA committee advances",
-        "url": "https://www.abajournal.com/news/article/trump&#45;federal&#45;court&#45;nominee&#45;rated&#45;not&#45;qualified&#45;by&#45;aba&#45;advances/?utm_source=feeds&utm_medium=rss&utm_campaign=site_rss_feeds",
-        "source": "ABA Journal",
-        "publishedAt": "2026-12-09T16:59:00.000Z",
-        "summary": "",
-        "category": "updates",
-        "region": "na"
-      },
-      {
-        "id": "ABA Journal:www.abajournal.com/news/article/city&",
-        "title": "City College of San Francisco&#8217;s top attorney quits as state bar clarifies rules",
-        "url": "https://www.abajournal.com/news/article/city&#45;college&#45;of&#45;san&#45;franciscos&#45;top&#45;attorney&#45;quits&#45;as&#45;state&#45;bar&#45;clarifies&#45;rules/?utm_source=feeds&utm_medium=rss&utm_campaign=site_rss_feeds",
-        "source": "ABA Journal",
-        "publishedAt": "2026-12-09T16:08:00.000Z",
-        "summary": "",
-        "category": "updates",
-        "region": "na"
-      },
-      {
-        "id": "ABA Journal:www.abajournal.com/legalrebels/article/rebels&",
-        "title": "The Year That Was in Legal Tech: AI, money and more AI",
-        "url": "https://www.abajournal.com/legalrebels/article/rebels&#45;podcast&#45;episode&#45;131/?utm_source=feeds&utm_medium=rss&utm_campaign=site_rss_feeds",
-        "source": "ABA Journal",
-        "publishedAt": "2026-12-09T15:22:00.000Z",
-        "summary": "",
         "category": "updates",
         "region": "na"
       },
@@ -154,16 +184,6 @@
         "source": "Artificial Lawyer",
         "publishedAt": "2026-12-09T07:40:17.000Z",
         "summary": "By David Jones, BD Director, UK Legal, BigHand. For generations, the law firm pyramid has been the industry’s basic operating model. A relatively small number ...",
-        "category": "updates",
-        "region": "na"
-      },
-      {
-        "id": "ABA Journal:www.abajournal.com/news/article/mariah&",
-        "title": "Mariah Carey&#8217;s holiday classic &#8216;All I Want for Christmas Is You&#8217; wins nearly $600K in attorney fees",
-        "url": "https://www.abajournal.com/news/article/mariah&#45;carey&#45;christmas&#45;classic&#45;wins&#45;600k&#45;in&#45;attorneys&#45;fees/?utm_source=feeds&utm_medium=rss&utm_campaign=site_rss_feeds",
-        "source": "ABA Journal",
-        "publishedAt": "2026-12-08T17:09:00.000Z",
-        "summary": "",
         "category": "updates",
         "region": "na"
       },
@@ -224,16 +244,6 @@
         "source": "Artificial Lawyer",
         "publishedAt": "2026-12-07T10:22:14.000Z",
         "summary": "We’ve seen Crosby insure its paralegal agent, now Redberry is offering insurance for all types of agents used in a business, including ones for legal ...",
-        "category": "updates",
-        "region": "na"
-      },
-      {
-        "id": "Artificial Lawyer:www.artificiallawyer.com/2026/12/07/legora-seeks-365k-inhouse-lawyer-to-support-ipo",
-        "title": "Legora Seeks $365k Inhouse Lawyer to Support IPO",
-        "url": "https://www.artificiallawyer.com/2026/12/07/legora-seeks-365k-inhouse-lawyer-to-support-ipo/",
-        "source": "Artificial Lawyer",
-        "publishedAt": "2026-12-07T08:57:10.000Z",
-        "summary": "Legora is advertising for a Head of Corporate Legal who will help the company ‘as we prepare to operate as a public company’. The candidate ...",
         "category": "updates",
         "region": "na"
       },
@@ -1178,16 +1188,6 @@
         "region": "na"
       },
       {
-        "id": "LawSites:www.lawnext.com/2026/08/universal-migrator-helps-aggressive-startups-onboard-customers-quicker.html",
-        "title": "Universal Migrator helps aggressive startups onboard customers quicker",
-        "url": "https://www.lawnext.com/2026/08/universal-migrator-helps-aggressive-startups-onboard-customers-quicker.html",
-        "source": "LawSites",
-        "publishedAt": "2026-08-11T17:00:13.000Z",
-        "summary": "For ambitious software startups, winning a new customer is only the beginning. The next challenge is getting that customer fully operational before delays, technical complications, or a difficult data migration undermine",
-        "category": "updates",
-        "region": "na"
-      },
-      {
         "id": "OpenAI News:openai.com/index/gpt-5-6-preferred-model-microsoft-365-copilot",
         "title": "GPT-5.6 is now the preferred model in Microsoft 365 Copilot",
         "url": "https://openai.com/index/gpt-5-6-preferred-model-microsoft-365-copilot",
@@ -1210,6 +1210,46 @@
     ],
     "cn": [
       {
+        "id": "InfoQ China:www.infoq.cn/article/fqxlc0c3mgvk2xqkqfvf",
+        "title": "AI 带来 5–10 倍研发提速，为什么他们没走“减人降本”的路？",
+        "url": "https://www.infoq.cn/article/FQXLC0c3MgVK2xqKQfvf?utm_source=rss&utm_medium=article",
+        "source": "InfoQ China",
+        "publishedAt": "2026-12-11T15:48:39.000Z",
+        "summary": "点击查看原文>",
+        "category": "updates",
+        "region": "cn"
+      },
+      {
+        "id": "InfoQ China:www.infoq.cn/article/xpe4iampk3usmh5itu0b",
+        "title": "业务都在自己搭 Agent，技术团队该做什么？一次 Quick 共创实验",
+        "url": "https://www.infoq.cn/article/xPe4iaMpK3USmh5iTu0b?utm_source=rss&utm_medium=article",
+        "source": "InfoQ China",
+        "publishedAt": "2026-12-11T15:37:16.000Z",
+        "summary": "点击查看原文>",
+        "category": "updates",
+        "region": "cn"
+      },
+      {
+        "id": "InfoQ China:www.infoq.cn/article/lvsbyo4uey6mai0xfoof",
+        "title": "企业级自研 Agent 平台如何从 0 到 1、从 1 到 10：HClaw 货拉拉实践｜AICon北京",
+        "url": "https://www.infoq.cn/article/LVSBYo4UEY6mai0XfOOf?utm_source=rss&utm_medium=article",
+        "source": "InfoQ China",
+        "publishedAt": "2026-12-11T15:00:00.000Z",
+        "summary": "点击查看原文>",
+        "category": "updates",
+        "region": "cn"
+      },
+      {
+        "id": "InfoQ China:www.infoq.cn/article/kgaot6gg1xsozkkogusp",
+        "title": "DoorDash 把大模型搜索费用砍了 98%，但拼信息时效性，还是原生搜索赢了",
+        "url": "https://www.infoq.cn/article/kgAOT6gg1xsOzKKoGUsp?utm_source=rss&utm_medium=article",
+        "source": "InfoQ China",
+        "publishedAt": "2026-12-11T14:00:00.000Z",
+        "summary": "点击查看原文>",
+        "category": "updates",
+        "region": "cn"
+      },
+      {
         "id": "InfoQ China:www.infoq.cn/article/pzokzfrtertru2h4xtdh",
         "title": "跑分不及GPT Image 2.6，但网友实测发现 Nano Banana 3 更有生产力",
         "url": "https://www.infoq.cn/article/PZOkZFrteRTrU2H4XtDH?utm_source=rss&utm_medium=article",
@@ -1221,7 +1261,7 @@
       },
       {
         "id": "InfoQ China:www.infoq.cn/article/cnexhxqg6zpa3wlmqh6k",
-        "title": "Claude 写了 800 行脚完成迁移，备份却挂了 48 小时：Yelp 复盘 EKS 上云的隐藏风险",
+        "title": "Claude 写了 800 行脚本完成迁移，备份却挂了 48 小时：Yelp 复盘 EKS 上云的隐藏风险",
         "url": "https://www.infoq.cn/article/CNexhxQG6zPA3WLMQH6K?utm_source=rss&utm_medium=article",
         "source": "InfoQ China",
         "publishedAt": "2026-12-10T14:00:00.000Z",
@@ -1238,46 +1278,6 @@
         "summary": "点击查看原文>",
         "category": "updates",
         "region": "cn"
-      },
-      {
-        "id": "InfoQ China:www.infoq.cn/article/sivvaxns3e0tku0zd0ry",
-        "title": "AI Infra 的下一场效率革命：从极致优化到自我进化",
-        "url": "https://www.infoq.cn/article/SiVVAXNS3e0tKu0zD0rY?utm_source=rss&utm_medium=article",
-        "source": "InfoQ China",
-        "publishedAt": "2026-12-10T10:00:00.000Z",
-        "summary": "点击查看原文>",
-        "category": "updates",
-        "region": "cn"
-      },
-      {
-        "id": "InfoQ China:www.infoq.cn/article/yo0cece8fejujzodrfm2",
-        "title": "谷歌如何将 GKE API 超时问题追溯到 Linux 内核中的一个 TCP 漏洞",
-        "url": "https://www.infoq.cn/article/yO0cECe8FEjuJZODrFM2?utm_source=rss&utm_medium=article",
-        "source": "InfoQ China",
-        "publishedAt": "2026-12-10T10:00:00.000Z",
-        "summary": "点击查看原文>",
-        "category": "updates",
-        "region": "cn"
-      },
-      {
-        "id": "InfoQ China:www.infoq.cn/article/kgvshfx3oedckq0rxelm",
-        "title": "机器人开始自己改代码了！港大罗平团队成功率提升近40%，超越 GPT-6 Astra",
-        "url": "https://www.infoq.cn/article/KgVsHfX3OEDCkQ0rXELM?utm_source=rss&utm_medium=article",
-        "source": "InfoQ China",
-        "publishedAt": "2026-12-10T08:00:00.000Z",
-        "summary": "点击查看原文>",
-        "category": "updates",
-        "region": "cn"
-      },
-      {
-        "id": "InfoQ China:www.infoq.cn/article/21oodbfcfk9s5hm8grxk",
-        "title": "“Vibe Coding 坑死人”：明星平台突然停服，留给150万用户一堆跑不通的AI代码",
-        "url": "https://www.infoq.cn/article/21oodbFCfk9S5Hm8GRxK?utm_source=rss&utm_medium=article",
-        "source": "InfoQ China",
-        "publishedAt": "2026-12-09T15:37:16.000Z",
-        "summary": "点击查看原文>",
-        "category": "updates",
-        "region": "cn"
       }
     ],
     "cn_en": [
@@ -1288,16 +1288,6 @@
         "source": "SCMP China Business",
         "publishedAt": "2026-12-10T10:42:05.000Z",
         "summary": "Chinese ⁠artificial intelligence start-up DeepSeek is seeking a valuation of around US$250 billion in an initial public offering (IPO) and aims to file documents for the planned Shanghai listing by early February next ye",
-        "category": "updates",
-        "region": "cn_en"
-      },
-      {
-        "id": "SCMP China Business:www.scmp.com/tech/policy/article/3377526/southeast-asias-data-centre-boom-hits-wall-amid-us-curbs-chinas-chip-access-sources",
-        "title": "Southeast Asia’s data centre boom hits wall amid US curbs on China’s chip access: sources",
-        "url": "https://www.scmp.com/tech/policy/article/3377526/southeast-asias-data-centre-boom-hits-wall-amid-us-curbs-chinas-chip-access-sources",
-        "source": "SCMP China Business",
-        "publishedAt": "2026-12-10T08:00:21.000Z",
-        "summary": "A wave of construction halts has swept through Southeast Asia’s booming data centre sector – a key offshore computing hub for Chinese tech giants – as developers pause projects following new US restrictions on remote acc",
         "category": "updates",
         "region": "cn_en"
       },
@@ -1318,16 +1308,6 @@
         "source": "SCMP China Business",
         "publishedAt": "2026-12-08T23:00:15.000Z",
         "summary": "Cryptocurrencies have become one of this year’s worst-performing asset classes amid concerns over AI’s threat to encryption, hitting Hong Kong’s growing digital-asset investor base as market heavyweights remain divided o",
-        "category": "updates",
-        "region": "cn_en"
-      },
-      {
-        "id": "SCMP China Business:www.scmp.com/plus/business/article/3377136/ais-cybersecurity-concerns-just-keep-growing",
-        "title": "AI’s cybersecurity concerns just keep on growing",
-        "url": "https://www.scmp.com/plus/business/article/3377136/ais-cybersecurity-concerns-just-keep-growing",
-        "source": "SCMP China Business",
-        "publishedAt": "2026-12-07T09:10:39.000Z",
-        "summary": "DeepSeek signalled that it may no longer offer downloads of cutting-edge artificial intelligence (AI) models as it became the first Chinese AI developer to publish a formal risk-management framework amid rising global cy",
         "category": "updates",
         "region": "cn_en"
       }
