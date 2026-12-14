@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T02:58:51.902Z",
+  "generatedAt": "2026-12-14T23:59:30.079Z",
   "highlights": {
     "na": [],
     "cn": [],
@@ -8,6 +8,86 @@
   "panels": {
     "na": [
       {
+        "id": "ABA Journal:www.abajournal.com/voice/article/helping&",
+        "title": "The importance of personal connection in personal injury cases",
+        "url": "https://www.abajournal.com/voice/article/helping&#45;injured&#45;polish&#45;speaking&#45;workers&#45;in&#45;new&#45;york&#45;the&#45;importance&#45;of&#45;personal&#45;connection/?utm_source=feeds&utm_medium=rss&utm_campaign=site_rss_feeds",
+        "source": "ABA Journal",
+        "publishedAt": "2026-12-14T18:58:00.000Z",
+        "summary": "",
+        "category": "updates",
+        "region": "na"
+      },
+      {
+        "id": "ABA Journal:www.abajournal.com/news/article/judge&",
+        "title": "Judge weighs lawyer accountability in Jay-Z false rape claims",
+        "url": "https://www.abajournal.com/news/article/judge&#45;weighs&#45;lawyer&#45;accountability&#45;in&#45;jay&#45;z&#45;false&#45;rape&#45;claims/?utm_source=feeds&utm_medium=rss&utm_campaign=site_rss_feeds",
+        "source": "ABA Journal",
+        "publishedAt": "2026-12-14T17:24:00.000Z",
+        "summary": "",
+        "category": "updates",
+        "region": "na"
+      },
+      {
+        "id": "ABA Journal:www.abajournal.com/news/article/california&",
+        "title": "Judge disciplined after presiding over DUI cases while intoxicated, judicial commission says",
+        "url": "https://www.abajournal.com/news/article/california&#45;judge&#45;disciplined&#45;after&#45;presiding&#45;over&#45;dui&#45;cases&#45;while&#45;intoxicated/?utm_source=feeds&utm_medium=rss&utm_campaign=site_rss_feeds",
+        "source": "ABA Journal",
+        "publishedAt": "2026-12-14T16:11:00.000Z",
+        "summary": "",
+        "category": "updates",
+        "region": "na"
+      },
+      {
+        "id": "ABA Journal:www.abajournal.com/web/article/the&",
+        "title": "National accreditor status for council of ABA Legal Ed was revoked; now what?",
+        "url": "https://www.abajournal.com/web/article/the&#45;council&#45;for&#45;legal&#45;eds&#45;national&#45;accreditor&#45;status&#45;was&#45;revoked&#45;now&#45;what/?utm_source=feeds&utm_medium=rss&utm_campaign=site_rss_feeds",
+        "source": "ABA Journal",
+        "publishedAt": "2026-12-14T16:00:00.000Z",
+        "summary": "",
+        "category": "updates",
+        "region": "na"
+      },
+      {
+        "id": "ABA Journal:www.abajournal.com/news/article/making&",
+        "title": "‘Making a Murderer’ subject Brendan Dassey asks for early release from life sentence",
+        "url": "https://www.abajournal.com/news/article/making&#45;a&#45;murderer&#45;subject&#45;brendan&#45;dassey&#45;asks&#45;for&#45;early&#45;release&#45;from&#45;life&#45;sentence/?utm_source=feeds&utm_medium=rss&utm_campaign=site_rss_feeds",
+        "source": "ABA Journal",
+        "publishedAt": "2026-12-14T15:47:00.000Z",
+        "summary": "",
+        "category": "tools",
+        "region": "na"
+      },
+      {
+        "id": "ABA Journal:www.abajournal.com/news/article/law&",
+        "title": "Law firm lends its name to college football bowl game",
+        "url": "https://www.abajournal.com/news/article/law&#45;firm&#45;lends&#45;its&#45;name&#45;to&#45;college&#45;football&#45;bowl&#45;game/?utm_source=feeds&utm_medium=rss&utm_campaign=site_rss_feeds",
+        "source": "ABA Journal",
+        "publishedAt": "2026-12-14T15:34:00.000Z",
+        "summary": "",
+        "category": "updates",
+        "region": "na"
+      },
+      {
+        "id": "Artificial Lawyer:www.artificiallawyer.com/2026/12/14/absorb-the-knowledge-the-borg-understand-legal-ai",
+        "title": "Absorb the Knowledge! &#8211; The Borg Understand Legal AI",
+        "url": "https://www.artificiallawyer.com/2026/12/14/absorb-the-knowledge-the-borg-understand-legal-ai/",
+        "source": "Artificial Lawyer",
+        "publishedAt": "2026-12-14T09:23:56.000Z",
+        "summary": "When I joined the world of strategy consulting in 2008, the primary merger goal of law firms was to boost their geographical footprint. Today, there ...",
+        "category": "updates",
+        "region": "na"
+      },
+      {
+        "id": "Artificial Lawyer:www.artificiallawyer.com/2026/12/14/ai-wont-transform-legal-services-unless-clients-take-the-lead",
+        "title": "AI Won’t Transform Legal Services Unless Clients Take the Lead",
+        "url": "https://www.artificiallawyer.com/2026/12/14/ai-wont-transform-legal-services-unless-clients-take-the-lead/",
+        "source": "Artificial Lawyer",
+        "publishedAt": "2026-12-14T07:46:10.000Z",
+        "summary": "By Simon Black. &#160; The legal profession needs less AI hype and more tangible benefits for clients. The real opportunity is not simply to make ...",
+        "category": "updates",
+        "region": "na"
+      },
+      {
         "id": "ABA Journal:www.abajournal.com/news/article/mangiones&",
         "title": "Judge strikes Mangione’s double jeopardy defense, opens path for state trial",
         "url": "https://www.abajournal.com/news/article/mangiones&#45;double&#45;jeopardy&#45;defense&#45;rejected&#45;by&#45;judge/?utm_source=feeds&utm_medium=rss&utm_campaign=site_rss_feeds",
@@ -15,16 +95,6 @@
         "publishedAt": "2026-12-11T18:41:00.000Z",
         "summary": "",
         "category": "updates",
-        "region": "na"
-      },
-      {
-        "id": "ABA Journal:www.abajournal.com/news/article/law&",
-        "title": "Law firms expect to significantly up spending on AI through 2028, new report shows",
-        "url": "https://www.abajournal.com/news/article/law&#45;firms&#45;expect&#45;to&#45;significantly&#45;up&#45;spending&#45;on&#45;ai&#45;through&#45;2028&#45;new&#45;report&#45;shows/?utm_source=feeds&utm_medium=rss&utm_campaign=site_rss_feeds",
-        "source": "ABA Journal",
-        "publishedAt": "2026-12-11T16:56:00.000Z",
-        "summary": "",
-        "category": "articles",
         "region": "na"
       },
       {
@@ -48,62 +118,12 @@
         "region": "na"
       },
       {
-        "id": "ABA Journal:www.abajournal.com/news/article/hogan&",
-        "title": "Hogan Lovells Cadwalader, Cahill Gordon announce merger",
-        "url": "https://www.abajournal.com/news/article/hogan&#45;lovells&#45;cadwalader&#45;cahill&#45;gordon&#45;announce&#45;merger/?utm_source=feeds&utm_medium=rss&utm_campaign=site_rss_feeds",
-        "source": "ABA Journal",
-        "publishedAt": "2026-12-11T16:06:00.000Z",
-        "summary": "",
-        "category": "updates",
-        "region": "na"
-      },
-      {
-        "id": "ABA Journal:www.abajournal.com/news/article/could&",
-        "title": "Could Commission on Colleges and Universities be next law school accreditor?",
-        "url": "https://www.abajournal.com/news/article/could&#45;commission&#45;on&#45;colleges&#45;and&#45;universities&#45;be&#45;the&#45;next&#45;law&#45;school&#45;accreditor/?utm_source=feeds&utm_medium=rss&utm_campaign=site_rss_feeds",
-        "source": "ABA Journal",
-        "publishedAt": "2026-12-11T15:53:00.000Z",
-        "summary": "",
-        "category": "updates",
-        "region": "na"
-      },
-      {
-        "id": "ABA Journal:www.abajournal.com/news/article/fighters&",
-        "title": "Fighters, coach charged in UFC fight-rigging scheme",
-        "url": "https://www.abajournal.com/news/article/fighters&#45;coach&#45;charged&#45;in&#45;ufc&#45;fight&#45;rigging&#45;scheme/?utm_source=feeds&utm_medium=rss&utm_campaign=site_rss_feeds",
-        "source": "ABA Journal",
-        "publishedAt": "2026-12-11T15:27:00.000Z",
-        "summary": "",
-        "category": "updates",
-        "region": "na"
-      },
-      {
         "id": "Artificial Lawyer:www.artificiallawyer.com/2026/12/11/ai-to-cut-associate-hiring-netdocuments-taxonomy-webinar",
         "title": "AI to Cut Associate Hiring, Netdocuments Taxonomy Webinar +",
         "url": "https://www.artificiallawyer.com/2026/12/11/ai-to-cut-associate-hiring-netdocuments-taxonomy-webinar/",
         "source": "Artificial Lawyer",
         "publishedAt": "2026-12-11T08:48:17.000Z",
         "summary": "We start this week’s Wrap with data from Citi and Hildebrandt that says the majority of large law firm leaders expect to have fewer first ...",
-        "category": "updates",
-        "region": "na"
-      },
-      {
-        "id": "ABA Journal:www.abajournal.com/web/article/arkansas&",
-        "title": "Arkansas law schools, bar prep companies will support lawyers needing to retake bar exam",
-        "url": "https://www.abajournal.com/web/article/arkansas&#45;law&#45;schools&#45;bar&#45;prep&#45;companies&#45;will&#45;support&#45;lawyers&#45;needing&#45;to&#45;retake&#45;bar&#45;exam/?utm_source=feeds&utm_medium=rss&utm_campaign=site_rss_feeds",
-        "source": "ABA Journal",
-        "publishedAt": "2026-12-10T18:49:00.000Z",
-        "summary": "",
-        "category": "updates",
-        "region": "na"
-      },
-      {
-        "id": "ABA Journal:www.abajournal.com/news/article/judge&",
-        "title": "Judge resigns from bench following threats of ‘should be hung’",
-        "url": "https://www.abajournal.com/news/article/judge&#45;retires&#45;from&#45;florida&#45;5th&#45;circuit&#45;following&#45;threats&#45;of&#45;should&#45;be&#45;hung/?utm_source=feeds&utm_medium=rss&utm_campaign=site_rss_feeds",
-        "source": "ABA Journal",
-        "publishedAt": "2026-12-10T16:12:00.000Z",
-        "summary": "",
         "category": "updates",
         "region": "na"
       },
@@ -205,26 +225,6 @@
         "publishedAt": "2026-12-08T10:08:24.000Z",
         "summary": "Looks like it’s Legora’s month&#8230;.They’ve now announced they plan to launch a permanent team in Ireland after serving the market remotely. This also follows the ...",
         "category": "tools",
-        "region": "na"
-      },
-      {
-        "id": "Artificial Lawyer:www.artificiallawyer.com/2026/12/08/beamon-ai-launches-deepjur-legal-research-platform",
-        "title": "Beamon AI Launches DeepJur Legal Research Platform",
-        "url": "https://www.artificiallawyer.com/2026/12/08/beamon-ai-launches-deepjur-legal-research-platform/",
-        "source": "Artificial Lawyer",
-        "publishedAt": "2026-12-08T09:09:01.000Z",
-        "summary": "Beamon AI – which is part of Bryter &#8211; has launched a new legal research platform, DeepJur, designed to work with AI agents. The move ...",
-        "category": "tools",
-        "region": "na"
-      },
-      {
-        "id": "Artificial Lawyer:www.artificiallawyer.com/2026/12/08/everyone-in-legal-is-getting-faster-thats-the-problem",
-        "title": "Everyone in Legal is Getting Faster, That&#8217;s the Problem",
-        "url": "https://www.artificiallawyer.com/2026/12/08/everyone-in-legal-is-getting-faster-thats-the-problem/",
-        "source": "Artificial Lawyer",
-        "publishedAt": "2026-12-08T07:43:33.000Z",
-        "summary": "By Jerry Zhou, Co-Founder &#38; CEO, Supio. When every firm can buy the same speed, speed stops being the advantage. I grew up reading Isaac ...",
-        "category": "updates",
         "region": "na"
       },
       {
@@ -1210,41 +1210,21 @@
     ],
     "cn": [
       {
-        "id": "InfoQ China:www.infoq.cn/article/tdse9qkhfqdxuy5k7nj9",
-        "title": "机器人“ChatGPT 时刻”或大幅提前！大晓机器人董事长王晓刚：具身智能不存在卖模型的生意",
-        "url": "https://www.infoq.cn/article/tdSe9QkHfQDXuy5k7Nj9?utm_source=rss&utm_medium=article",
+        "id": "InfoQ China:www.infoq.cn/article/wsolfmmypsronhxjjfqw",
+        "title": "不抽帧、不上云，如何让多模态大模型实时看懂视频？",
+        "url": "https://www.infoq.cn/article/WSolFmmYpsRoNhxjjFqw?utm_source=rss&utm_medium=article",
         "source": "InfoQ China",
-        "publishedAt": "2026-12-14T10:34:46.000Z",
+        "publishedAt": "2026-12-14T16:31:53.000Z",
         "summary": "点击查看原文>",
         "category": "updates",
         "region": "cn"
       },
       {
-        "id": "InfoQ China:www.infoq.cn/article/j1iqnxpkyyfw6e6xvp6c",
-        "title": "“人机协作还不如 AI 单干？”微软亚洲研究院重新思考 Agent 时代的人机分工",
-        "url": "https://www.infoq.cn/article/J1iQNXpkyyFw6E6xVP6C?utm_source=rss&utm_medium=article",
+        "id": "InfoQ China:www.infoq.cn/article/rj7irfhhxdy5ppndcpqh",
+        "title": "IDE 退居二线、自家 Coding Agent 难敌 Claude Code：JetBrains 复盘败局与出路",
+        "url": "https://www.infoq.cn/article/RJ7irfhhxdy5PpNDCpQh?utm_source=rss&utm_medium=article",
         "source": "InfoQ China",
-        "publishedAt": "2026-12-14T10:27:39.000Z",
-        "summary": "点击查看原文>",
-        "category": "updates",
-        "region": "cn"
-      },
-      {
-        "id": "InfoQ China:www.infoq.cn/article/hr1ydpbdiqemstufqvoo",
-        "title": "企业 Agent 生产化实践：异构运行、多 Agent 协作与统一治理｜AICon北京",
-        "url": "https://www.infoq.cn/article/HR1ydPBDiqemSTuFqvOO?utm_source=rss&utm_medium=article",
-        "source": "InfoQ China",
-        "publishedAt": "2026-12-14T10:00:00.000Z",
-        "summary": "点击查看原文>",
-        "category": "updates",
-        "region": "cn"
-      },
-      {
-        "id": "InfoQ China:www.infoq.cn/article/kgaot6gg1xsozkkogusp",
-        "title": "DoorDash 把大模型搜索费用砍了 98%，但拼信息时效性，还是原生搜索赢了",
-        "url": "https://www.infoq.cn/article/kgAOT6gg1xsOzKKoGUsp?utm_source=rss&utm_medium=article",
-        "source": "InfoQ China",
-        "publishedAt": "2026-12-11T14:00:00.000Z",
+        "publishedAt": "2026-12-14T11:32:10.000Z",
         "summary": "点击查看原文>",
         "category": "updates",
         "region": "cn"
