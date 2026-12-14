@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T10:58:00.982Z",
+  "generatedAt": "2026-12-14T02:58:51.902Z",
   "highlights": {
     "na": [],
     "cn": [],
@@ -88,16 +88,6 @@
         "region": "na"
       },
       {
-        "id": "Clio Blog:www.clio.com/blog/employment-law-fifty-states-one-deadline-where-vincent-fits-in",
-        "title": "Employment Law, Fifty States, One Deadline: Where Vincent Fits In",
-        "url": "https://www.clio.com/blog/employment-law-fifty-states-one-deadline-where-vincent-fits-in/",
-        "source": "Clio Blog",
-        "publishedAt": "2026-12-11T00:00:00.000Z",
-        "summary": "Employment work repeats, but the law underneath it changes. Here's how Vincent helps with both.",
-        "category": "updates",
-        "region": "na"
-      },
-      {
         "id": "ABA Journal:www.abajournal.com/web/article/arkansas&",
         "title": "Arkansas law schools, bar prep companies will support lawyers needing to retake bar exam",
         "url": "https://www.abajournal.com/web/article/arkansas&#45;law&#45;schools&#45;bar&#45;prep&#45;companies&#45;will&#45;support&#45;lawyers&#45;needing&#45;to&#45;retake&#45;bar&#45;exam/?utm_source=feeds&utm_medium=rss&utm_campaign=site_rss_feeds",
@@ -164,36 +154,6 @@
         "source": "Artificial Lawyer",
         "publishedAt": "2026-12-10T07:40:44.000Z",
         "summary": "By Niko Grupen and Julio Pereyra, Harvey. Building AI for complex legal work requires teams to test what an agent produces and use the results ...",
-        "category": "updates",
-        "region": "na"
-      },
-      {
-        "id": "Clio Blog:www.clio.com/blog/clio-scaling-document-search",
-        "title": "How Clio Scaled Document Search to Billions of Files",
-        "url": "https://www.clio.com/blog/clio-scaling-document-search/",
-        "source": "Clio Blog",
-        "publishedAt": "2026-12-10T00:00:00.000Z",
-        "summary": "Learn how Clio moved document search to Elasticsearch and built flexible tagging and smart file naming for billions of documents.",
-        "category": "updates",
-        "region": "na"
-      },
-      {
-        "id": "Clio Blog:www.clio.com/blog/ai-end-of-billable-hour",
-        "title": "Is AI the End of the Billable Hour? Why Flat Fees Are Gaining Ground",
-        "url": "https://www.clio.com/blog/ai-end-of-billable-hour/",
-        "source": "Clio Blog",
-        "publishedAt": "2026-12-10T00:00:00.000Z",
-        "summary": "AI is breaking the link between time and value in legal billing. See where flat fees fit the ethics rules and the data.",
-        "category": "updates",
-        "region": "na"
-      },
-      {
-        "id": "Clio Blog:www.clio.com/blog/unethical-not-to-use-ai",
-        "title": "Is It Unethical for Lawyers Not to Use AI?",
-        "url": "https://www.clio.com/blog/unethical-not-to-use-ai/",
-        "source": "Clio Blog",
-        "publishedAt": "2026-12-10T00:00:00.000Z",
-        "summary": "Competence, fee rules, and judges all shape whether lawyers can ethically avoid AI. See what the rules require and what the data shows.",
         "category": "updates",
         "region": "na"
       },
@@ -298,16 +258,6 @@
         "region": "na"
       },
       {
-        "id": "Clio Blog:www.clio.com/blog/the-release-report-november-2026",
-        "title": "The Release Report: November 2026",
-        "url": "https://www.clio.com/blog/the-release-report-november-2026/",
-        "source": "Clio Blog",
-        "publishedAt": "2026-12-03T00:00:00.000Z",
-        "summary": "November brings updates to both Vincent and Clio Operate that make the work easier to pull together, review, and account for.",
-        "category": "tools",
-        "region": "na"
-      },
-      {
         "id": "LawSites:www.lawnext.com/2026/12/spellbook-unveils-new-brand-identity-positions-itself-as-infrastructure-for-contracts.html",
         "title": "Spellbook Unveils New Brand Identity, Positions Itself as &#8216;Infrastructure for Contracts&#8217;",
         "url": "https://www.lawnext.com/2026/12/spellbook-unveils-new-brand-identity-positions-itself-as-infrastructure-for-contracts.html",
@@ -354,16 +304,6 @@
         "source": "LawSites",
         "publishedAt": "2026-11-24T14:36:11.000Z",
         "summary": "Applications are now open for a spot in the 11th annual Startup Alley at ABA TECHSHOW, a competition that has helped catapult the success of a long list of legal technology startups and that is the featured opening event",
-        "category": "updates",
-        "region": "na"
-      },
-      {
-        "id": "Clio Blog:www.clio.com/blog/ai-value-based-pricing-small-law-firm",
-        "title": "Value-Based Legal Pricing: How One Small Firm Earns More Without Billing More Hours",
-        "url": "https://www.clio.com/blog/ai-value-based-pricing-small-law-firm/",
-        "source": "Clio Blog",
-        "publishedAt": "2026-11-24T00:00:00.000Z",
-        "summary": "See how Marlowe Law paired Clio Work and AltFee to turn AI efficiency into more profitable pricing and higher revenue.",
         "category": "updates",
         "region": "na"
       },
@@ -508,26 +448,6 @@
         "region": "na"
       },
       {
-        "id": "Clio Blog:www.clio.com/blog/clio-integration-award-winners-2026",
-        "title": "Meet the 2026 Clio Integration Award Winners: RedactifyAI, AltFee, and Querious",
-        "url": "https://www.clio.com/blog/clio-integration-award-winners-2026/",
-        "source": "Clio Blog",
-        "publishedAt": "2026-11-10T00:00:00.000Z",
-        "summary": "From AI redaction to smarter pricing and real-time meeting support, 2026 Clio Integration Award winners show legal tech working together.",
-        "category": "updates",
-        "region": "na"
-      },
-      {
-        "id": "Clio Blog:www.clio.com/blog/visualizations-in-vincent",
-        "title": "Introducing Visualizations in Vincent",
-        "url": "https://www.clio.com/blog/visualizations-in-vincent/",
-        "source": "Clio Blog",
-        "publishedAt": "2026-11-10T00:00:00.000Z",
-        "summary": "Turn litigation data, contract information and corporate structures into clear, useful visuals all within Vincent.",
-        "category": "updates",
-        "region": "na"
-      },
-      {
         "id": "LawSites:www.lawnext.com/2026/11/founder-nikki-shaver-to-leave-legaltech-hub-investor-jeroen-plink-to-step-in-announces-strategic-partnership-with-baretzbrunelle.html",
         "title": "Founder Nikki Shaver to Leave Legaltech Hub, Investor Jeroen Plink to Step In, Announces Strategic Partnership with Baretz+Brunelle",
         "url": "https://www.lawnext.com/2026/11/founder-nikki-shaver-to-leave-legaltech-hub-investor-jeroen-plink-to-step-in-announces-strategic-partnership-with-baretzbrunelle.html",
@@ -545,16 +465,6 @@
         "publishedAt": "2026-11-05T16:57:01.000Z",
         "summary": "As I have reported here, the legal technology company Clio is making a big push into the judiciary. It wants to develop AI tools to make judges’ jobs easier, and it has even trademarked the phrase “judiciary-grade AI.” T",
         "category": "updates",
-        "region": "na"
-      },
-      {
-        "id": "Clio Blog:www.clio.com/blog/the-release-report-october-2026",
-        "title": "The Release Report: October 2026",
-        "url": "https://www.clio.com/blog/the-release-report-october-2026/",
-        "source": "Clio Blog",
-        "publishedAt": "2026-11-04T00:00:00.000Z",
-        "summary": "From a shared workspace for your matter to a draft in the right voice, Vincent supports your work at every stage.",
-        "category": "tools",
         "region": "na"
       },
       {
@@ -1206,9 +1116,129 @@
         "summary": "Did you know that the law practice management company Smokeball is named for a famous court case — Carlill v. Carbolic Smoke Ball Co. — that stands for the proposition that a company has a duty to deliver on its promises",
         "category": "updates",
         "region": "na"
+      },
+      {
+        "id": "LawSites:www.lawnext.com/2026/08/clio-docket-is-now-in-clio-work-combining-an-ai-workspace-with-access-to-more-than-1-billion-court-filings.html",
+        "title": "Clio Docket Is Now In Clio Work, Combining An AI Workspace with Access to More Than 1 Billion Court Filings",
+        "url": "https://www.lawnext.com/2026/08/clio-docket-is-now-in-clio-work-combining-an-ai-workspace-with-access-to-more-than-1-billion-court-filings.html",
+        "source": "LawSites",
+        "publishedAt": "2026-08-18T17:00:28.000Z",
+        "summary": "When Clio acquired vLex in 2025, a key asset it gained was Docket Alarm, one of the world’s largest litigation databases containing more than 1 billion filings from federal and state courts. At the ClioCon user conferenc",
+        "category": "updates",
+        "region": "na"
+      },
+      {
+        "id": "LawSites:www.lawnext.com/2026/08/having-already-launched-a-claude-connector-trellis-extends-ai-access-to-its-court-data-with-chatgpt-plugin-and-its-own-chat-tool.html",
+        "title": "Having Already Launched A Claude Connector, Trellis Extends AI Access to Its Court Data with ChatGPT Plugin and Its Own Chat Tool",
+        "url": "https://www.lawnext.com/2026/08/having-already-launched-a-claude-connector-trellis-extends-ai-access-to-its-court-data-with-chatgpt-plugin-and-its-own-chat-tool.html",
+        "source": "LawSites",
+        "publishedAt": "2026-08-17T15:57:44.000Z",
+        "summary": "Trellis, a legal research company that provides state trial court data and insights, has expanded agentic AI access to its data with a new plugin for OpenAI&#8217;s ChatGPT and a native assistant called Trellis Chat, bot",
+        "category": "tools",
+        "region": "na"
+      },
+      {
+        "id": "LawSites:www.lawnext.com/2026/08/work-done-in-harvey-now-creates-time-entries-in-aderants-itimekeep-thanks-to-new-integration.html",
+        "title": "Work Done In Harvey Now Creates Time Entries In Aderant&#8217;s iTimekeep, Thanks To New Integration",
+        "url": "https://www.lawnext.com/2026/08/work-done-in-harvey-now-creates-time-entries-in-aderants-itimekeep-thanks-to-new-integration.html",
+        "source": "LawSites",
+        "publishedAt": "2026-08-17T13:44:59.000Z",
+        "summary": "Perform legal work in Harvey, get a draft time entry created automatically in Aderant&#8217;s iTimekeep. That is the upshot of a integration announced today by the two companies. With the integration, law firms that are ",
+        "category": "updates",
+        "region": "na"
+      },
+      {
+        "id": "LawSites:www.lawnext.com/2026/08/deepjudge-releases-an-open-protocol-for-passing-users-and-their-context-between-ai-products-with-harvey-and-thomson-reuters-on-board.html",
+        "title": "DeepJudge Releases an Open Protocol for Passing Users – and Their Context – Between AI Products, with Harvey and Thomson Reuters On Board",
+        "url": "https://www.lawnext.com/2026/08/deepjudge-releases-an-open-protocol-for-passing-users-and-their-context-between-ai-products-with-harvey-and-thomson-reuters-on-board.html",
+        "source": "LawSites",
+        "publishedAt": "2026-08-13T13:00:21.000Z",
+        "summary": "DeepJudge, the Zurich-based enterprise search company that describes itself as the institutional intelligence platform for legal AI, today introduced the Agent Handoff Protocol, an open protocol designed to let users mov",
+        "category": "tools",
+        "region": "na"
+      },
+      {
+        "id": "LawSites:www.lawnext.com/2026/08/lawnext-lexisnexis-cto-greg-dickason-on-building-legal-ai-in-real-time-with-customers-in-its-new-innovation-lab.html",
+        "title": "LawNext: LexisNexis CTO Greg Dickason On Building Legal AI In Real Time with Customers in Its New Innovation Lab",
+        "url": "https://www.lawnext.com/2026/08/lawnext-lexisnexis-cto-greg-dickason-on-building-legal-ai-in-real-time-with-customers-in-its-new-innovation-lab.html",
+        "source": "LawSites",
+        "publishedAt": "2026-08-12T17:47:36.000Z",
+        "summary": "This week, LexisNexis announced the opening of its Customer Innovation Lab in New York City — a physical space where legal professionals, LexisNexis engineers, and AI companies such as OpenAI and Amazon Web Services sit ",
+        "category": "updates",
+        "region": "na"
+      },
+      {
+        "id": "LawSites:www.lawnext.com/2026/08/relativity-announces-clair-a-conversational-ai-for-lawyers-but-youll-have-to-wait-awhile-to-chat-with-it.html",
+        "title": "Relativity Announces claiR, A Conversational AI for Lawyers, But You&#8217;ll Have to Wait Awhile to Chat with It",
+        "url": "https://www.lawnext.com/2026/08/relativity-announces-clair-a-conversational-ai-for-lawyers-but-youll-have-to-wait-awhile-to-chat-with-it.html",
+        "source": "LawSites",
+        "publishedAt": "2026-08-12T14:00:12.000Z",
+        "summary": "Relativity today announced Relativity claiR, a conversational AI interface that lets lawyers ask plain-language questions across an entire RelativityOne matter and get back answers with citations to the underlying record",
+        "category": "updates",
+        "region": "na"
+      },
+      {
+        "id": "OpenAI News:openai.com/index/gpt-5-6-preferred-model-microsoft-365-copilot",
+        "title": "GPT-5.6 is now the preferred model in Microsoft 365 Copilot",
+        "url": "https://openai.com/index/gpt-5-6-preferred-model-microsoft-365-copilot",
+        "source": "OpenAI News",
+        "publishedAt": "2026-07-09T13:00:00.000Z",
+        "summary": "Learn how GPT-5.6 powers Microsoft 365 Copilot with stronger AI capabilities across Word, Excel, PowerPoint, Chat, and Cowork for faster, higher-quality work.",
+        "category": "tools",
+        "region": "na"
+      },
+      {
+        "id": "OpenAI News:openai.com/index/gpt-5-cursor",
+        "title": "How Cursor uses GPT-5",
+        "url": "https://openai.com/index/gpt-5-cursor",
+        "source": "OpenAI News",
+        "publishedAt": "2025-08-07T00:00:00.000Z",
+        "summary": "Learn how Cursor uses GPT-5.",
+        "category": "updates",
+        "region": "na"
+      },
+      {
+        "id": "OpenAI News:openai.com/index/color-health",
+        "title": "Using GPT-4o reasoning to transform cancer care",
+        "url": "https://openai.com/index/color-health",
+        "source": "OpenAI News",
+        "publishedAt": "2024-06-17T04:15:00.000Z",
+        "summary": "Color Health is working with OpenAI to pioneer a new way of accelerating cancer patients’ access to treatment. Their new Cancer Copilot application uses GPT-4o to identify missing diagnostics and create tailored workup p",
+        "category": "tools",
+        "region": "na"
       }
     ],
     "cn": [
+      {
+        "id": "InfoQ China:www.infoq.cn/article/tdse9qkhfqdxuy5k7nj9",
+        "title": "机器人“ChatGPT 时刻”或大幅提前！大晓机器人董事长王晓刚：具身智能不存在卖模型的生意",
+        "url": "https://www.infoq.cn/article/tdSe9QkHfQDXuy5k7Nj9?utm_source=rss&utm_medium=article",
+        "source": "InfoQ China",
+        "publishedAt": "2026-12-14T10:34:46.000Z",
+        "summary": "点击查看原文>",
+        "category": "updates",
+        "region": "cn"
+      },
+      {
+        "id": "InfoQ China:www.infoq.cn/article/j1iqnxpkyyfw6e6xvp6c",
+        "title": "“人机协作还不如 AI 单干？”微软亚洲研究院重新思考 Agent 时代的人机分工",
+        "url": "https://www.infoq.cn/article/J1iQNXpkyyFw6E6xVP6C?utm_source=rss&utm_medium=article",
+        "source": "InfoQ China",
+        "publishedAt": "2026-12-14T10:27:39.000Z",
+        "summary": "点击查看原文>",
+        "category": "updates",
+        "region": "cn"
+      },
+      {
+        "id": "InfoQ China:www.infoq.cn/article/hr1ydpbdiqemstufqvoo",
+        "title": "企业 Agent 生产化实践：异构运行、多 Agent 协作与统一治理｜AICon北京",
+        "url": "https://www.infoq.cn/article/HR1ydPBDiqemSTuFqvOO?utm_source=rss&utm_medium=article",
+        "source": "InfoQ China",
+        "publishedAt": "2026-12-14T10:00:00.000Z",
+        "summary": "点击查看原文>",
+        "category": "updates",
+        "region": "cn"
+      },
       {
         "id": "InfoQ China:www.infoq.cn/article/kgaot6gg1xsozkkogusp",
         "title": "DoorDash 把大模型搜索费用砍了 98%，但拼信息时效性，还是原生搜索赢了",
@@ -1229,16 +1259,6 @@
         "publishedAt": "2026-12-10T10:42:05.000Z",
         "summary": "Chinese ⁠artificial intelligence start-up DeepSeek is seeking a valuation of around US$250 billion in an initial public offering (IPO) and aims to file documents for the planned Shanghai listing by early February next ye",
         "category": "updates",
-        "region": "cn_en"
-      },
-      {
-        "id": "SCMP China Business:www.scmp.com/tech/big-tech/article/3377415/alibaba-overhauls-operations-ai-driven-restructuring-uniting-enterprise-teams",
-        "title": "Alibaba overhauls operations in AI-driven restructuring, uniting enterprise teams",
-        "url": "https://www.scmp.com/tech/big-tech/article/3377415/alibaba-overhauls-operations-ai-driven-restructuring-uniting-enterprise-teams",
-        "source": "SCMP China Business",
-        "publishedAt": "2026-12-09T08:30:10.000Z",
-        "summary": "Alibaba Group Holding is bringing its workplace and developer software businesses into a single unit in a major artificial intelligence-driven restructuring. The new enterprise AI division, CEO Eddie Wu Yongming announce",
-        "category": "tools",
         "region": "cn_en"
       }
     ]
