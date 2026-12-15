@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T23:59:30.079Z",
+  "generatedAt": "2026-12-15T18:57:44.092Z",
   "highlights": {
     "na": [],
     "cn": [],
@@ -8,21 +8,131 @@
   "panels": {
     "na": [
       {
-        "id": "ABA Journal:www.abajournal.com/voice/article/helping&",
-        "title": "The importance of personal connection in personal injury cases",
-        "url": "https://www.abajournal.com/voice/article/helping&#45;injured&#45;polish&#45;speaking&#45;workers&#45;in&#45;new&#45;york&#45;the&#45;importance&#45;of&#45;personal&#45;connection/?utm_source=feeds&utm_medium=rss&utm_campaign=site_rss_feeds",
+        "id": "ABA Journal:www.abajournal.com/news/article/lawyer&",
+        "title": "Lawyer impacted by Arkansas bar exam scandal asks state supreme court to nix plan to suspend licenses",
+        "url": "https://www.abajournal.com/news/article/lawyer&#45;impacted&#45;by&#45;arkansas&#45;bar&#45;exam&#45;scandal&#45;asks&#45;state&#45;supreme&#45;court&#45;to&#45;kill&#45;plan&#45;to&#45;suspend&#45;licenses/?utm_source=feeds&utm_medium=rss&utm_campaign=site_rss_feeds",
         "source": "ABA Journal",
-        "publishedAt": "2026-12-14T18:58:00.000Z",
+        "publishedAt": "2026-12-15T18:23:00.000Z",
         "summary": "",
         "category": "updates",
         "region": "na"
       },
       {
-        "id": "ABA Journal:www.abajournal.com/news/article/judge&",
-        "title": "Judge weighs lawyer accountability in Jay-Z false rape claims",
-        "url": "https://www.abajournal.com/news/article/judge&#45;weighs&#45;lawyer&#45;accountability&#45;in&#45;jay&#45;z&#45;false&#45;rape&#45;claims/?utm_source=feeds&utm_medium=rss&utm_campaign=site_rss_feeds",
+        "id": "OpenAI News:openai.com/index/dynamic-weird-machine-programming",
+        "title": "Dynamic Weird Machine Programming",
+        "url": "https://openai.com/index/dynamic-weird-machine-programming",
+        "source": "OpenAI News",
+        "publishedAt": "2026-12-15T18:00:00.000Z",
+        "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+        "category": "updates",
+        "region": "na"
+      },
+      {
+        "id": "ABA Journal:www.abajournal.com/news/article/support&",
+        "title": "Support for death penalty reaches historic low, new report says",
+        "url": "https://www.abajournal.com/news/article/support&#45;for&#45;the&#45;death&#45;penalty&#45;reaches&#45;historic&#45;low&#45;new&#45;report&#45;says/?utm_source=feeds&utm_medium=rss&utm_campaign=site_rss_feeds",
         "source": "ABA Journal",
-        "publishedAt": "2026-12-14T17:24:00.000Z",
+        "publishedAt": "2026-12-15T17:11:00.000Z",
+        "summary": "",
+        "category": "articles",
+        "region": "na"
+      },
+      {
+        "id": "ABA Journal:www.abajournal.com/news/article/kirkland&",
+        "title": "Kirkland hit with recent cyberattack; BigLaw continues to be targeted",
+        "url": "https://www.abajournal.com/news/article/kirkland&#45;hit&#45;with&#45;another&#45;cyberattack&#45;as&#45;biglaw&#45;is&#45;targeted/?utm_source=feeds&utm_medium=rss&utm_campaign=site_rss_feeds",
+        "source": "ABA Journal",
+        "publishedAt": "2026-12-15T16:54:00.000Z",
+        "summary": "",
+        "category": "updates",
+        "region": "na"
+      },
+      {
+        "id": "ABA Journal:www.abajournal.com/news/article/legal&",
+        "title": "Legal services platform approved for Arizona’s alternative business structure program",
+        "url": "https://www.abajournal.com/news/article/legal&#45;services&#45;platform&#45;approved&#45;for&#45;arizonas&#45;alternative&#45;business&#45;structure&#45;program/?utm_source=feeds&utm_medium=rss&utm_campaign=site_rss_feeds",
+        "source": "ABA Journal",
+        "publishedAt": "2026-12-15T16:06:00.000Z",
+        "summary": "",
+        "category": "tools",
+        "region": "na"
+      },
+      {
+        "id": "ABA Journal:www.abajournal.com/news/article/judge&",
+        "title": "Judge orders attorneys to pay over $53K for fake citations in Phoenix Suns case",
+        "url": "https://www.abajournal.com/news/article/judge&#45;orders&#45;attorneys&#45;to&#45;pay&#45;53k&#45;for&#45;fake&#45;citations&#45;in&#45;phoenix&#45;suns&#45;case/?utm_source=feeds&utm_medium=rss&utm_campaign=site_rss_feeds",
+        "source": "ABA Journal",
+        "publishedAt": "2026-12-15T15:49:00.000Z",
+        "summary": "",
+        "category": "updates",
+        "region": "na"
+      },
+      {
+        "id": "ABA Journal:www.abajournal.com/news/article/lawyers&",
+        "title": "Lawyers, firm accused of defrauding Louisiana hurricane victims",
+        "url": "https://www.abajournal.com/news/article/lawyers&#45;and&#45;firm&#45;accused&#45;of&#45;defrauding&#45;louisiana&#45;hurricane&#45;victims/?utm_source=feeds&utm_medium=rss&utm_campaign=site_rss_feeds",
+        "source": "ABA Journal",
+        "publishedAt": "2026-12-15T15:34:00.000Z",
+        "summary": "",
+        "category": "updates",
+        "region": "na"
+      },
+      {
+        "id": "LawSites:www.lawnext.com/2026/12/guest-post-five-actions-law-firms-can-still-take-to-improve-year-end-cash-flow.html",
+        "title": "Guest Post: Five Actions Law Firms Can Still Take to Improve Year-End Cash Flow",
+        "url": "https://www.lawnext.com/2026/12/guest-post-five-actions-law-firms-can-still-take-to-improve-year-end-cash-flow.html",
+        "source": "LawSites",
+        "publishedAt": "2026-12-15T14:08:03.000Z",
+        "summary": "Law firms have worked harder this year, while much of what they have earned is still sitting in the pipeline. Firms have until Dec. 31 to turn as much of it as possible into cash. Collections are not keeping pace with bi",
+        "category": "updates",
+        "region": "na"
+      },
+      {
+        "id": "LawSites:www.lawnext.com/2026/12/ip-solutions-company-questel-unveils-mcp-servers-for-its-orbit-and-equinox-corporate-platforms.html",
+        "title": "IP Solutions Company Questel Unveils MCP Servers for Its Orbit and Equinox Corporate Platforms",
+        "url": "https://www.lawnext.com/2026/12/ip-solutions-company-questel-unveils-mcp-servers-for-its-orbit-and-equinox-corporate-platforms.html",
+        "source": "LawSites",
+        "publishedAt": "2026-12-15T12:55:36.000Z",
+        "summary": "Questel, an intellectual property software and services company, today launched Model Context Protocol (MCP) servers that connect AI assistants such as Claude and ChatGPT to its two core platforms, enabling users to sear",
+        "category": "tools",
+        "region": "na"
+      },
+      {
+        "id": "Artificial Lawyer:www.artificiallawyer.com/2026/12/15/the-gardening-problem-your-tech-estate-is-overwhelming-you",
+        "title": "The Gardening Problem: Your Tech Estate Is Overwhelming You",
+        "url": "https://www.artificiallawyer.com/2026/12/15/the-gardening-problem-your-tech-estate-is-overwhelming-you/",
+        "source": "Artificial Lawyer",
+        "publishedAt": "2026-12-15T10:57:13.000Z",
+        "summary": "By Jennie Strickland, Clio. Technology is like gardening. Every solution you buy is a plant. You put it in the ground, and for as long ...",
+        "category": "updates",
+        "region": "na"
+      },
+      {
+        "id": "OpenAI News:openai.com/business/customer-stories/meesho-code-review-codex",
+        "title": "How Meesho lets AI clear low-risk pull requests",
+        "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+        "source": "OpenAI News",
+        "publishedAt": "2026-12-15T08:00:00.000Z",
+        "summary": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
+        "category": "updates",
+        "region": "na"
+      },
+      {
+        "id": "Artificial Lawyer:www.artificiallawyer.com/2026/12/15/artificial-lawyer-predictions-2027-part-one",
+        "title": "Artificial Lawyer Predictions 2027 &#8211; Part One",
+        "url": "https://www.artificiallawyer.com/2026/12/15/artificial-lawyer-predictions-2027-part-one/",
+        "source": "Artificial Lawyer",
+        "publishedAt": "2026-12-15T07:47:20.000Z",
+        "summary": "Welcome to Artificial Lawyer’s now famous annual predictions, featuring a range of invite-only views from experts across the sector. There are two questions: what will ...",
+        "category": "updates",
+        "region": "na"
+      },
+      {
+        "id": "ABA Journal:www.abajournal.com/voice/article/helping&",
+        "title": "The importance of personal connection in personal injury cases",
+        "url": "https://www.abajournal.com/voice/article/helping&#45;injured&#45;polish&#45;speaking&#45;workers&#45;in&#45;new&#45;york&#45;the&#45;importance&#45;of&#45;personal&#45;connection/?utm_source=feeds&utm_medium=rss&utm_campaign=site_rss_feeds",
+        "source": "ABA Journal",
+        "publishedAt": "2026-12-14T18:58:00.000Z",
         "summary": "",
         "category": "updates",
         "region": "na"
@@ -48,26 +158,6 @@
         "region": "na"
       },
       {
-        "id": "ABA Journal:www.abajournal.com/news/article/making&",
-        "title": "‘Making a Murderer’ subject Brendan Dassey asks for early release from life sentence",
-        "url": "https://www.abajournal.com/news/article/making&#45;a&#45;murderer&#45;subject&#45;brendan&#45;dassey&#45;asks&#45;for&#45;early&#45;release&#45;from&#45;life&#45;sentence/?utm_source=feeds&utm_medium=rss&utm_campaign=site_rss_feeds",
-        "source": "ABA Journal",
-        "publishedAt": "2026-12-14T15:47:00.000Z",
-        "summary": "",
-        "category": "tools",
-        "region": "na"
-      },
-      {
-        "id": "ABA Journal:www.abajournal.com/news/article/law&",
-        "title": "Law firm lends its name to college football bowl game",
-        "url": "https://www.abajournal.com/news/article/law&#45;firm&#45;lends&#45;its&#45;name&#45;to&#45;college&#45;football&#45;bowl&#45;game/?utm_source=feeds&utm_medium=rss&utm_campaign=site_rss_feeds",
-        "source": "ABA Journal",
-        "publishedAt": "2026-12-14T15:34:00.000Z",
-        "summary": "",
-        "category": "updates",
-        "region": "na"
-      },
-      {
         "id": "Artificial Lawyer:www.artificiallawyer.com/2026/12/14/absorb-the-knowledge-the-borg-understand-legal-ai",
         "title": "Absorb the Knowledge! &#8211; The Borg Understand Legal AI",
         "url": "https://www.artificiallawyer.com/2026/12/14/absorb-the-knowledge-the-borg-understand-legal-ai/",
@@ -84,36 +174,6 @@
         "source": "Artificial Lawyer",
         "publishedAt": "2026-12-14T07:46:10.000Z",
         "summary": "By Simon Black. &#160; The legal profession needs less AI hype and more tangible benefits for clients. The real opportunity is not simply to make ...",
-        "category": "updates",
-        "region": "na"
-      },
-      {
-        "id": "ABA Journal:www.abajournal.com/news/article/mangiones&",
-        "title": "Judge strikes Mangione’s double jeopardy defense, opens path for state trial",
-        "url": "https://www.abajournal.com/news/article/mangiones&#45;double&#45;jeopardy&#45;defense&#45;rejected&#45;by&#45;judge/?utm_source=feeds&utm_medium=rss&utm_campaign=site_rss_feeds",
-        "source": "ABA Journal",
-        "publishedAt": "2026-12-11T18:41:00.000Z",
-        "summary": "",
-        "category": "updates",
-        "region": "na"
-      },
-      {
-        "id": "ABA Journal:www.abajournal.com/news/article/arkansas&",
-        "title": "Arkansas bar exam score fiasco hits public defender&#8217;s office",
-        "url": "https://www.abajournal.com/news/article/arkansas&#45;bar&#45;exam&#45;score&#45;fiasco&#45;hits&#45;public&#45;defenders&#45;office/?utm_source=feeds&utm_medium=rss&utm_campaign=site_rss_feeds",
-        "source": "ABA Journal",
-        "publishedAt": "2026-12-11T16:35:00.000Z",
-        "summary": "",
-        "category": "updates",
-        "region": "na"
-      },
-      {
-        "id": "ABA Journal:www.abajournal.com/web/article/legal&",
-        "title": "ABA Legal Ed council refutes Department of Education&#8217;s claims after accreditation status pulled",
-        "url": "https://www.abajournal.com/web/article/legal&#45;ed&#45;council&#45;refutes&#45;department&#45;of&#45;educations&#45;claims&#45;after&#45;accreditation&#45;status&#45;pulled/?utm_source=feeds&utm_medium=rss&utm_campaign=site_rss_feeds",
-        "source": "ABA Journal",
-        "publishedAt": "2026-12-11T16:16:00.000Z",
-        "summary": "",
         "category": "updates",
         "region": "na"
       },
@@ -198,16 +258,6 @@
         "region": "na"
       },
       {
-        "id": "Artificial Lawyer:www.artificiallawyer.com/2026/12/09/bighand-predictions-ai-will-reshape-the-law-firm-pyramid",
-        "title": "BigHand Predictions: AI Will Reshape the Law Firm Pyramid",
-        "url": "https://www.artificiallawyer.com/2026/12/09/bighand-predictions-ai-will-reshape-the-law-firm-pyramid/",
-        "source": "Artificial Lawyer",
-        "publishedAt": "2026-12-09T07:40:17.000Z",
-        "summary": "By David Jones, BD Director, UK Legal, BigHand. For generations, the law firm pyramid has been the industry’s basic operating model. A relatively small number ...",
-        "category": "updates",
-        "region": "na"
-      },
-      {
         "id": "LawSites:www.lawnext.com/2026/12/study-estimates-2-of-federal-court-opinions-are-written-with-the-assistance-of-ai.html",
         "title": "Study Estimates 2% of Federal Court Opinions are Written with the Assistance of AI",
         "url": "https://www.lawnext.com/2026/12/study-estimates-2-of-federal-court-opinions-are-written-with-the-assistance-of-ai.html",
@@ -215,16 +265,6 @@
         "publishedAt": "2026-12-08T13:10:14.000Z",
         "summary": "Some 2% of the opinions issued by federal courts in the first nine months of this year show signs of AI-assisted writing, and the percentage is higher in state supreme courts, according to a study published Dec. 3 by Pri",
         "category": "updates",
-        "region": "na"
-      },
-      {
-        "id": "Artificial Lawyer:www.artificiallawyer.com/2026/12/08/legora-builds-irish-team-after-japan-move",
-        "title": "Legora Builds Irish Team After Japan Move",
-        "url": "https://www.artificiallawyer.com/2026/12/08/legora-builds-irish-team-after-japan-move/",
-        "source": "Artificial Lawyer",
-        "publishedAt": "2026-12-08T10:08:24.000Z",
-        "summary": "Looks like it’s Legora’s month&#8230;.They’ve now announced they plan to launch a permanent team in Ireland after serving the market remotely. This also follows the ...",
-        "category": "tools",
         "region": "na"
       },
       {
@@ -1158,26 +1198,6 @@
         "region": "na"
       },
       {
-        "id": "LawSites:www.lawnext.com/2026/08/lawnext-lexisnexis-cto-greg-dickason-on-building-legal-ai-in-real-time-with-customers-in-its-new-innovation-lab.html",
-        "title": "LawNext: LexisNexis CTO Greg Dickason On Building Legal AI In Real Time with Customers in Its New Innovation Lab",
-        "url": "https://www.lawnext.com/2026/08/lawnext-lexisnexis-cto-greg-dickason-on-building-legal-ai-in-real-time-with-customers-in-its-new-innovation-lab.html",
-        "source": "LawSites",
-        "publishedAt": "2026-08-12T17:47:36.000Z",
-        "summary": "This week, LexisNexis announced the opening of its Customer Innovation Lab in New York City — a physical space where legal professionals, LexisNexis engineers, and AI companies such as OpenAI and Amazon Web Services sit ",
-        "category": "updates",
-        "region": "na"
-      },
-      {
-        "id": "LawSites:www.lawnext.com/2026/08/relativity-announces-clair-a-conversational-ai-for-lawyers-but-youll-have-to-wait-awhile-to-chat-with-it.html",
-        "title": "Relativity Announces claiR, A Conversational AI for Lawyers, But You&#8217;ll Have to Wait Awhile to Chat with It",
-        "url": "https://www.lawnext.com/2026/08/relativity-announces-clair-a-conversational-ai-for-lawyers-but-youll-have-to-wait-awhile-to-chat-with-it.html",
-        "source": "LawSites",
-        "publishedAt": "2026-08-12T14:00:12.000Z",
-        "summary": "Relativity today announced Relativity claiR, a conversational AI interface that lets lawyers ask plain-language questions across an entire RelativityOne matter and get back answers with citations to the underlying record",
-        "category": "updates",
-        "region": "na"
-      },
-      {
         "id": "OpenAI News:openai.com/index/gpt-5-6-preferred-model-microsoft-365-copilot",
         "title": "GPT-5.6 is now the preferred model in Microsoft 365 Copilot",
         "url": "https://openai.com/index/gpt-5-6-preferred-model-microsoft-365-copilot",
@@ -1186,29 +1206,39 @@
         "summary": "Learn how GPT-5.6 powers Microsoft 365 Copilot with stronger AI capabilities across Word, Excel, PowerPoint, Chat, and Cowork for faster, higher-quality work.",
         "category": "tools",
         "region": "na"
-      },
-      {
-        "id": "OpenAI News:openai.com/index/gpt-5-cursor",
-        "title": "How Cursor uses GPT-5",
-        "url": "https://openai.com/index/gpt-5-cursor",
-        "source": "OpenAI News",
-        "publishedAt": "2025-08-07T00:00:00.000Z",
-        "summary": "Learn how Cursor uses GPT-5.",
-        "category": "updates",
-        "region": "na"
-      },
-      {
-        "id": "OpenAI News:openai.com/index/color-health",
-        "title": "Using GPT-4o reasoning to transform cancer care",
-        "url": "https://openai.com/index/color-health",
-        "source": "OpenAI News",
-        "publishedAt": "2024-06-17T04:15:00.000Z",
-        "summary": "Color Health is working with OpenAI to pioneer a new way of accelerating cancer patients’ access to treatment. Their new Cancer Copilot application uses GPT-4o to identify missing diagnostics and create tailored workup p",
-        "category": "tools",
-        "region": "na"
       }
     ],
     "cn": [
+      {
+        "id": "InfoQ China:www.infoq.cn/article/hggepa7xf9dzystkbjkj",
+        "title": "Android App 接入 AI Agent 没那么简单：一位 Android 开发者的踩坑实录",
+        "url": "https://www.infoq.cn/article/hGGePA7XF9DzyStkBjKj?utm_source=rss&utm_medium=article",
+        "source": "InfoQ China",
+        "publishedAt": "2026-12-15T19:54:54.000Z",
+        "summary": "点击查看原文>",
+        "category": "updates",
+        "region": "cn"
+      },
+      {
+        "id": "InfoQ China:www.infoq.cn/article/9sfwdvwaacryld3a08d8",
+        "title": "AI Agent 如何进入实时交易系统：货拉拉的三个实践与一套工程方法论",
+        "url": "https://www.infoq.cn/article/9SfwDvwAAcryld3A08d8?utm_source=rss&utm_medium=article",
+        "source": "InfoQ China",
+        "publishedAt": "2026-12-15T15:34:54.000Z",
+        "summary": "点击查看原文>",
+        "category": "updates",
+        "region": "cn"
+      },
+      {
+        "id": "InfoQ China:www.infoq.cn/article/ij1uacffpobtvahnzwkm",
+        "title": "OpenAI 为 ChatGPT 搭建基于大模型的广告体系，年化收入达 10 亿美元",
+        "url": "https://www.infoq.cn/article/iJ1UacFFpObTVAHNzwKm?utm_source=rss&utm_medium=article",
+        "source": "InfoQ China",
+        "publishedAt": "2026-12-15T14:00:00.000Z",
+        "summary": "点击查看原文>",
+        "category": "updates",
+        "region": "cn"
+      },
       {
         "id": "InfoQ China:www.infoq.cn/article/wsolfmmypsronhxjjfqw",
         "title": "不抽帧、不上云，如何让多模态大模型实时看懂视频？",
@@ -1218,29 +1248,8 @@
         "summary": "点击查看原文>",
         "category": "updates",
         "region": "cn"
-      },
-      {
-        "id": "InfoQ China:www.infoq.cn/article/rj7irfhhxdy5ppndcpqh",
-        "title": "IDE 退居二线、自家 Coding Agent 难敌 Claude Code：JetBrains 复盘败局与出路",
-        "url": "https://www.infoq.cn/article/RJ7irfhhxdy5PpNDCpQh?utm_source=rss&utm_medium=article",
-        "source": "InfoQ China",
-        "publishedAt": "2026-12-14T11:32:10.000Z",
-        "summary": "点击查看原文>",
-        "category": "updates",
-        "region": "cn"
       }
     ],
-    "cn_en": [
-      {
-        "id": "SCMP China Business:www.scmp.com/tech/article/3377612/chinese-ai-champion-deepseek-said-target-us250-billion-valuation-shanghai-ipo",
-        "title": "Chinese AI champion DeepSeek said to target US$250 billion valuation in Shanghai IPO",
-        "url": "https://www.scmp.com/tech/article/3377612/chinese-ai-champion-deepseek-said-target-us250-billion-valuation-shanghai-ipo",
-        "source": "SCMP China Business",
-        "publishedAt": "2026-12-10T10:42:05.000Z",
-        "summary": "Chinese ⁠artificial intelligence start-up DeepSeek is seeking a valuation of around US$250 billion in an initial public offering (IPO) and aims to file documents for the planned Shanghai listing by early February next ye",
-        "category": "updates",
-        "region": "cn_en"
-      }
-    ]
+    "cn_en": []
   }
 }
