@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T20:38:12.244Z",
+  "generatedAt": "2026-12-17T04:00:10.586Z",
   "highlights": {
     "na": [],
     "cn": [],
@@ -7,6 +7,16 @@
   },
   "panels": {
     "na": [
+      {
+        "id": "ABA Journal:www.abajournal.com/web/article/new&",
+        "title": "New podcast highlights lives and careers of women in criminal defense",
+        "url": "https://www.abajournal.com/web/article/new&#45;podcast&#45;highlights&#45;lives&#45;and&#45;careers&#45;of&#45;women&#45;in&#45;criminal&#45;defense/?utm_source=feeds&utm_medium=rss&utm_campaign=site_rss_feeds",
+        "source": "ABA Journal",
+        "publishedAt": "2026-12-16T21:57:00.000Z",
+        "summary": "",
+        "category": "updates",
+        "region": "na"
+      },
       {
         "id": "ABA Journal:www.abajournal.com/news/article/new&",
         "title": "New lawsuit aimed at Taylor Swift in ongoing ‘The Life of a Showgirl’ showdown",
@@ -163,16 +173,6 @@
         "url": "https://www.abajournal.com/web/article/whos&#45;accused/?utm_source=feeds&utm_medium=rss&utm_campaign=site_rss_feeds",
         "source": "ABA Journal",
         "publishedAt": "2026-12-15T21:48:00.000Z",
-        "summary": "",
-        "category": "updates",
-        "region": "na"
-      },
-      {
-        "id": "ABA Journal:www.abajournal.com/web/article/law&",
-        "title": "Law school enrollment jumps more than 4%, new ABA Legal Ed council data finds",
-        "url": "https://www.abajournal.com/web/article/law&#45;school&#45;enrollment&#45;jumps&#45;more&#45;than&#45;4&#45;legal&#45;ed&#45;council&#45;data&#45;finds/?utm_source=feeds&utm_medium=rss&utm_campaign=site_rss_feeds",
-        "source": "ABA Journal",
-        "publishedAt": "2026-12-15T19:38:00.000Z",
         "summary": "",
         "category": "updates",
         "region": "na"
@@ -1210,6 +1210,66 @@
     ],
     "cn": [
       {
+        "id": "InfoQ China:www.infoq.cn/article/zjojvtsdxrzowesufskx",
+        "title": "亚马逊云科技推出 API Portal，要帮企业找出“自己都不知道”的 API",
+        "url": "https://www.infoq.cn/article/ZJOJvtsdxrzOWeSuFskx?utm_source=rss&utm_medium=article",
+        "source": "InfoQ China",
+        "publishedAt": "2026-12-17T11:00:00.000Z",
+        "summary": "点击查看原文>",
+        "category": "updates",
+        "region": "cn"
+      },
+      {
+        "id": "InfoQ China:www.infoq.cn/article/s7qyra9rnpsusecmdtu5",
+        "title": "24岁伯克利退学，三年干出50亿美元独角兽！他预言：大模型每发一次，软件就得重写一次",
+        "url": "https://www.infoq.cn/article/S7QYrA9RNPsuSECMdtU5?utm_source=rss&utm_medium=article",
+        "source": "InfoQ China",
+        "publishedAt": "2026-12-17T10:36:04.000Z",
+        "summary": "点击查看原文>",
+        "category": "updates",
+        "region": "cn"
+      },
+      {
+        "id": "InfoQ China:www.infoq.cn/article/scasn6czexlknxruccyc",
+        "title": "OpenAI 自曝内部也被 AI Slop 困扰：如果人类跟不上 AI，就该放慢研发速度",
+        "url": "https://www.infoq.cn/article/scASN6cZexLkNxRUCcyc?utm_source=rss&utm_medium=article",
+        "source": "InfoQ China",
+        "publishedAt": "2026-12-17T10:26:06.000Z",
+        "summary": "点击查看原文>",
+        "category": "updates",
+        "region": "cn"
+      },
+      {
+        "id": "InfoQ China:www.infoq.cn/article/inmb8zohqkddrtomf9bk",
+        "title": "4.3 万个 Agent 同时开工：Anthropic 用八个月内部数据，给出“智能体规模化”第一份定量答案",
+        "url": "https://www.infoq.cn/article/INmb8ZohQKDDrtoMf9Bk?utm_source=rss&utm_medium=article",
+        "source": "InfoQ China",
+        "publishedAt": "2026-12-17T10:10:02.000Z",
+        "summary": "点击查看原文>",
+        "category": "updates",
+        "region": "cn"
+      },
+      {
+        "id": "InfoQ China:www.infoq.cn/article/rp3kj2wys3tjshahco4s",
+        "title": "AI 的答案可以变，但业务结果不能失控：生产级 Agent 的六大架构原则",
+        "url": "https://www.infoq.cn/article/rp3Kj2wys3tjSHaHCO4S?utm_source=rss&utm_medium=article",
+        "source": "InfoQ China",
+        "publishedAt": "2026-12-17T10:00:00.000Z",
+        "summary": "点击查看原文>",
+        "category": "updates",
+        "region": "cn"
+      },
+      {
+        "id": "InfoQ China:www.infoq.cn/article/5wyacfxyc61gfm5mlq6t",
+        "title": "TGR：腾讯新一代生成式推荐系统探索｜AICon北京",
+        "url": "https://www.infoq.cn/article/5WyACFxyC61GFM5mlq6t?utm_source=rss&utm_medium=article",
+        "source": "InfoQ China",
+        "publishedAt": "2026-12-17T10:00:00.000Z",
+        "summary": "点击查看原文>",
+        "category": "updates",
+        "region": "cn"
+      },
+      {
         "id": "InfoQ China:www.infoq.cn/article/scrtkwjx6j7ia5guwtl6",
         "title": "千问办公上线“应用”与生态开放平台，想让 Agent 直接站进 SaaS 的业务现场",
         "url": "https://www.infoq.cn/article/ScrTKwjx6j7iA5guWtl6?utm_source=rss&utm_medium=article",
@@ -1225,16 +1285,6 @@
         "url": "https://www.infoq.cn/article/ZMwLTJAT6ToRKYfszb2E?utm_source=rss&utm_medium=article",
         "source": "InfoQ China",
         "publishedAt": "2026-12-16T10:16:31.000Z",
-        "summary": "点击查看原文>",
-        "category": "updates",
-        "region": "cn"
-      },
-      {
-        "id": "InfoQ China:www.infoq.cn/article/hggepa7xf9dzystkbjkj",
-        "title": "Android App 接入 AI Agent 没那么简单：一位 Android 开发者的踩坑实录",
-        "url": "https://www.infoq.cn/article/hGGePA7XF9DzyStkBjKj?utm_source=rss&utm_medium=article",
-        "source": "InfoQ China",
-        "publishedAt": "2026-12-15T19:54:54.000Z",
         "summary": "点击查看原文>",
         "category": "updates",
         "region": "cn"
