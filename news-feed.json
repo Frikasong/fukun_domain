@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T04:00:10.586Z",
+  "generatedAt": "2026-12-17T12:08:05.625Z",
   "highlights": {
     "na": [],
     "cn": [],
@@ -7,6 +7,26 @@
   },
   "panels": {
     "na": [
+      {
+        "id": "Artificial Lawyer:www.artificiallawyer.com/2026/12/17/the-artificial-lawyer-christmas-message",
+        "title": "The Artificial Lawyer Christmas Message",
+        "url": "https://www.artificiallawyer.com/2026/12/17/the-artificial-lawyer-christmas-message/",
+        "source": "Artificial Lawyer",
+        "publishedAt": "2026-12-17T11:15:46.000Z",
+        "summary": "Artificial Lawyer is about to go on editorial holiday until January 6th, but before then here are some thoughts on what were the most important ...",
+        "category": "updates",
+        "region": "na"
+      },
+      {
+        "id": "Artificial Lawyer:www.artificiallawyer.com/2026/12/17/al-interview-robert-mahari-head-of-claude-for-legal",
+        "title": "AL Interview: Robert Mahari, Head of Claude for Legal",
+        "url": "https://www.artificiallawyer.com/2026/12/17/al-interview-robert-mahari-head-of-claude-for-legal/",
+        "source": "Artificial Lawyer",
+        "publishedAt": "2026-12-17T08:01:35.000Z",
+        "summary": "Anthropic made a major splash when it launched into the legal vertical. In this AL Interview, Robert Mahari, Head of Claude for Legal, and who ...",
+        "category": "updates",
+        "region": "na"
+      },
       {
         "id": "ABA Journal:www.abajournal.com/web/article/new&",
         "title": "New podcast highlights lives and careers of women in criminal defense",
@@ -248,16 +268,6 @@
         "region": "na"
       },
       {
-        "id": "Artificial Lawyer:www.artificiallawyer.com/2026/12/10/proof-that-ai-is-changing-how-inhouse-lawyers-work",
-        "title": "Proof That AI Is Changing How Inhouse Lawyers Work",
-        "url": "https://www.artificiallawyer.com/2026/12/10/proof-that-ai-is-changing-how-inhouse-lawyers-work/",
-        "source": "Artificial Lawyer",
-        "publishedAt": "2026-12-10T14:09:11.000Z",
-        "summary": "A major report by Spellbook provides solid proof that AI is changing how inhouse lawyers work. The pioneering company noted that lawyers using the platform ...",
-        "category": "tools",
-        "region": "na"
-      },
-      {
         "id": "LawSites:www.lawnext.com/2026/12/introhive-adds-new-task-specific-relationship-tools-to-its-mcp-server-for-faster-answers-in-claude-and-copilot.html",
         "title": "Introhive Adds New Task-Specific Relationship Tools to Its MCP Server, for Faster Answers in Claude and Copilot",
         "url": "https://www.lawnext.com/2026/12/introhive-adds-new-task-specific-relationship-tools-to-its-mcp-server-for-faster-answers-in-claude-and-copilot.html",
@@ -265,16 +275,6 @@
         "publishedAt": "2026-12-10T14:08:47.000Z",
         "summary": "Introhive, a relationship-intelligence platform for professional services firms, has added new workflow capabilities to its Model Context Protocol (MCP) server designed to more specifically address the questions professi",
         "category": "tools",
-        "region": "na"
-      },
-      {
-        "id": "Artificial Lawyer:www.artificiallawyer.com/2026/12/10/when-institutional-knowledge-becomes-a-single-point-of-failure",
-        "title": "When Institutional Knowledge Becomes a Single Point of Failure",
-        "url": "https://www.artificiallawyer.com/2026/12/10/when-institutional-knowledge-becomes-a-single-point-of-failure/",
-        "source": "Artificial Lawyer",
-        "publishedAt": "2026-12-10T11:00:24.000Z",
-        "summary": "By Robb Hern, VP &#38; General Manager, Corporate Legal, LexisNexis. Picture a busy Tuesday. A sales leader needs a customer agreement reviewed by Friday. The ...",
-        "category": "updates",
         "region": "na"
       },
       {
@@ -1210,6 +1210,26 @@
     ],
     "cn": [
       {
+        "id": "InfoQ China:www.infoq.cn/article/9ushp9tbuwhyzrkbmokd",
+        "title": "多技术产品、百万量级配置如何自动化对比？工行软开研发测试环境一致性“三层架构”对比拆解",
+        "url": "https://www.infoq.cn/article/9UsHp9TBuwhyzrkBmoKd?utm_source=rss&utm_medium=article",
+        "source": "InfoQ China",
+        "publishedAt": "2026-12-17T17:33:01.000Z",
+        "summary": "点击查看原文>",
+        "category": "updates",
+        "region": "cn"
+      },
+      {
+        "id": "InfoQ China:www.infoq.cn/article/s1qojma0p1gdeseh2biz",
+        "title": "训练覆盖 5.64 亿个细胞状态！Google DeepMind 开源生物学大模型，专家却质疑其幻觉问题无法解决",
+        "url": "https://www.infoq.cn/article/s1QOjmA0P1gDeSeh2BiZ?utm_source=rss&utm_medium=article",
+        "source": "InfoQ China",
+        "publishedAt": "2026-12-17T12:00:00.000Z",
+        "summary": "点击查看原文>",
+        "category": "updates",
+        "region": "cn"
+      },
+      {
         "id": "InfoQ China:www.infoq.cn/article/zjojvtsdxrzowesufskx",
         "title": "亚马逊云科技推出 API Portal，要帮企业找出“自己都不知道”的 API",
         "url": "https://www.infoq.cn/article/ZJOJvtsdxrzOWeSuFskx?utm_source=rss&utm_medium=article",
@@ -1225,66 +1245,6 @@
         "url": "https://www.infoq.cn/article/S7QYrA9RNPsuSECMdtU5?utm_source=rss&utm_medium=article",
         "source": "InfoQ China",
         "publishedAt": "2026-12-17T10:36:04.000Z",
-        "summary": "点击查看原文>",
-        "category": "updates",
-        "region": "cn"
-      },
-      {
-        "id": "InfoQ China:www.infoq.cn/article/scasn6czexlknxruccyc",
-        "title": "OpenAI 自曝内部也被 AI Slop 困扰：如果人类跟不上 AI，就该放慢研发速度",
-        "url": "https://www.infoq.cn/article/scASN6cZexLkNxRUCcyc?utm_source=rss&utm_medium=article",
-        "source": "InfoQ China",
-        "publishedAt": "2026-12-17T10:26:06.000Z",
-        "summary": "点击查看原文>",
-        "category": "updates",
-        "region": "cn"
-      },
-      {
-        "id": "InfoQ China:www.infoq.cn/article/inmb8zohqkddrtomf9bk",
-        "title": "4.3 万个 Agent 同时开工：Anthropic 用八个月内部数据，给出“智能体规模化”第一份定量答案",
-        "url": "https://www.infoq.cn/article/INmb8ZohQKDDrtoMf9Bk?utm_source=rss&utm_medium=article",
-        "source": "InfoQ China",
-        "publishedAt": "2026-12-17T10:10:02.000Z",
-        "summary": "点击查看原文>",
-        "category": "updates",
-        "region": "cn"
-      },
-      {
-        "id": "InfoQ China:www.infoq.cn/article/rp3kj2wys3tjshahco4s",
-        "title": "AI 的答案可以变，但业务结果不能失控：生产级 Agent 的六大架构原则",
-        "url": "https://www.infoq.cn/article/rp3Kj2wys3tjSHaHCO4S?utm_source=rss&utm_medium=article",
-        "source": "InfoQ China",
-        "publishedAt": "2026-12-17T10:00:00.000Z",
-        "summary": "点击查看原文>",
-        "category": "updates",
-        "region": "cn"
-      },
-      {
-        "id": "InfoQ China:www.infoq.cn/article/5wyacfxyc61gfm5mlq6t",
-        "title": "TGR：腾讯新一代生成式推荐系统探索｜AICon北京",
-        "url": "https://www.infoq.cn/article/5WyACFxyC61GFM5mlq6t?utm_source=rss&utm_medium=article",
-        "source": "InfoQ China",
-        "publishedAt": "2026-12-17T10:00:00.000Z",
-        "summary": "点击查看原文>",
-        "category": "updates",
-        "region": "cn"
-      },
-      {
-        "id": "InfoQ China:www.infoq.cn/article/scrtkwjx6j7ia5guwtl6",
-        "title": "千问办公上线“应用”与生态开放平台，想让 Agent 直接站进 SaaS 的业务现场",
-        "url": "https://www.infoq.cn/article/ScrTKwjx6j7iA5guWtl6?utm_source=rss&utm_medium=article",
-        "source": "InfoQ China",
-        "publishedAt": "2026-12-16T10:27:21.000Z",
-        "summary": "点击查看原文>",
-        "category": "updates",
-        "region": "cn"
-      },
-      {
-        "id": "InfoQ China:www.infoq.cn/article/zmwltjat6torkyfszb2e",
-        "title": "具身智能爆发，国产算力能否撑起机器人的“虚拟训练场”？",
-        "url": "https://www.infoq.cn/article/ZMwLTJAT6ToRKYfszb2E?utm_source=rss&utm_medium=article",
-        "source": "InfoQ China",
-        "publishedAt": "2026-12-16T10:16:31.000Z",
         "summary": "点击查看原文>",
         "category": "updates",
         "region": "cn"
