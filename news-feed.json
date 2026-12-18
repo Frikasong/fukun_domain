@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T11:48:47.335Z",
+  "generatedAt": "2026-12-18T17:09:54.161Z",
   "highlights": {
     "na": [],
     "cn": [],
@@ -7,6 +7,46 @@
   },
   "panels": {
     "na": [
+      {
+        "id": "ABA Journal:www.abajournal.com/web/article/doe&",
+        "title": "Education Department takes ABA Legal Ed council off list of accrediting agencies, despite appeal",
+        "url": "https://www.abajournal.com/web/article/doe&#45;takes&#45;legal&#45;ed&#45;council&#45;off&#45;list&#45;of&#45;accrediting&#45;agencies&#45;despite&#45;appeal/?utm_source=feeds&utm_medium=rss&utm_campaign=site_rss_feeds",
+        "source": "ABA Journal",
+        "publishedAt": "2026-12-18T16:11:00.000Z",
+        "summary": "",
+        "category": "updates",
+        "region": "na"
+      },
+      {
+        "id": "ABA Journal:www.abajournal.com/news/article/prosecutors&",
+        "title": "Prosecutors drop case of man facing return to prison",
+        "url": "https://www.abajournal.com/news/article/prosecutors&#45;drop&#45;case&#45;of&#45;miami&#45;man&#45;facing&#45;return&#45;to&#45;prison/?utm_source=feeds&utm_medium=rss&utm_campaign=site_rss_feeds",
+        "source": "ABA Journal",
+        "publishedAt": "2026-12-18T15:46:00.000Z",
+        "summary": "",
+        "category": "updates",
+        "region": "na"
+      },
+      {
+        "id": "ABA Journal:www.abajournal.com/news/article/elizabeth&",
+        "title": "Elizabeth Holmes, ex-CEO of blood-testing company Theranos, alleges prosecutors hid evidence in her case",
+        "url": "https://www.abajournal.com/news/article/elizabeth&#45;holmes&#45;ex&#45;ceo&#45;of&#45;blood&#45;testing&#45;company&#45;theranos&#45;alleges&#45;prosecutors&#45;hid&#45;evidence&#45;in&#45;her&#45;case/?utm_source=feeds&utm_medium=rss&utm_campaign=site_rss_feeds",
+        "source": "ABA Journal",
+        "publishedAt": "2026-12-18T15:34:00.000Z",
+        "summary": "",
+        "category": "updates",
+        "region": "na"
+      },
+      {
+        "id": "OpenAI News:openai.com/index/introducing-gpt-live-1-2",
+        "title": "Introducing GPT-Live-1.2 with full-duplex video",
+        "url": "https://openai.com/index/introducing-gpt-live-1-2",
+        "source": "OpenAI News",
+        "publishedAt": "2026-12-18T08:00:00.000Z",
+        "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+        "category": "updates",
+        "region": "na"
+      },
       {
         "id": "ABA Journal:www.abajournal.com/news/article/arkansas&",
         "title": "Arkansas chief justice suspended for &#8216;irreparable harm&#8217; in bar exam scandal",
@@ -78,26 +118,6 @@
         "region": "na"
       },
       {
-        "id": "ABA Journal:www.abajournal.com/columns/article/legal&",
-        "title": "Legal AI reaches &#8216;the end of the beginning&#8217; as cost, value become focus in 2027",
-        "url": "https://www.abajournal.com/columns/article/legal&#45;ai&#45;reaches&#45;the&#45;end&#45;of&#45;the&#45;beginning&#45;as&#45;cost&#45;and&#45;value&#45;become&#45;the&#45;focus&#45;in&#45;2027/?utm_source=feeds&utm_medium=rss&utm_campaign=site_rss_feeds",
-        "source": "ABA Journal",
-        "publishedAt": "2026-12-17T15:25:00.000Z",
-        "summary": "",
-        "category": "updates",
-        "region": "na"
-      },
-      {
-        "id": "ABA Journal:www.abajournal.com/web/article/astute&",
-        "title": "Astute Counsel: Lawyers share their best advice from 2026",
-        "url": "https://www.abajournal.com/web/article/astute&#45;counsel/?utm_source=feeds&utm_medium=rss&utm_campaign=site_rss_feeds",
-        "source": "ABA Journal",
-        "publishedAt": "2026-12-17T15:23:00.000Z",
-        "summary": "",
-        "category": "updates",
-        "region": "na"
-      },
-      {
         "id": "LawSites:www.lawnext.com/2026/12/ken-crutchfield-microsoft-doesnt-need-to-go-all-in-on-legal-to-win.html",
         "title": "Ken Crutchfield: Microsoft Doesn’t Need to Go All-In on Legal to Win",
         "url": "https://www.lawnext.com/2026/12/ken-crutchfield-microsoft-doesnt-need-to-go-all-in-on-legal-to-win.html",
@@ -108,12 +128,22 @@
         "region": "na"
       },
       {
-        "id": "ABA Journal:www.abajournal.com/web/article/new&",
-        "title": "New podcast highlights lives and careers of women in criminal defense",
-        "url": "https://www.abajournal.com/web/article/new&#45;podcast&#45;highlights&#45;lives&#45;and&#45;careers&#45;of&#45;women&#45;in&#45;criminal&#45;defense/?utm_source=feeds&utm_medium=rss&utm_campaign=site_rss_feeds",
-        "source": "ABA Journal",
-        "publishedAt": "2026-12-16T21:57:00.000Z",
-        "summary": "",
+        "id": "Artificial Lawyer:www.artificiallawyer.com/2026/12/17/the-artificial-lawyer-christmas-message",
+        "title": "The Artificial Lawyer Christmas Message",
+        "url": "https://www.artificiallawyer.com/2026/12/17/the-artificial-lawyer-christmas-message/",
+        "source": "Artificial Lawyer",
+        "publishedAt": "2026-12-17T11:15:46.000Z",
+        "summary": "Artificial Lawyer is about to go on editorial holiday until January 6th, but before then here are some thoughts on what were the most important ...",
+        "category": "updates",
+        "region": "na"
+      },
+      {
+        "id": "Artificial Lawyer:www.artificiallawyer.com/2026/12/17/al-interview-robert-mahari-head-of-claude-for-legal",
+        "title": "AL Interview: Robert Mahari, Head of Claude for Legal",
+        "url": "https://www.artificiallawyer.com/2026/12/17/al-interview-robert-mahari-head-of-claude-for-legal/",
+        "source": "Artificial Lawyer",
+        "publishedAt": "2026-12-17T08:01:35.000Z",
+        "summary": "Anthropic made a major splash when it launched into the legal vertical. In this AL Interview, Robert Mahari, Head of Claude for Legal, and who ...",
         "category": "updates",
         "region": "na"
       },
@@ -158,6 +188,36 @@
         "region": "na"
       },
       {
+        "id": "Artificial Lawyer:www.artificiallawyer.com/2026/12/16/buying-legal-ai-starts-before-the-demo",
+        "title": "Buying Legal AI Starts Before the Demo",
+        "url": "https://www.artificiallawyer.com/2026/12/16/buying-legal-ai-starts-before-the-demo/",
+        "source": "Artificial Lawyer",
+        "publishedAt": "2026-12-16T11:03:29.000Z",
+        "summary": "By Suzanna O&#8217;Donohue, LexisNexis. A demo shows what a tool can do. Your baseline tells you whether it matters to your business. I really appreciated ...",
+        "category": "tools",
+        "region": "na"
+      },
+      {
+        "id": "Artificial Lawyer:www.artificiallawyer.com/2026/12/16/al-interview-jason-boehmig-openai-astra-for-law",
+        "title": "AL Interview: Jason Boehmig – OpenAI + Astra for Law",
+        "url": "https://www.artificiallawyer.com/2026/12/16/al-interview-jason-boehmig-openai-astra-for-law/",
+        "source": "Artificial Lawyer",
+        "publishedAt": "2026-12-16T09:12:42.000Z",
+        "summary": "In this in-depth Artificial Lawyer interview with Jason Boehmig, who is heading OpenAI’s Astra for Law, we explore many important questions, such as: is OpenAI ...",
+        "category": "updates",
+        "region": "na"
+      },
+      {
+        "id": "Artificial Lawyer:www.artificiallawyer.com/2026/12/16/artificial-lawyer-predictions-2027-part-two",
+        "title": "Artificial Lawyer Predictions 2027 &#8211; Part Two",
+        "url": "https://www.artificiallawyer.com/2026/12/16/artificial-lawyer-predictions-2027-part-two/",
+        "source": "Artificial Lawyer",
+        "publishedAt": "2026-12-16T07:42:30.000Z",
+        "summary": "Welcome to Part Two of Artificial Lawyer’s landmark annual predictions, featuring a range of views from experts across the sector. There are two questions: what ...",
+        "category": "updates",
+        "region": "na"
+      },
+      {
         "id": "LawSites:www.lawnext.com/2026/12/guest-post-five-actions-law-firms-can-still-take-to-improve-year-end-cash-flow.html",
         "title": "Guest Post: Five Actions Law Firms Can Still Take to Improve Year-End Cash Flow",
         "url": "https://www.lawnext.com/2026/12/guest-post-five-actions-law-firms-can-still-take-to-improve-year-end-cash-flow.html",
@@ -175,6 +235,56 @@
         "publishedAt": "2026-12-15T12:55:36.000Z",
         "summary": "Questel, an intellectual property software and services company, today launched Model Context Protocol (MCP) servers that connect AI assistants such as Claude and ChatGPT to its two core platforms, enabling users to sear",
         "category": "tools",
+        "region": "na"
+      },
+      {
+        "id": "Artificial Lawyer:www.artificiallawyer.com/2026/12/15/the-gardening-problem-your-tech-estate-is-overwhelming-you",
+        "title": "The Gardening Problem: Your Tech Estate Is Overwhelming You",
+        "url": "https://www.artificiallawyer.com/2026/12/15/the-gardening-problem-your-tech-estate-is-overwhelming-you/",
+        "source": "Artificial Lawyer",
+        "publishedAt": "2026-12-15T10:57:13.000Z",
+        "summary": "By Jennie Strickland, Clio. Technology is like gardening. Every solution you buy is a plant. You put it in the ground, and for as long ...",
+        "category": "updates",
+        "region": "na"
+      },
+      {
+        "id": "Artificial Lawyer:www.artificiallawyer.com/2026/12/15/artificial-lawyer-predictions-2027-part-one",
+        "title": "Artificial Lawyer Predictions 2027 &#8211; Part One",
+        "url": "https://www.artificiallawyer.com/2026/12/15/artificial-lawyer-predictions-2027-part-one/",
+        "source": "Artificial Lawyer",
+        "publishedAt": "2026-12-15T07:47:20.000Z",
+        "summary": "Welcome to Artificial Lawyer’s now famous annual predictions, featuring a range of invite-only views from experts across the sector. There are two questions: what will ...",
+        "category": "updates",
+        "region": "na"
+      },
+      {
+        "id": "Artificial Lawyer:www.artificiallawyer.com/2026/12/14/absorb-the-knowledge-the-borg-understand-legal-ai",
+        "title": "Absorb the Knowledge! &#8211; The Borg Understand Legal AI",
+        "url": "https://www.artificiallawyer.com/2026/12/14/absorb-the-knowledge-the-borg-understand-legal-ai/",
+        "source": "Artificial Lawyer",
+        "publishedAt": "2026-12-14T09:23:56.000Z",
+        "summary": "When I joined the world of strategy consulting in 2008, the primary merger goal of law firms was to boost their geographical footprint. Today, there ...",
+        "category": "updates",
+        "region": "na"
+      },
+      {
+        "id": "Artificial Lawyer:www.artificiallawyer.com/2026/12/14/ai-wont-transform-legal-services-unless-clients-take-the-lead",
+        "title": "AI Won’t Transform Legal Services Unless Clients Take the Lead",
+        "url": "https://www.artificiallawyer.com/2026/12/14/ai-wont-transform-legal-services-unless-clients-take-the-lead/",
+        "source": "Artificial Lawyer",
+        "publishedAt": "2026-12-14T07:46:10.000Z",
+        "summary": "By Simon Black. &#160; The legal profession needs less AI hype and more tangible benefits for clients. The real opportunity is not simply to make ...",
+        "category": "updates",
+        "region": "na"
+      },
+      {
+        "id": "Artificial Lawyer:www.artificiallawyer.com/2026/12/11/ai-to-cut-associate-hiring-netdocuments-taxonomy-webinar",
+        "title": "AI to Cut Associate Hiring, Netdocuments Taxonomy Webinar +",
+        "url": "https://www.artificiallawyer.com/2026/12/11/ai-to-cut-associate-hiring-netdocuments-taxonomy-webinar/",
+        "source": "Artificial Lawyer",
+        "publishedAt": "2026-12-11T08:48:17.000Z",
+        "summary": "We start this week’s Wrap with data from Citi and Hildebrandt that says the majority of large law firm leaders expect to have fewer first ...",
+        "category": "updates",
         "region": "na"
       },
       {
@@ -1096,56 +1206,6 @@
         "summary": "Learn how Cursor uses GPT-5.",
         "category": "updates",
         "region": "na"
-      },
-      {
-        "id": "OpenAI News:openai.com/index/color-health",
-        "title": "Using GPT-4o reasoning to transform cancer care",
-        "url": "https://openai.com/index/color-health",
-        "source": "OpenAI News",
-        "publishedAt": "2024-06-17T04:15:00.000Z",
-        "summary": "Color Health is working with OpenAI to pioneer a new way of accelerating cancer patients’ access to treatment. Their new Cancer Copilot application uses GPT-4o to identify missing diagnostics and create tailored workup p",
-        "category": "tools",
-        "region": "na"
-      },
-      {
-        "id": "OpenAI News:openai.com/index/api-partnership-with-stack-overflow",
-        "title": "API Partnership with Stack Overflow",
-        "url": "https://openai.com/index/api-partnership-with-stack-overflow",
-        "source": "OpenAI News",
-        "publishedAt": "2024-05-06T00:00:00.000Z",
-        "summary": "API Partnership with Stack Overflow Stack Overflow and OpenAI today announced a new API partnership that will empower developers with the collective strengths of the world’s leading knowledge platform for highly technica",
-        "category": "tools",
-        "region": "na"
-      },
-      {
-        "id": "OpenAI News:openai.com/index/building-an-early-warning-system-for-llm-aided-biological-threat-creation",
-        "title": "Building an early warning system for LLM-aided biological threat creation",
-        "url": "https://openai.com/index/building-an-early-warning-system-for-llm-aided-biological-threat-creation",
-        "source": "OpenAI News",
-        "publishedAt": "2024-01-31T08:00:00.000Z",
-        "summary": "We’re developing a blueprint for evaluating the risk that a large language model (LLM) could aid someone in creating a biological threat. In an evaluation involving both biology experts and students, we found that GPT-4 ",
-        "category": "articles",
-        "region": "na"
-      },
-      {
-        "id": "OpenAI News:openai.com/index/whoop",
-        "title": "Delivering LLM-powered health solutions",
-        "url": "https://openai.com/index/whoop",
-        "source": "OpenAI News",
-        "publishedAt": "2024-01-04T08:00:00.000Z",
-        "summary": "WHOOP delivers personalized fitness and health coaching with GPT-4.",
-        "category": "updates",
-        "region": "na"
-      },
-      {
-        "id": "OpenAI News:openai.com/index/scaling-kubernetes-to-7500-nodes",
-        "title": "Scaling Kubernetes to 7,500 nodes",
-        "url": "https://openai.com/index/scaling-kubernetes-to-7500-nodes",
-        "source": "OpenAI News",
-        "publishedAt": "2021-01-25T08:00:00.000Z",
-        "summary": "We’ve scaled Kubernetes clusters to 7,500 nodes, producing a scalable infrastructure for large models like GPT-3, CLIP, and DALL·E, but also for rapid small-scale iterative research such as Scaling Laws for Neural Langua",
-        "category": "articles",
-        "region": "na"
       }
     ],
     "cn": [
@@ -1190,17 +1250,6 @@
         "region": "cn"
       }
     ],
-    "cn_en": [
-      {
-        "id": "SCMP China Business:www.scmp.com/business/banking-finance/article/3378593/hong-kong-banking-body-clearing-agency-briefly-suspend-websites-amid-cybersecurity-worries",
-        "title": "Hong Kong banking body, clearing agency briefly suspend websites amid cybersecurity worries",
-        "url": "https://www.scmp.com/business/banking-finance/article/3378593/hong-kong-banking-body-clearing-agency-briefly-suspend-websites-amid-cybersecurity-worries",
-        "source": "SCMP China Business",
-        "publishedAt": "2026-12-18T07:00:44.000Z",
-        "summary": "Hong Kong’s interbank clearing agency and the banking industry body on Friday temporarily suspended their public websites to upgrade cybersecurity, according to separate statements from the two organisations. “The Hong K",
-        "category": "updates",
-        "region": "cn_en"
-      }
-    ]
+    "cn_en": []
   }
 }
