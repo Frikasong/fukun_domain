@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T03:16:49.350Z",
+  "generatedAt": "2026-12-19T11:16:02.790Z",
   "highlights": {
     "na": [],
     "cn": [],
@@ -1209,26 +1209,6 @@
       }
     ],
     "cn": [
-      {
-        "id": "InfoQ China:www.infoq.cn/article/oizg06fr92lwmos2l2lr",
-        "title": "移动端 AI 的成本与延迟预算：哪些在本地运行，哪些需要付费调用",
-        "url": "https://www.infoq.cn/article/OIzG06fr92lwmOs2L2lR?utm_source=rss&utm_medium=article",
-        "source": "InfoQ China",
-        "publishedAt": "2026-12-19T11:00:00.000Z",
-        "summary": "点击查看原文>",
-        "category": "updates",
-        "region": "cn"
-      },
-      {
-        "id": "InfoQ China:www.infoq.cn/article/iwxvzqg1drcwu9a9nk3o",
-        "title": "利用智能手机传感器构建可靠的远程信息处理管道",
-        "url": "https://www.infoq.cn/article/iwxvzQG1drcwU9A9Nk3o?utm_source=rss&utm_medium=article",
-        "source": "InfoQ China",
-        "publishedAt": "2026-12-19T10:00:00.000Z",
-        "summary": "点击查看原文>",
-        "category": "updates",
-        "region": "cn"
-      },
       {
         "id": "InfoQ China:www.infoq.cn/article/id6jad188bir1ildiln4",
         "title": "谷歌突然发布两款语音大模型！Gemini首次实现边看、边听、边说",
