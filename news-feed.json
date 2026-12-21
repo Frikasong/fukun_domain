@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T20:56:41.271Z",
+  "generatedAt": "2026-12-21T03:19:35.131Z",
   "highlights": {
     "na": [],
     "cn": [],
@@ -118,6 +118,16 @@
         "region": "na"
       },
       {
+        "id": "Clio Blog:www.clio.com/blog/future-of-legal-work-one-connected-workspace",
+        "title": "The Future of Legal Work Is One Connected Workspace",
+        "url": "https://www.clio.com/blog/future-of-legal-work-one-connected-workspace/",
+        "source": "Clio Blog",
+        "publishedAt": "2026-12-17T00:00:00.000Z",
+        "summary": "Clio’s 2026 releases show where legal work is going: one connected platform where the law, the matter, and a team’s judgment come together.",
+        "category": "tools",
+        "region": "na"
+      },
+      {
         "id": "LawSites:www.lawnext.com/2026/12/clio-reaches-600m-in-arr-up-20-in-seven-months-exceeding-harvey-legora-and-other-legal-tech-leaders.html",
         "title": "Clio Reaches $600M in ARR, Up 20% in Seven Months, Exceeding Harvey, Legora and Other Legal Tech Leaders",
         "url": "https://www.lawnext.com/2026/12/clio-reaches-600m-in-arr-up-20-in-seven-months-exceeding-harvey-legora-and-other-legal-tech-leaders.html",
@@ -178,6 +188,16 @@
         "region": "na"
       },
       {
+        "id": "Clio Blog:www.clio.com/blog/employment-law-fifty-states-one-deadline-where-vincent-fits-in",
+        "title": "Employment Law, Fifty States, One Deadline: Where Vincent Fits In",
+        "url": "https://www.clio.com/blog/employment-law-fifty-states-one-deadline-where-vincent-fits-in/",
+        "source": "Clio Blog",
+        "publishedAt": "2026-12-11T00:00:00.000Z",
+        "summary": "Employment work repeats, but the law underneath it changes. Here's how Vincent helps with both.",
+        "category": "updates",
+        "region": "na"
+      },
+      {
         "id": "LawSites:www.lawnext.com/2026/12/introhive-adds-new-task-specific-relationship-tools-to-its-mcp-server-for-faster-answers-in-claude-and-copilot.html",
         "title": "Introhive Adds New Task-Specific Relationship Tools to Its MCP Server, for Faster Answers in Claude and Copilot",
         "url": "https://www.lawnext.com/2026/12/introhive-adds-new-task-specific-relationship-tools-to-its-mcp-server-for-faster-answers-in-claude-and-copilot.html",
@@ -185,6 +205,36 @@
         "publishedAt": "2026-12-10T14:08:47.000Z",
         "summary": "Introhive, a relationship-intelligence platform for professional services firms, has added new workflow capabilities to its Model Context Protocol (MCP) server designed to more specifically address the questions professi",
         "category": "tools",
+        "region": "na"
+      },
+      {
+        "id": "Clio Blog:www.clio.com/blog/clio-scaling-document-search",
+        "title": "How Clio Scaled Document Search to Billions of Files",
+        "url": "https://www.clio.com/blog/clio-scaling-document-search/",
+        "source": "Clio Blog",
+        "publishedAt": "2026-12-10T00:00:00.000Z",
+        "summary": "Learn how Clio moved document search to Elasticsearch and built flexible tagging and smart file naming for billions of documents.",
+        "category": "updates",
+        "region": "na"
+      },
+      {
+        "id": "Clio Blog:www.clio.com/blog/ai-end-of-billable-hour",
+        "title": "Is AI the End of the Billable Hour? Why Flat Fees Are Gaining Ground",
+        "url": "https://www.clio.com/blog/ai-end-of-billable-hour/",
+        "source": "Clio Blog",
+        "publishedAt": "2026-12-10T00:00:00.000Z",
+        "summary": "AI is breaking the link between time and value in legal billing. See where flat fees fit the ethics rules and the data.",
+        "category": "updates",
+        "region": "na"
+      },
+      {
+        "id": "Clio Blog:www.clio.com/blog/unethical-not-to-use-ai",
+        "title": "Is It Unethical for Lawyers Not to Use AI?",
+        "url": "https://www.clio.com/blog/unethical-not-to-use-ai/",
+        "source": "Clio Blog",
+        "publishedAt": "2026-12-10T00:00:00.000Z",
+        "summary": "Competence, fee rules, and judges all shape whether lawyers can ethically avoid AI. See what the rules require and what the data shows.",
+        "category": "updates",
         "region": "na"
       },
       {
@@ -238,6 +288,16 @@
         "region": "na"
       },
       {
+        "id": "Clio Blog:www.clio.com/blog/the-release-report-november-2026",
+        "title": "The Release Report: November 2026",
+        "url": "https://www.clio.com/blog/the-release-report-november-2026/",
+        "source": "Clio Blog",
+        "publishedAt": "2026-12-03T00:00:00.000Z",
+        "summary": "November brings updates to both Vincent and Clio Operate that make the work easier to pull together, review, and account for.",
+        "category": "tools",
+        "region": "na"
+      },
+      {
         "id": "LawSites:www.lawnext.com/2026/12/spellbook-unveils-new-brand-identity-positions-itself-as-infrastructure-for-contracts.html",
         "title": "Spellbook Unveils New Brand Identity, Positions Itself as &#8216;Infrastructure for Contracts&#8217;",
         "url": "https://www.lawnext.com/2026/12/spellbook-unveils-new-brand-identity-positions-itself-as-infrastructure-for-contracts.html",
@@ -284,6 +344,16 @@
         "source": "LawSites",
         "publishedAt": "2026-11-24T14:36:11.000Z",
         "summary": "Applications are now open for a spot in the 11th annual Startup Alley at ABA TECHSHOW, a competition that has helped catapult the success of a long list of legal technology startups and that is the featured opening event",
+        "category": "updates",
+        "region": "na"
+      },
+      {
+        "id": "Clio Blog:www.clio.com/blog/ai-value-based-pricing-small-law-firm",
+        "title": "Value-Based Legal Pricing: How One Small Firm Earns More Without Billing More Hours",
+        "url": "https://www.clio.com/blog/ai-value-based-pricing-small-law-firm/",
+        "source": "Clio Blog",
+        "publishedAt": "2026-11-24T00:00:00.000Z",
+        "summary": "See how Marlowe Law paired Clio Work and AltFee to turn AI efficiency into more profitable pricing and higher revenue.",
         "category": "updates",
         "region": "na"
       },
@@ -425,6 +495,26 @@
         "publishedAt": "2026-11-10T14:18:47.000Z",
         "summary": "Blue J, the Toronto-based tax research and advisory platform, said today that it has raised $176 million in Series E capital to scale its agentic AI and expand into new geographic markets. The round was led by JMI Equity",
         "category": "tools",
+        "region": "na"
+      },
+      {
+        "id": "Clio Blog:www.clio.com/blog/clio-integration-award-winners-2026",
+        "title": "Meet the 2026 Clio Integration Award Winners: RedactifyAI, AltFee, and Querious",
+        "url": "https://www.clio.com/blog/clio-integration-award-winners-2026/",
+        "source": "Clio Blog",
+        "publishedAt": "2026-11-10T00:00:00.000Z",
+        "summary": "From AI redaction to smarter pricing and real-time meeting support, 2026 Clio Integration Award winners show legal tech working together.",
+        "category": "updates",
+        "region": "na"
+      },
+      {
+        "id": "Clio Blog:www.clio.com/blog/visualizations-in-vincent",
+        "title": "Introducing Visualizations in Vincent",
+        "url": "https://www.clio.com/blog/visualizations-in-vincent/",
+        "source": "Clio Blog",
+        "publishedAt": "2026-11-10T00:00:00.000Z",
+        "summary": "Turn litigation data, contract information and corporate structures into clear, useful visuals all within Vincent.",
+        "category": "updates",
         "region": "na"
       },
       {
@@ -1116,39 +1206,39 @@
         "summary": "API Partnership with Stack Overflow Stack Overflow and OpenAI today announced a new API partnership that will empower developers with the collective strengths of the world’s leading knowledge platform for highly technica",
         "category": "tools",
         "region": "na"
-      },
-      {
-        "id": "OpenAI News:openai.com/index/building-an-early-warning-system-for-llm-aided-biological-threat-creation",
-        "title": "Building an early warning system for LLM-aided biological threat creation",
-        "url": "https://openai.com/index/building-an-early-warning-system-for-llm-aided-biological-threat-creation",
-        "source": "OpenAI News",
-        "publishedAt": "2024-01-31T08:00:00.000Z",
-        "summary": "We’re developing a blueprint for evaluating the risk that a large language model (LLM) could aid someone in creating a biological threat. In an evaluation involving both biology experts and students, we found that GPT-4 ",
-        "category": "articles",
-        "region": "na"
-      },
-      {
-        "id": "OpenAI News:openai.com/index/whoop",
-        "title": "Delivering LLM-powered health solutions",
-        "url": "https://openai.com/index/whoop",
-        "source": "OpenAI News",
-        "publishedAt": "2024-01-04T08:00:00.000Z",
-        "summary": "WHOOP delivers personalized fitness and health coaching with GPT-4.",
-        "category": "updates",
-        "region": "na"
-      },
-      {
-        "id": "OpenAI News:openai.com/index/scaling-kubernetes-to-7500-nodes",
-        "title": "Scaling Kubernetes to 7,500 nodes",
-        "url": "https://openai.com/index/scaling-kubernetes-to-7500-nodes",
-        "source": "OpenAI News",
-        "publishedAt": "2021-01-25T08:00:00.000Z",
-        "summary": "We’ve scaled Kubernetes clusters to 7,500 nodes, producing a scalable infrastructure for large models like GPT-3, CLIP, and DALL·E, but also for rapid small-scale iterative research such as Scaling Laws for Neural Langua",
-        "category": "articles",
-        "region": "na"
       }
     ],
     "cn": [
+      {
+        "id": "InfoQ China:www.infoq.cn/article/rvcsf39dazicvjcejegd",
+        "title": "Canva 为队列 Worker 引入自适应反压机制，缓解下游依赖过载",
+        "url": "https://www.infoq.cn/article/rvcsF39DazicvjCEJEGD?utm_source=rss&utm_medium=article",
+        "source": "InfoQ China",
+        "publishedAt": "2026-12-21T11:00:00.000Z",
+        "summary": "点击查看原文>",
+        "category": "updates",
+        "region": "cn"
+      },
+      {
+        "id": "InfoQ China:www.infoq.cn/article/gessmduvmiq48ymtmrpk",
+        "title": "前谷歌华人女工程师带队、4人9个月干出18万星开源爆款Orca：让Claude和Codex同台组队写代码",
+        "url": "https://www.infoq.cn/article/gEssMDuvMIQ48YmtMrPk?utm_source=rss&utm_medium=article",
+        "source": "InfoQ China",
+        "publishedAt": "2026-12-21T09:55:40.000Z",
+        "summary": "点击查看原文>",
+        "category": "updates",
+        "region": "cn"
+      },
+      {
+        "id": "InfoQ China:www.infoq.cn/article/y9ulrxpofy99f1lpenk8",
+        "title": "DHH 开扒微信、支付宝为什么“太糟糕”！力挺开源模型并质问Dario、Altman：你们在怕什么？",
+        "url": "https://www.infoq.cn/article/y9UlrxpOfy99F1LpENK8?utm_source=rss&utm_medium=article",
+        "source": "InfoQ China",
+        "publishedAt": "2026-12-21T09:49:05.000Z",
+        "summary": "点击查看原文>",
+        "category": "updates",
+        "region": "cn"
+      },
       {
         "id": "InfoQ China:www.infoq.cn/article/kxie4f3rdyxdaekzcblz",
         "title": "AICon 2026 北京站落幕：近 90 位嘉宾共探 AI Agent 规模化落地与工程边界",
@@ -1178,38 +1268,19 @@
         "summary": "点击查看原文>",
         "category": "updates",
         "region": "cn"
-      },
-      {
-        "id": "InfoQ China:www.infoq.cn/article/4soykkwrxz5vojcyzq5m",
-        "title": "1200 万日活背后，豆包工作是怎么走进制面车间、门店和牧场的？",
-        "url": "https://www.infoq.cn/article/4soYkKwRXz5vOjCYZQ5m?utm_source=rss&utm_medium=article",
-        "source": "InfoQ China",
-        "publishedAt": "2026-12-17T20:51:08.000Z",
-        "summary": "点击查看原文>",
-        "category": "updates",
-        "region": "cn"
-      },
-      {
-        "id": "InfoQ China:www.infoq.cn/article/lfrqjuqhhtzz7olwvrhf",
-        "title": "从钢厂供氧到航班调配，豆包工作、飞书 AI 先锋大赛展示AI落地新解法",
-        "url": "https://www.infoq.cn/article/lfRQJuQhHTzZ7oLWVrHf?utm_source=rss&utm_medium=article",
-        "source": "InfoQ China",
-        "publishedAt": "2026-12-17T20:23:18.000Z",
-        "summary": "点击查看原文>",
-        "category": "updates",
-        "region": "cn"
-      },
-      {
-        "id": "InfoQ China:www.infoq.cn/article/pzkob3dy4xykhshe4ygk",
-        "title": "豆包座舱助手“双擎版”发布：新增端侧多模态能力，AIVA ME7首发搭载",
-        "url": "https://www.infoq.cn/article/pzKoB3DY4xykHSHE4YgK?utm_source=rss&utm_medium=article",
-        "source": "InfoQ China",
-        "publishedAt": "2026-12-17T20:16:22.000Z",
-        "summary": "点击查看原文>",
-        "category": "updates",
-        "region": "cn"
       }
     ],
-    "cn_en": []
+    "cn_en": [
+      {
+        "id": "SCMP China Business:www.scmp.com/business/banking-finance/article/3378713/financial-sector-maps-out-2027-risks-ai-hacking-dominates-concerns",
+        "title": "As financial sector maps out 2027 risks, AI hacking dominates concerns",
+        "url": "https://www.scmp.com/business/banking-finance/article/3378713/financial-sector-maps-out-2027-risks-ai-hacking-dominates-concerns",
+        "source": "SCMP China Business",
+        "publishedAt": "2026-12-20T23:00:12.000Z",
+        "summary": "As cybersecurity emerges as a major threat to financial market stability in 2027, financial institutions are planning higher spending on digital defences amid growing risks in Hong Kong, according to PwC. Global cyber th",
+        "category": "updates",
+        "region": "cn_en"
+      }
+    ]
   }
 }
