@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T23:55:54.390Z",
+  "generatedAt": "2026-12-22T05:05:36.364Z",
   "highlights": {
     "na": [],
     "cn": [],
@@ -1210,11 +1210,51 @@
     ],
     "cn": [
       {
-        "id": "InfoQ China:www.infoq.cn/article/b7gipyqw8sf9i3szhbha",
-        "title": "Anthropic，吃完了开源的饭，开始掀桌子",
-        "url": "https://www.infoq.cn/article/b7GIPYQW8Sf9I3szHBhA?utm_source=rss&utm_medium=article",
+        "id": "InfoQ China:www.infoq.cn/article/jes50usylpusbfbqud3d",
+        "title": "Firefox 159 支持基于滚动的 CSS 动画，至此主流浏览器均已提供基线支持",
+        "url": "https://www.infoq.cn/article/jES50usyLpuSbfBqUD3D?utm_source=rss&utm_medium=article",
         "source": "InfoQ China",
-        "publishedAt": "2026-12-22T07:00:00.000Z",
+        "publishedAt": "2026-12-22T13:00:00.000Z",
+        "summary": "点击查看原文>",
+        "category": "updates",
+        "region": "cn"
+      },
+      {
+        "id": "InfoQ China:www.infoq.cn/article/etbwau4keg9mjb80vurt",
+        "title": "微软在 Azure Local 上正式发布 Foundry Local 和 GitHub Enterprise Local",
+        "url": "https://www.infoq.cn/article/ETbwaU4keG9MJB80vuRt?utm_source=rss&utm_medium=article",
+        "source": "InfoQ China",
+        "publishedAt": "2026-12-22T12:00:00.000Z",
+        "summary": "点击查看原文>",
+        "category": "updates",
+        "region": "cn"
+      },
+      {
+        "id": "InfoQ China:www.infoq.cn/article/7kuqjt5o5xjlqwuc0ck8",
+        "title": "Anthropic 敦促开发者从智能体治理框架中移除过时的结构",
+        "url": "https://www.infoq.cn/article/7KuQjT5O5XjlqWUC0cK8?utm_source=rss&utm_medium=article",
+        "source": "InfoQ China",
+        "publishedAt": "2026-12-22T11:00:00.000Z",
+        "summary": "点击查看原文>",
+        "category": "updates",
+        "region": "cn"
+      },
+      {
+        "id": "InfoQ China:www.infoq.cn/article/gc4ii4vamj46wq0ozmhi",
+        "title": "被大模型折腾了一年，Linux“二号人物”坦言：Al 翻出几十年的旧账，接下来18个月会很难熬",
+        "url": "https://www.infoq.cn/article/Gc4ii4vamJ46Wq0ozmhI?utm_source=rss&utm_medium=article",
+        "source": "InfoQ China",
+        "publishedAt": "2026-12-22T10:02:36.000Z",
+        "summary": "点击查看原文>",
+        "category": "updates",
+        "region": "cn"
+      },
+      {
+        "id": "InfoQ China:www.infoq.cn/article/h21wo3gracpdqu783uoc",
+        "title": "LinkedIn 在 50 万台裸金属服务器上运行自托管 Kubernetes",
+        "url": "https://www.infoq.cn/article/H21wO3GraCPdQU783uOc?utm_source=rss&utm_medium=article",
+        "source": "InfoQ China",
+        "publishedAt": "2026-12-22T10:00:00.000Z",
         "summary": "点击查看原文>",
         "category": "updates",
         "region": "cn"
@@ -1228,29 +1268,19 @@
         "summary": "点击查看原文>",
         "category": "updates",
         "region": "cn"
-      },
-      {
-        "id": "InfoQ China:www.infoq.cn/article/gessmduvmiq48ymtmrpk",
-        "title": "前谷歌华人女工程师带队、4人9个月干出18万星开源爆款Orca：让Claude和Codex同台组队写代码",
-        "url": "https://www.infoq.cn/article/gEssMDuvMIQ48YmtMrPk?utm_source=rss&utm_medium=article",
-        "source": "InfoQ China",
-        "publishedAt": "2026-12-21T09:55:40.000Z",
-        "summary": "点击查看原文>",
-        "category": "updates",
-        "region": "cn"
-      },
-      {
-        "id": "InfoQ China:www.infoq.cn/article/kxie4f3rdyxdaekzcblz",
-        "title": "AICon 2026 北京站落幕：近 90 位嘉宾共探 AI Agent 规模化落地与工程边界",
-        "url": "https://www.infoq.cn/article/KXiE4f3RDyxdaekZcblZ?utm_source=rss&utm_medium=article",
-        "source": "InfoQ China",
-        "publishedAt": "2026-12-20T15:33:42.000Z",
-        "summary": "点击查看原文>",
-        "category": "updates",
-        "region": "cn"
       }
     ],
     "cn_en": [
+      {
+        "id": "SCMP China Business:www.scmp.com/business/china-business/article/3378933/chinese-stocks-turbulent-2026-ai-trade-deflates-defensive-plays-roar-back",
+        "title": "Chinese stocks’ turbulent 2026: AI trade deflates, defensive plays roar back",
+        "url": "https://www.scmp.com/business/china-business/article/3378933/chinese-stocks-turbulent-2026-ai-trade-deflates-defensive-plays-roar-back",
+        "source": "SCMP China Business",
+        "publishedAt": "2026-12-22T05:00:10.000Z",
+        "summary": "The year brought a reversal of fortunes for Chinese stocks, with defensive sectors emerging as the best performers as investors rapidly lost the risk appetite that had fuelled an artificial intelligence frenzy. While 202",
+        "category": "updates",
+        "region": "cn_en"
+      },
       {
         "id": "SCMP China Business:www.scmp.com/business/banking-finance/article/3378875/hkma-launches-push-bolster-banks-ai-defences-against-cyberattacks",
         "title": "HKMA launches push to bolster banks’ AI defences against cyberattacks",
