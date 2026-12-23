@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T22:39:05.696Z",
+  "generatedAt": "2026-12-23T04:10:58.753Z",
   "highlights": {
     "na": [],
     "cn": [],
@@ -1209,6 +1209,46 @@
       }
     ],
     "cn": [
+      {
+        "id": "InfoQ China:www.infoq.cn/video/jzhpjgt1piadtmzx4bbt",
+        "title": "对话上海海思：从服务大客户到走进开发者｜C位面对面",
+        "url": "https://www.infoq.cn/video/JZHpJGt1PIAdTmZx4bBt?utm_source=rss&utm_medium=article",
+        "source": "InfoQ China",
+        "publishedAt": "2026-12-23T12:01:39.000Z",
+        "summary": "点击查看原文>",
+        "category": "updates",
+        "region": "cn"
+      },
+      {
+        "id": "InfoQ China:www.infoq.cn/article/fshmoql2dkbul9uudldv",
+        "title": "PayPal MCP 网关处理近 200 台服务器 360 万次工具调用",
+        "url": "https://www.infoq.cn/article/fshmOql2DkBuL9uUdLdV?utm_source=rss&utm_medium=article",
+        "source": "InfoQ China",
+        "publishedAt": "2026-12-23T12:00:00.000Z",
+        "summary": "点击查看原文>",
+        "category": "updates",
+        "region": "cn"
+      },
+      {
+        "id": "InfoQ China:www.infoq.cn/article/ijjwo0adasjxiathrzyi",
+        "title": "Uber 如何验证智能体技能能否提升效果",
+        "url": "https://www.infoq.cn/article/iJjwo0ADasjXiAthrzyi?utm_source=rss&utm_medium=article",
+        "source": "InfoQ China",
+        "publishedAt": "2026-12-23T11:00:00.000Z",
+        "summary": "点击查看原文>",
+        "category": "updates",
+        "region": "cn"
+      },
+      {
+        "id": "InfoQ China:www.infoq.cn/article/4zv0updtleg5p1g5dyuq",
+        "title": ".NET 11 ASP.NET Core：支持联合类型、默认采用 OpenAPI 3.2、Blazor AI 组件",
+        "url": "https://www.infoq.cn/article/4zV0UPDTLEG5P1g5dyuQ?utm_source=rss&utm_medium=article",
+        "source": "InfoQ China",
+        "publishedAt": "2026-12-23T10:00:00.000Z",
+        "summary": "点击查看原文>",
+        "category": "updates",
+        "region": "cn"
+      },
       {
         "id": "InfoQ China:www.infoq.cn/article/gc4ii4vamj46wq0ozmhi",
         "title": "被大模型折腾了一年，Linux“二号人物”坦言：Al 翻出几十年的旧账，接下来18个月会很难熬",
