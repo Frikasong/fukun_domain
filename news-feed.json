@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T22:26:51.977Z",
+  "generatedAt": "2026-12-24T04:17:35.839Z",
   "highlights": {
     "na": [],
     "cn": [],
@@ -118,26 +118,6 @@
         "region": "na"
       },
       {
-        "id": "Clio Blog:www.clio.com/blog/context-engineering-legal-ai",
-        "title": "Why Context Engineering Is the Key to Legal AI That Works",
-        "url": "https://www.clio.com/blog/context-engineering-legal-ai/",
-        "source": "Clio Blog",
-        "publishedAt": "2026-12-21T00:00:00.000Z",
-        "summary": "Legal AI is only as good as what it knows. See how context engineering grounds AI in your matters, documents, and the law—and how to keep client data safe.",
-        "category": "skills",
-        "region": "na"
-      },
-      {
-        "id": "Clio Blog:www.clio.com/blog/clio-2026-year-in-review",
-        "title": "Clio 2026 in Review: Your Legal World, in One Place",
-        "url": "https://www.clio.com/blog/clio-2026-year-in-review/",
-        "source": "Clio Blog",
-        "publishedAt": "2026-12-21T00:00:00.000Z",
-        "summary": "See Clio's biggest moments of 2026, from ClioCon launches and the new Clio experience to the Legal Trends Report, acquisitions, and awards.",
-        "category": "articles",
-        "region": "na"
-      },
-      {
         "id": "LawSites:www.lawnext.com/2026/12/law-firm-presidio-legal-launches-ai-assisted-venture-financing-portal-built-with-tech-from-august.html",
         "title": "Law Firm Presidio Legal Launches AI-Assisted Venture Financing Portal Built with Tech from August",
         "url": "https://www.lawnext.com/2026/12/law-firm-presidio-legal-launches-ai-assisted-venture-financing-portal-built-with-tech-from-august.html",
@@ -158,13 +138,23 @@
         "region": "na"
       },
       {
-        "id": "Clio Blog:www.clio.com/blog/future-of-legal-work-one-connected-workspace",
-        "title": "The Future of Legal Work Is One Connected Workspace",
-        "url": "https://www.clio.com/blog/future-of-legal-work-one-connected-workspace/",
-        "source": "Clio Blog",
-        "publishedAt": "2026-12-17T00:00:00.000Z",
-        "summary": "Clio’s 2026 releases show where legal work is going: one connected platform where the law, the matter, and a team’s judgment come together.",
-        "category": "tools",
+        "id": "Artificial Lawyer:www.artificiallawyer.com/2026/12/17/the-artificial-lawyer-christmas-message",
+        "title": "The Artificial Lawyer Christmas Message",
+        "url": "https://www.artificiallawyer.com/2026/12/17/the-artificial-lawyer-christmas-message/",
+        "source": "Artificial Lawyer",
+        "publishedAt": "2026-12-17T11:15:46.000Z",
+        "summary": "Artificial Lawyer is about to go on editorial holiday until January 6th, but before then here are some thoughts on what were the most important ...",
+        "category": "updates",
+        "region": "na"
+      },
+      {
+        "id": "Artificial Lawyer:www.artificiallawyer.com/2026/12/17/al-interview-robert-mahari-head-of-claude-for-legal",
+        "title": "AL Interview: Robert Mahari, Head of Claude for Legal",
+        "url": "https://www.artificiallawyer.com/2026/12/17/al-interview-robert-mahari-head-of-claude-for-legal/",
+        "source": "Artificial Lawyer",
+        "publishedAt": "2026-12-17T08:01:35.000Z",
+        "summary": "Anthropic made a major splash when it launched into the legal vertical. In this AL Interview, Robert Mahari, Head of Claude for Legal, and who ...",
+        "category": "updates",
         "region": "na"
       },
       {
@@ -208,6 +198,36 @@
         "region": "na"
       },
       {
+        "id": "Artificial Lawyer:www.artificiallawyer.com/2026/12/16/buying-legal-ai-starts-before-the-demo",
+        "title": "Buying Legal AI Starts Before the Demo",
+        "url": "https://www.artificiallawyer.com/2026/12/16/buying-legal-ai-starts-before-the-demo/",
+        "source": "Artificial Lawyer",
+        "publishedAt": "2026-12-16T11:03:29.000Z",
+        "summary": "By Suzanna O&#8217;Donohue, LexisNexis. A demo shows what a tool can do. Your baseline tells you whether it matters to your business. I really appreciated ...",
+        "category": "tools",
+        "region": "na"
+      },
+      {
+        "id": "Artificial Lawyer:www.artificiallawyer.com/2026/12/16/al-interview-jason-boehmig-openai-astra-for-law",
+        "title": "AL Interview: Jason Boehmig – OpenAI + Astra for Law",
+        "url": "https://www.artificiallawyer.com/2026/12/16/al-interview-jason-boehmig-openai-astra-for-law/",
+        "source": "Artificial Lawyer",
+        "publishedAt": "2026-12-16T09:12:42.000Z",
+        "summary": "In this in-depth Artificial Lawyer interview with Jason Boehmig, who is heading OpenAI’s Astra for Law, we explore many important questions, such as: is OpenAI ...",
+        "category": "updates",
+        "region": "na"
+      },
+      {
+        "id": "Artificial Lawyer:www.artificiallawyer.com/2026/12/16/artificial-lawyer-predictions-2027-part-two",
+        "title": "Artificial Lawyer Predictions 2027 &#8211; Part Two",
+        "url": "https://www.artificiallawyer.com/2026/12/16/artificial-lawyer-predictions-2027-part-two/",
+        "source": "Artificial Lawyer",
+        "publishedAt": "2026-12-16T07:42:30.000Z",
+        "summary": "Welcome to Part Two of Artificial Lawyer’s landmark annual predictions, featuring a range of views from experts across the sector. There are two questions: what ...",
+        "category": "updates",
+        "region": "na"
+      },
+      {
         "id": "LawSites:www.lawnext.com/2026/12/guest-post-five-actions-law-firms-can-still-take-to-improve-year-end-cash-flow.html",
         "title": "Guest Post: Five Actions Law Firms Can Still Take to Improve Year-End Cash Flow",
         "url": "https://www.lawnext.com/2026/12/guest-post-five-actions-law-firms-can-still-take-to-improve-year-end-cash-flow.html",
@@ -228,12 +248,52 @@
         "region": "na"
       },
       {
-        "id": "Clio Blog:www.clio.com/blog/employment-law-fifty-states-one-deadline-where-vincent-fits-in",
-        "title": "Employment Law, Fifty States, One Deadline: Where Vincent Fits In",
-        "url": "https://www.clio.com/blog/employment-law-fifty-states-one-deadline-where-vincent-fits-in/",
-        "source": "Clio Blog",
-        "publishedAt": "2026-12-11T00:00:00.000Z",
-        "summary": "Employment work repeats, but the law underneath it changes. Here's how Vincent helps with both.",
+        "id": "Artificial Lawyer:www.artificiallawyer.com/2026/12/15/the-gardening-problem-your-tech-estate-is-overwhelming-you",
+        "title": "The Gardening Problem: Your Tech Estate Is Overwhelming You",
+        "url": "https://www.artificiallawyer.com/2026/12/15/the-gardening-problem-your-tech-estate-is-overwhelming-you/",
+        "source": "Artificial Lawyer",
+        "publishedAt": "2026-12-15T10:57:13.000Z",
+        "summary": "By Jennie Strickland, Clio. Technology is like gardening. Every solution you buy is a plant. You put it in the ground, and for as long ...",
+        "category": "updates",
+        "region": "na"
+      },
+      {
+        "id": "Artificial Lawyer:www.artificiallawyer.com/2026/12/15/artificial-lawyer-predictions-2027-part-one",
+        "title": "Artificial Lawyer Predictions 2027 &#8211; Part One",
+        "url": "https://www.artificiallawyer.com/2026/12/15/artificial-lawyer-predictions-2027-part-one/",
+        "source": "Artificial Lawyer",
+        "publishedAt": "2026-12-15T07:47:20.000Z",
+        "summary": "Welcome to Artificial Lawyer’s now famous annual predictions, featuring a range of invite-only views from experts across the sector. There are two questions: what will ...",
+        "category": "updates",
+        "region": "na"
+      },
+      {
+        "id": "Artificial Lawyer:www.artificiallawyer.com/2026/12/14/absorb-the-knowledge-the-borg-understand-legal-ai",
+        "title": "Absorb the Knowledge! &#8211; The Borg Understand Legal AI",
+        "url": "https://www.artificiallawyer.com/2026/12/14/absorb-the-knowledge-the-borg-understand-legal-ai/",
+        "source": "Artificial Lawyer",
+        "publishedAt": "2026-12-14T09:23:56.000Z",
+        "summary": "When I joined the world of strategy consulting in 2008, the primary merger goal of law firms was to boost their geographical footprint. Today, there ...",
+        "category": "updates",
+        "region": "na"
+      },
+      {
+        "id": "Artificial Lawyer:www.artificiallawyer.com/2026/12/14/ai-wont-transform-legal-services-unless-clients-take-the-lead",
+        "title": "AI Won’t Transform Legal Services Unless Clients Take the Lead",
+        "url": "https://www.artificiallawyer.com/2026/12/14/ai-wont-transform-legal-services-unless-clients-take-the-lead/",
+        "source": "Artificial Lawyer",
+        "publishedAt": "2026-12-14T07:46:10.000Z",
+        "summary": "By Simon Black. &#160; The legal profession needs less AI hype and more tangible benefits for clients. The real opportunity is not simply to make ...",
+        "category": "updates",
+        "region": "na"
+      },
+      {
+        "id": "Artificial Lawyer:www.artificiallawyer.com/2026/12/11/ai-to-cut-associate-hiring-netdocuments-taxonomy-webinar",
+        "title": "AI to Cut Associate Hiring, Netdocuments Taxonomy Webinar +",
+        "url": "https://www.artificiallawyer.com/2026/12/11/ai-to-cut-associate-hiring-netdocuments-taxonomy-webinar/",
+        "source": "Artificial Lawyer",
+        "publishedAt": "2026-12-11T08:48:17.000Z",
+        "summary": "We start this week’s Wrap with data from Citi and Hildebrandt that says the majority of large law firm leaders expect to have fewer first ...",
         "category": "updates",
         "region": "na"
       },
@@ -245,36 +305,6 @@
         "publishedAt": "2026-12-10T14:08:47.000Z",
         "summary": "Introhive, a relationship-intelligence platform for professional services firms, has added new workflow capabilities to its Model Context Protocol (MCP) server designed to more specifically address the questions professi",
         "category": "tools",
-        "region": "na"
-      },
-      {
-        "id": "Clio Blog:www.clio.com/blog/clio-scaling-document-search",
-        "title": "How Clio Scaled Document Search to Billions of Files",
-        "url": "https://www.clio.com/blog/clio-scaling-document-search/",
-        "source": "Clio Blog",
-        "publishedAt": "2026-12-10T00:00:00.000Z",
-        "summary": "Learn how Clio moved document search to Elasticsearch and built flexible tagging and smart file naming for billions of documents.",
-        "category": "updates",
-        "region": "na"
-      },
-      {
-        "id": "Clio Blog:www.clio.com/blog/ai-end-of-billable-hour",
-        "title": "Is AI the End of the Billable Hour? Why Flat Fees Are Gaining Ground",
-        "url": "https://www.clio.com/blog/ai-end-of-billable-hour/",
-        "source": "Clio Blog",
-        "publishedAt": "2026-12-10T00:00:00.000Z",
-        "summary": "AI is breaking the link between time and value in legal billing. See where flat fees fit the ethics rules and the data.",
-        "category": "updates",
-        "region": "na"
-      },
-      {
-        "id": "Clio Blog:www.clio.com/blog/unethical-not-to-use-ai",
-        "title": "Is It Unethical for Lawyers Not to Use AI?",
-        "url": "https://www.clio.com/blog/unethical-not-to-use-ai/",
-        "source": "Clio Blog",
-        "publishedAt": "2026-12-10T00:00:00.000Z",
-        "summary": "Competence, fee rules, and judges all shape whether lawyers can ethically avoid AI. See what the rules require and what the data shows.",
-        "category": "updates",
         "region": "na"
       },
       {
@@ -328,16 +358,6 @@
         "region": "na"
       },
       {
-        "id": "Clio Blog:www.clio.com/blog/the-release-report-november-2026",
-        "title": "The Release Report: November 2026",
-        "url": "https://www.clio.com/blog/the-release-report-november-2026/",
-        "source": "Clio Blog",
-        "publishedAt": "2026-12-03T00:00:00.000Z",
-        "summary": "November brings updates to both Vincent and Clio Operate that make the work easier to pull together, review, and account for.",
-        "category": "tools",
-        "region": "na"
-      },
-      {
         "id": "LawSites:www.lawnext.com/2026/12/spellbook-unveils-new-brand-identity-positions-itself-as-infrastructure-for-contracts.html",
         "title": "Spellbook Unveils New Brand Identity, Positions Itself as &#8216;Infrastructure for Contracts&#8217;",
         "url": "https://www.lawnext.com/2026/12/spellbook-unveils-new-brand-identity-positions-itself-as-infrastructure-for-contracts.html",
@@ -384,16 +404,6 @@
         "source": "LawSites",
         "publishedAt": "2026-11-24T14:36:11.000Z",
         "summary": "Applications are now open for a spot in the 11th annual Startup Alley at ABA TECHSHOW, a competition that has helped catapult the success of a long list of legal technology startups and that is the featured opening event",
-        "category": "updates",
-        "region": "na"
-      },
-      {
-        "id": "Clio Blog:www.clio.com/blog/ai-value-based-pricing-small-law-firm",
-        "title": "Value-Based Legal Pricing: How One Small Firm Earns More Without Billing More Hours",
-        "url": "https://www.clio.com/blog/ai-value-based-pricing-small-law-firm/",
-        "source": "Clio Blog",
-        "publishedAt": "2026-11-24T00:00:00.000Z",
-        "summary": "See how Marlowe Law paired Clio Work and AltFee to turn AI efficiency into more profitable pricing and higher revenue.",
         "category": "updates",
         "region": "na"
       },
@@ -1196,19 +1206,89 @@
         "summary": "Learn how Cursor uses GPT-5.",
         "category": "updates",
         "region": "na"
-      },
-      {
-        "id": "OpenAI News:openai.com/index/color-health",
-        "title": "Using GPT-4o reasoning to transform cancer care",
-        "url": "https://openai.com/index/color-health",
-        "source": "OpenAI News",
-        "publishedAt": "2024-06-17T04:15:00.000Z",
-        "summary": "Color Health is working with OpenAI to pioneer a new way of accelerating cancer patients’ access to treatment. Their new Cancer Copilot application uses GPT-4o to identify missing diagnostics and create tailored workup p",
-        "category": "tools",
-        "region": "na"
       }
     ],
     "cn": [
+      {
+        "id": "InfoQ China:www.infoq.cn/video/zqzpduy2xkpalxvqxceo",
+        "title": "re:Invent｜《 2026 · Quick 新发布》",
+        "url": "https://www.infoq.cn/video/zQZpduY2xkpAlXVqxCeO?utm_source=rss&utm_medium=article",
+        "source": "InfoQ China",
+        "publishedAt": "2026-12-24T12:03:50.000Z",
+        "summary": "点击查看原文>",
+        "category": "updates",
+        "region": "cn"
+      },
+      {
+        "id": "InfoQ China:www.infoq.cn/article/td1ja5hxkuspaewrrlix",
+        "title": "AI人才培养实效，听企业说｜2 天 / 4 个模块 / 1 个 Agent Skill：一家头部公募基金的研究员，把日报从“凭感觉”做到“凭证据”",
+        "url": "https://www.infoq.cn/article/TD1Ja5hxkUspAEWrRLIX?utm_source=rss&utm_medium=article",
+        "source": "InfoQ China",
+        "publishedAt": "2026-12-24T12:00:00.000Z",
+        "summary": "点击查看原文>",
+        "category": "updates",
+        "region": "cn"
+      },
+      {
+        "id": "InfoQ China:www.infoq.cn/article/2uias3zohngk1exlm9ob",
+        "title": "乘客是假的，支付是假的，生产环境却是真的：Lyft 支付压测实战",
+        "url": "https://www.infoq.cn/article/2uias3zoHNgK1eXlm9OB?utm_source=rss&utm_medium=article",
+        "source": "InfoQ China",
+        "publishedAt": "2026-12-24T12:00:00.000Z",
+        "summary": "点击查看原文>",
+        "category": "updates",
+        "region": "cn"
+      },
+      {
+        "id": "InfoQ China:www.infoq.cn/article/hljjhlvhyxqsfgju95gl",
+        "title": "2027 年 InfoQ 技术大会全年6站规划发布，生态合作伙伴计划同步开放",
+        "url": "https://www.infoq.cn/article/hljjhlVhYxQSfgjU95Gl?utm_source=rss&utm_medium=article",
+        "source": "InfoQ China",
+        "publishedAt": "2026-12-24T11:28:12.000Z",
+        "summary": "点击查看原文>",
+        "category": "updates",
+        "region": "cn"
+      },
+      {
+        "id": "InfoQ China:www.infoq.cn/article/iz65ce9pmi7pfefruebh",
+        "title": "AI人才培养实效，听企业说｜一月孵化50+落地级AI应用，某头部互联网公司的AI人才培养答卷藏在一场内部创新大赛里",
+        "url": "https://www.infoq.cn/article/IZ65ce9PmI7pFefRUebh?utm_source=rss&utm_medium=article",
+        "source": "InfoQ China",
+        "publishedAt": "2026-12-24T11:00:00.000Z",
+        "summary": "点击查看原文>",
+        "category": "updates",
+        "region": "cn"
+      },
+      {
+        "id": "InfoQ China:www.infoq.cn/article/gvi3r84xyooflhtsjrkb",
+        "title": "等账单告警响起，钱可能早就花出去了：亚马逊云科技给 AI 智能体设硬预算",
+        "url": "https://www.infoq.cn/article/gVI3R84XyoOflhtsJRkb?utm_source=rss&utm_medium=article",
+        "source": "InfoQ China",
+        "publishedAt": "2026-12-24T11:00:00.000Z",
+        "summary": "点击查看原文>",
+        "category": "updates",
+        "region": "cn"
+      },
+      {
+        "id": "InfoQ China:www.infoq.cn/article/dfofolv2flrijrlgoqw8",
+        "title": "AI人才培养实效，听企业说｜一场培训撬动组织变革：某互联网企业的AI落地行动",
+        "url": "https://www.infoq.cn/article/DfofolV2FLrIJRLGOqW8?utm_source=rss&utm_medium=article",
+        "source": "InfoQ China",
+        "publishedAt": "2026-12-24T10:00:00.000Z",
+        "summary": "点击查看原文>",
+        "category": "updates",
+        "region": "cn"
+      },
+      {
+        "id": "InfoQ China:www.infoq.cn/article/34c1lor6xj1mofb5b7zo",
+        "title": "DNS 构建内存峰值从 79 GiB 降到 12 GiB，Cloudflare 发现瓶颈在每次重建的范围",
+        "url": "https://www.infoq.cn/article/34C1LOR6xj1MOfB5b7Zo?utm_source=rss&utm_medium=article",
+        "source": "InfoQ China",
+        "publishedAt": "2026-12-24T10:00:00.000Z",
+        "summary": "点击查看原文>",
+        "category": "updates",
+        "region": "cn"
+      },
       {
         "id": "InfoQ China:www.infoq.cn/article/sau6arsdb3hhowe5jeze",
         "title": "大模型、智能体、具身智能：未来三年 AI 的三条演进主线",
