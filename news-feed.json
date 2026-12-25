@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T12:52:32.389Z",
+  "generatedAt": "2026-12-25T22:20:03.740Z",
   "highlights": {
     "na": [],
     "cn": [],
@@ -118,6 +118,26 @@
         "region": "na"
       },
       {
+        "id": "Clio Blog:www.clio.com/blog/context-engineering-legal-ai",
+        "title": "Why Context Engineering Is the Key to Legal AI That Works",
+        "url": "https://www.clio.com/blog/context-engineering-legal-ai/",
+        "source": "Clio Blog",
+        "publishedAt": "2026-12-21T00:00:00.000Z",
+        "summary": "Legal AI is only as good as what it knows. See how context engineering grounds AI in your matters, documents, and the law—and how to keep client data safe.",
+        "category": "skills",
+        "region": "na"
+      },
+      {
+        "id": "Clio Blog:www.clio.com/blog/clio-2026-year-in-review",
+        "title": "Clio 2026 in Review: Your Legal World, in One Place",
+        "url": "https://www.clio.com/blog/clio-2026-year-in-review/",
+        "source": "Clio Blog",
+        "publishedAt": "2026-12-21T00:00:00.000Z",
+        "summary": "See Clio's biggest moments of 2026, from ClioCon launches and the new Clio experience to the Legal Trends Report, acquisitions, and awards.",
+        "category": "articles",
+        "region": "na"
+      },
+      {
         "id": "LawSites:www.lawnext.com/2026/12/law-firm-presidio-legal-launches-ai-assisted-venture-financing-portal-built-with-tech-from-august.html",
         "title": "Law Firm Presidio Legal Launches AI-Assisted Venture Financing Portal Built with Tech from August",
         "url": "https://www.lawnext.com/2026/12/law-firm-presidio-legal-launches-ai-assisted-venture-financing-portal-built-with-tech-from-august.html",
@@ -134,6 +154,16 @@
         "source": "LawSites",
         "publishedAt": "2026-12-17T14:29:21.000Z",
         "summary": "Attorneys live and breathe within Microsoft products like Word, SharePoint, Outlook, and increasingly Copilot. For many, a Microsoft product is the first thing they look at in the morning and the last thing they use befo",
+        "category": "tools",
+        "region": "na"
+      },
+      {
+        "id": "Clio Blog:www.clio.com/blog/future-of-legal-work-one-connected-workspace",
+        "title": "The Future of Legal Work Is One Connected Workspace",
+        "url": "https://www.clio.com/blog/future-of-legal-work-one-connected-workspace/",
+        "source": "Clio Blog",
+        "publishedAt": "2026-12-17T00:00:00.000Z",
+        "summary": "Clio’s 2026 releases show where legal work is going: one connected platform where the law, the matter, and a team’s judgment come together.",
         "category": "tools",
         "region": "na"
       },
@@ -198,6 +228,16 @@
         "region": "na"
       },
       {
+        "id": "Clio Blog:www.clio.com/blog/employment-law-fifty-states-one-deadline-where-vincent-fits-in",
+        "title": "Employment Law, Fifty States, One Deadline: Where Vincent Fits In",
+        "url": "https://www.clio.com/blog/employment-law-fifty-states-one-deadline-where-vincent-fits-in/",
+        "source": "Clio Blog",
+        "publishedAt": "2026-12-11T00:00:00.000Z",
+        "summary": "Employment work repeats, but the law underneath it changes. Here's how Vincent helps with both.",
+        "category": "updates",
+        "region": "na"
+      },
+      {
         "id": "LawSites:www.lawnext.com/2026/12/introhive-adds-new-task-specific-relationship-tools-to-its-mcp-server-for-faster-answers-in-claude-and-copilot.html",
         "title": "Introhive Adds New Task-Specific Relationship Tools to Its MCP Server, for Faster Answers in Claude and Copilot",
         "url": "https://www.lawnext.com/2026/12/introhive-adds-new-task-specific-relationship-tools-to-its-mcp-server-for-faster-answers-in-claude-and-copilot.html",
@@ -205,6 +245,36 @@
         "publishedAt": "2026-12-10T14:08:47.000Z",
         "summary": "Introhive, a relationship-intelligence platform for professional services firms, has added new workflow capabilities to its Model Context Protocol (MCP) server designed to more specifically address the questions professi",
         "category": "tools",
+        "region": "na"
+      },
+      {
+        "id": "Clio Blog:www.clio.com/blog/clio-scaling-document-search",
+        "title": "How Clio Scaled Document Search to Billions of Files",
+        "url": "https://www.clio.com/blog/clio-scaling-document-search/",
+        "source": "Clio Blog",
+        "publishedAt": "2026-12-10T00:00:00.000Z",
+        "summary": "Learn how Clio moved document search to Elasticsearch and built flexible tagging and smart file naming for billions of documents.",
+        "category": "updates",
+        "region": "na"
+      },
+      {
+        "id": "Clio Blog:www.clio.com/blog/ai-end-of-billable-hour",
+        "title": "Is AI the End of the Billable Hour? Why Flat Fees Are Gaining Ground",
+        "url": "https://www.clio.com/blog/ai-end-of-billable-hour/",
+        "source": "Clio Blog",
+        "publishedAt": "2026-12-10T00:00:00.000Z",
+        "summary": "AI is breaking the link between time and value in legal billing. See where flat fees fit the ethics rules and the data.",
+        "category": "updates",
+        "region": "na"
+      },
+      {
+        "id": "Clio Blog:www.clio.com/blog/unethical-not-to-use-ai",
+        "title": "Is It Unethical for Lawyers Not to Use AI?",
+        "url": "https://www.clio.com/blog/unethical-not-to-use-ai/",
+        "source": "Clio Blog",
+        "publishedAt": "2026-12-10T00:00:00.000Z",
+        "summary": "Competence, fee rules, and judges all shape whether lawyers can ethically avoid AI. See what the rules require and what the data shows.",
+        "category": "updates",
         "region": "na"
       },
       {
@@ -258,6 +328,16 @@
         "region": "na"
       },
       {
+        "id": "Clio Blog:www.clio.com/blog/the-release-report-november-2026",
+        "title": "The Release Report: November 2026",
+        "url": "https://www.clio.com/blog/the-release-report-november-2026/",
+        "source": "Clio Blog",
+        "publishedAt": "2026-12-03T00:00:00.000Z",
+        "summary": "November brings updates to both Vincent and Clio Operate that make the work easier to pull together, review, and account for.",
+        "category": "tools",
+        "region": "na"
+      },
+      {
         "id": "LawSites:www.lawnext.com/2026/12/spellbook-unveils-new-brand-identity-positions-itself-as-infrastructure-for-contracts.html",
         "title": "Spellbook Unveils New Brand Identity, Positions Itself as &#8216;Infrastructure for Contracts&#8217;",
         "url": "https://www.lawnext.com/2026/12/spellbook-unveils-new-brand-identity-positions-itself-as-infrastructure-for-contracts.html",
@@ -304,6 +384,16 @@
         "source": "LawSites",
         "publishedAt": "2026-11-24T14:36:11.000Z",
         "summary": "Applications are now open for a spot in the 11th annual Startup Alley at ABA TECHSHOW, a competition that has helped catapult the success of a long list of legal technology startups and that is the featured opening event",
+        "category": "updates",
+        "region": "na"
+      },
+      {
+        "id": "Clio Blog:www.clio.com/blog/ai-value-based-pricing-small-law-firm",
+        "title": "Value-Based Legal Pricing: How One Small Firm Earns More Without Billing More Hours",
+        "url": "https://www.clio.com/blog/ai-value-based-pricing-small-law-firm/",
+        "source": "Clio Blog",
+        "publishedAt": "2026-11-24T00:00:00.000Z",
+        "summary": "See how Marlowe Law paired Clio Work and AltFee to turn AI efficiency into more profitable pricing and higher revenue.",
         "category": "updates",
         "region": "na"
       },
@@ -1115,46 +1205,6 @@
         "publishedAt": "2024-06-17T04:15:00.000Z",
         "summary": "Color Health is working with OpenAI to pioneer a new way of accelerating cancer patients’ access to treatment. Their new Cancer Copilot application uses GPT-4o to identify missing diagnostics and create tailored workup p",
         "category": "tools",
-        "region": "na"
-      },
-      {
-        "id": "OpenAI News:openai.com/index/api-partnership-with-stack-overflow",
-        "title": "API Partnership with Stack Overflow",
-        "url": "https://openai.com/index/api-partnership-with-stack-overflow",
-        "source": "OpenAI News",
-        "publishedAt": "2024-05-06T00:00:00.000Z",
-        "summary": "API Partnership with Stack Overflow Stack Overflow and OpenAI today announced a new API partnership that will empower developers with the collective strengths of the world’s leading knowledge platform for highly technica",
-        "category": "tools",
-        "region": "na"
-      },
-      {
-        "id": "OpenAI News:openai.com/index/building-an-early-warning-system-for-llm-aided-biological-threat-creation",
-        "title": "Building an early warning system for LLM-aided biological threat creation",
-        "url": "https://openai.com/index/building-an-early-warning-system-for-llm-aided-biological-threat-creation",
-        "source": "OpenAI News",
-        "publishedAt": "2024-01-31T08:00:00.000Z",
-        "summary": "We’re developing a blueprint for evaluating the risk that a large language model (LLM) could aid someone in creating a biological threat. In an evaluation involving both biology experts and students, we found that GPT-4 ",
-        "category": "articles",
-        "region": "na"
-      },
-      {
-        "id": "OpenAI News:openai.com/index/whoop",
-        "title": "Delivering LLM-powered health solutions",
-        "url": "https://openai.com/index/whoop",
-        "source": "OpenAI News",
-        "publishedAt": "2024-01-04T08:00:00.000Z",
-        "summary": "WHOOP delivers personalized fitness and health coaching with GPT-4.",
-        "category": "updates",
-        "region": "na"
-      },
-      {
-        "id": "OpenAI News:openai.com/index/scaling-kubernetes-to-7500-nodes",
-        "title": "Scaling Kubernetes to 7,500 nodes",
-        "url": "https://openai.com/index/scaling-kubernetes-to-7500-nodes",
-        "source": "OpenAI News",
-        "publishedAt": "2021-01-25T08:00:00.000Z",
-        "summary": "We’ve scaled Kubernetes clusters to 7,500 nodes, producing a scalable infrastructure for large models like GPT-3, CLIP, and DALL·E, but also for rapid small-scale iterative research such as Scaling Laws for Neural Langua",
-        "category": "articles",
         "region": "na"
       }
     ],
