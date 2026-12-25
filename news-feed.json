@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T22:22:06.083Z",
+  "generatedAt": "2026-12-25T03:58:35.365Z",
   "highlights": {
     "na": [],
     "cn": [],
@@ -1210,6 +1210,86 @@
     ],
     "cn": [
       {
+        "id": "InfoQ China:www.infoq.cn/article/0bj5zm8xwoccow2jbhem",
+        "title": "AI 函数优化实战：提升输出质量，降低 89% 的推理成本 ｜ 技术实践",
+        "url": "https://www.infoq.cn/article/0bj5ZM8xwoCCOw2jbHEM?utm_source=rss&utm_medium=article",
+        "source": "InfoQ China",
+        "publishedAt": "2026-12-25T11:44:37.000Z",
+        "summary": "点击查看原文>",
+        "category": "updates",
+        "region": "cn"
+      },
+      {
+        "id": "InfoQ China:www.infoq.cn/article/xlfhdaku44cfo2amoben",
+        "title": "亚马逊云科技让 Aurora 直接同步到 S3 Tables",
+        "url": "https://www.infoq.cn/article/xLfHDakU44Cfo2aMoBeN?utm_source=rss&utm_medium=article",
+        "source": "InfoQ China",
+        "publishedAt": "2026-12-25T11:00:00.000Z",
+        "summary": "点击查看原文>",
+        "category": "updates",
+        "region": "cn"
+      },
+      {
+        "id": "InfoQ China:www.infoq.cn/article/cctvj3b8ja7aoia4hrgy",
+        "title": "编码效率翻倍，全流程只快了15%：AI Native研发卡在哪儿？",
+        "url": "https://www.infoq.cn/article/CctVJ3b8ja7AOIA4Hrgy?utm_source=rss&utm_medium=article",
+        "source": "InfoQ China",
+        "publishedAt": "2026-12-25T11:00:00.000Z",
+        "summary": "点击查看原文>",
+        "category": "updates",
+        "region": "cn"
+      },
+      {
+        "id": "InfoQ China:www.infoq.cn/article/tq8zjyba3p4iqveq3zwe",
+        "title": "如何让几百个 Agent 同时跑得顺？英特尔与龙蜥在操作系统层找答案",
+        "url": "https://www.infoq.cn/article/TQ8zJYBA3p4IQveQ3ZWE?utm_source=rss&utm_medium=article",
+        "source": "InfoQ China",
+        "publishedAt": "2026-12-25T10:10:44.000Z",
+        "summary": "点击查看原文>",
+        "category": "updates",
+        "region": "cn"
+      },
+      {
+        "id": "InfoQ China:www.infoq.cn/article/8k0d7v7hnfvxhkh5y5yo",
+        "title": "每天创建 50 万个代码仓库！AI Agent 正在逼 Git 基础设施重新设计",
+        "url": "https://www.infoq.cn/article/8K0d7v7HNFVxhkH5y5yo?utm_source=rss&utm_medium=article",
+        "source": "InfoQ China",
+        "publishedAt": "2026-12-25T10:00:00.000Z",
+        "summary": "点击查看原文>",
+        "category": "updates",
+        "region": "cn"
+      },
+      {
+        "id": "InfoQ China:www.infoq.cn/article/eomaxiyjdwvq1af5wlcn",
+        "title": "别再让团队“小打小闹”用 AI 了——管理者的 AI 进阶实践指南",
+        "url": "https://www.infoq.cn/article/eoMAXiYjdWvQ1Af5WlcN?utm_source=rss&utm_medium=article",
+        "source": "InfoQ China",
+        "publishedAt": "2026-12-25T10:00:00.000Z",
+        "summary": "点击查看原文>",
+        "category": "updates",
+        "region": "cn"
+      },
+      {
+        "id": "InfoQ China:www.infoq.cn/article/81jlorixyvdl4z8icdop",
+        "title": "从单机、多机、RL 到拼装：AI Infra 演进四个阶段后，下一代引擎该怎么设计？",
+        "url": "https://www.infoq.cn/article/81jLoriXYVDL4Z8ICdoP?utm_source=rss&utm_medium=article",
+        "source": "InfoQ China",
+        "publishedAt": "2026-12-25T09:19:49.000Z",
+        "summary": "点击查看原文>",
+        "category": "updates",
+        "region": "cn"
+      },
+      {
+        "id": "InfoQ China:www.infoq.cn/article/pmftzlildkoox0x5fyuf",
+        "title": "产品经理的“千里眼”：AI 如何把找产品方向变成系统能力？｜企业AI应用场景案例",
+        "url": "https://www.infoq.cn/article/PmFtzLILdKooX0x5FYUf?utm_source=rss&utm_medium=article",
+        "source": "InfoQ China",
+        "publishedAt": "2026-12-25T08:00:00.000Z",
+        "summary": "点击查看原文>",
+        "category": "updates",
+        "region": "cn"
+      },
+      {
         "id": "InfoQ China:www.infoq.cn/article/i3bsoeehiv0fruf57fof",
         "title": "管AI像带团队：一个内容主编的五层AI工作法｜企业AI应用场景案例",
         "url": "https://www.infoq.cn/article/I3bSOeehIV0fRuf57fOF?utm_source=rss&utm_medium=article",
@@ -1225,26 +1305,6 @@
         "url": "https://www.infoq.cn/article/xzOlUs0Gl76uEBkW27d3?utm_source=rss&utm_medium=article",
         "source": "InfoQ China",
         "publishedAt": "2026-12-24T16:00:00.000Z",
-        "summary": "点击查看原文>",
-        "category": "updates",
-        "region": "cn"
-      },
-      {
-        "id": "InfoQ China:www.infoq.cn/article/xk4pv0y0qxyike4zieb8",
-        "title": "企业AI应用场景案例｜别让好内容输在慢一步：AI 如何重构短视频全生产链路",
-        "url": "https://www.infoq.cn/article/Xk4PV0Y0QxYike4ZIEB8?utm_source=rss&utm_medium=article",
-        "source": "InfoQ China",
-        "publishedAt": "2026-12-24T13:00:00.000Z",
-        "summary": "点击查看原文>",
-        "category": "updates",
-        "region": "cn"
-      },
-      {
-        "id": "InfoQ China:www.infoq.cn/article/iz65ce9pmi7pfefruebh",
-        "title": "AI人才培养实效，听企业说｜一月孵化50+落地级AI应用，某头部互联网公司的AI人才培养答卷藏在一场内部创新大赛里",
-        "url": "https://www.infoq.cn/article/IZ65ce9PmI7pFefRUebh?utm_source=rss&utm_medium=article",
-        "source": "InfoQ China",
-        "publishedAt": "2026-12-24T11:00:00.000Z",
         "summary": "点击查看原文>",
         "category": "updates",
         "region": "cn"
