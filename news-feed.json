@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T03:57:09.700Z",
+  "generatedAt": "2026-12-26T12:10:26.514Z",
   "highlights": {
     "na": [],
     "cn": [],
@@ -1210,31 +1210,11 @@
     ],
     "cn": [
       {
-        "id": "InfoQ China:www.infoq.cn/article/ulvwzzpfirdgxxhryaru",
-        "title": "Pixel：一款用于开发可在终端内运行的像素级精准图形化应用的 React 工具包",
-        "url": "https://www.infoq.cn/article/ULVwZZPfiRdGxxHRyAru?utm_source=rss&utm_medium=article",
+        "id": "InfoQ China:www.infoq.cn/article/2oxbhwprx0p9qpigv1te",
+        "title": "复杂任务执行比肩前沿模型，Token 时延降低50%！蚂蚁百灵开源 Ling-3.3-flash",
+        "url": "https://www.infoq.cn/article/2OXBHwpRX0p9QPiGV1Te?utm_source=rss&utm_medium=article",
         "source": "InfoQ China",
-        "publishedAt": "2026-12-26T11:00:00.000Z",
-        "summary": "点击查看原文>",
-        "category": "updates",
-        "region": "cn"
-      },
-      {
-        "id": "InfoQ China:www.infoq.cn/article/3jbql9zjs9v4gvdafquk",
-        "title": "复杂业务 Agent 的持续进化：快手电商导购的 Harness Loop 实践",
-        "url": "https://www.infoq.cn/article/3jbql9ZjS9V4GVDAfQUk?utm_source=rss&utm_medium=article",
-        "source": "InfoQ China",
-        "publishedAt": "2026-12-26T10:01:14.000Z",
-        "summary": "点击查看原文>",
-        "category": "updates",
-        "region": "cn"
-      },
-      {
-        "id": "InfoQ China:www.infoq.cn/article/geehzoeaxcuvyulsa04k",
-        "title": "GitHub 推出用于跨设备 AI 代理会话的代理主机协议",
-        "url": "https://www.infoq.cn/article/GeEhzOEaxCUVyulsa04K?utm_source=rss&utm_medium=article",
-        "source": "InfoQ China",
-        "publishedAt": "2026-12-26T10:00:00.000Z",
+        "publishedAt": "2026-12-26T17:54:43.000Z",
         "summary": "点击查看原文>",
         "category": "updates",
         "region": "cn"
@@ -1277,16 +1257,6 @@
         "publishedAt": "2026-12-25T15:21:09.000Z",
         "summary": "点击查看原文>",
         "category": "updates",
-        "region": "cn"
-      },
-      {
-        "id": "InfoQ China:www.infoq.cn/article/wjwqwf2hpa4oftfef7pd",
-        "title": "Azure Repos 终于接入 Copilot 桌面应用，B2B 来宾却反馈连项目都找不到",
-        "url": "https://www.infoq.cn/article/wJWQwf2hpa4oftfEF7Pd?utm_source=rss&utm_medium=article",
-        "source": "InfoQ China",
-        "publishedAt": "2026-12-25T12:00:00.000Z",
-        "summary": "点击查看原文>",
-        "category": "tools",
         "region": "cn"
       }
     ],
