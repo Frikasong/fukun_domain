@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T13:27:51.661Z",
+  "generatedAt": "2026-12-30T23:46:00.024Z",
   "highlights": {
     "na": [],
     "cn": [],
@@ -138,26 +138,6 @@
         "region": "na"
       },
       {
-        "id": "Clio Blog:www.clio.com/blog/context-engineering-legal-ai",
-        "title": "Why Context Engineering Is the Key to Legal AI That Works",
-        "url": "https://www.clio.com/blog/context-engineering-legal-ai/",
-        "source": "Clio Blog",
-        "publishedAt": "2026-12-21T00:00:00.000Z",
-        "summary": "Legal AI is only as good as what it knows. See how context engineering grounds AI in your matters, documents, and the law—and how to keep client data safe.",
-        "category": "skills",
-        "region": "na"
-      },
-      {
-        "id": "Clio Blog:www.clio.com/blog/clio-2026-year-in-review",
-        "title": "Clio 2026 in Review: Your Legal World, in One Place",
-        "url": "https://www.clio.com/blog/clio-2026-year-in-review/",
-        "source": "Clio Blog",
-        "publishedAt": "2026-12-21T00:00:00.000Z",
-        "summary": "See Clio's biggest moments of 2026, from ClioCon launches and the new Clio experience to the Legal Trends Report, acquisitions, and awards.",
-        "category": "articles",
-        "region": "na"
-      },
-      {
         "id": "LawSites:www.lawnext.com/2026/12/law-firm-presidio-legal-launches-ai-assisted-venture-financing-portal-built-with-tech-from-august.html",
         "title": "Law Firm Presidio Legal Launches AI-Assisted Venture Financing Portal Built with Tech from August",
         "url": "https://www.lawnext.com/2026/12/law-firm-presidio-legal-launches-ai-assisted-venture-financing-portal-built-with-tech-from-august.html",
@@ -195,16 +175,6 @@
         "publishedAt": "2026-12-17T08:01:35.000Z",
         "summary": "Anthropic made a major splash when it launched into the legal vertical. In this AL Interview, Robert Mahari, Head of Claude for Legal, and who ...",
         "category": "updates",
-        "region": "na"
-      },
-      {
-        "id": "Clio Blog:www.clio.com/blog/future-of-legal-work-one-connected-workspace",
-        "title": "The Future of Legal Work Is One Connected Workspace",
-        "url": "https://www.clio.com/blog/future-of-legal-work-one-connected-workspace/",
-        "source": "Clio Blog",
-        "publishedAt": "2026-12-17T00:00:00.000Z",
-        "summary": "Clio’s 2026 releases show where legal work is going: one connected platform where the law, the matter, and a team’s judgment come together.",
-        "category": "tools",
         "region": "na"
       },
       {
@@ -348,16 +318,6 @@
         "region": "na"
       },
       {
-        "id": "Clio Blog:www.clio.com/blog/employment-law-fifty-states-one-deadline-where-vincent-fits-in",
-        "title": "Employment Law, Fifty States, One Deadline: Where Vincent Fits In",
-        "url": "https://www.clio.com/blog/employment-law-fifty-states-one-deadline-where-vincent-fits-in/",
-        "source": "Clio Blog",
-        "publishedAt": "2026-12-11T00:00:00.000Z",
-        "summary": "Employment work repeats, but the law underneath it changes. Here's how Vincent helps with both.",
-        "category": "updates",
-        "region": "na"
-      },
-      {
         "id": "LawSites:www.lawnext.com/2026/12/introhive-adds-new-task-specific-relationship-tools-to-its-mcp-server-for-faster-answers-in-claude-and-copilot.html",
         "title": "Introhive Adds New Task-Specific Relationship Tools to Its MCP Server, for Faster Answers in Claude and Copilot",
         "url": "https://www.lawnext.com/2026/12/introhive-adds-new-task-specific-relationship-tools-to-its-mcp-server-for-faster-answers-in-claude-and-copilot.html",
@@ -365,36 +325,6 @@
         "publishedAt": "2026-12-10T14:08:47.000Z",
         "summary": "Introhive, a relationship-intelligence platform for professional services firms, has added new workflow capabilities to its Model Context Protocol (MCP) server designed to more specifically address the questions professi",
         "category": "tools",
-        "region": "na"
-      },
-      {
-        "id": "Clio Blog:www.clio.com/blog/clio-scaling-document-search",
-        "title": "How Clio Scaled Document Search to Billions of Files",
-        "url": "https://www.clio.com/blog/clio-scaling-document-search/",
-        "source": "Clio Blog",
-        "publishedAt": "2026-12-10T00:00:00.000Z",
-        "summary": "Learn how Clio moved document search to Elasticsearch and built flexible tagging and smart file naming for billions of documents.",
-        "category": "updates",
-        "region": "na"
-      },
-      {
-        "id": "Clio Blog:www.clio.com/blog/ai-end-of-billable-hour",
-        "title": "Is AI the End of the Billable Hour? Why Flat Fees Are Gaining Ground",
-        "url": "https://www.clio.com/blog/ai-end-of-billable-hour/",
-        "source": "Clio Blog",
-        "publishedAt": "2026-12-10T00:00:00.000Z",
-        "summary": "AI is breaking the link between time and value in legal billing. See where flat fees fit the ethics rules and the data.",
-        "category": "updates",
-        "region": "na"
-      },
-      {
-        "id": "Clio Blog:www.clio.com/blog/unethical-not-to-use-ai",
-        "title": "Is It Unethical for Lawyers Not to Use AI?",
-        "url": "https://www.clio.com/blog/unethical-not-to-use-ai/",
-        "source": "Clio Blog",
-        "publishedAt": "2026-12-10T00:00:00.000Z",
-        "summary": "Competence, fee rules, and judges all shape whether lawyers can ethically avoid AI. See what the rules require and what the data shows.",
-        "category": "updates",
         "region": "na"
       },
       {
@@ -448,16 +378,6 @@
         "region": "na"
       },
       {
-        "id": "Clio Blog:www.clio.com/blog/the-release-report-november-2026",
-        "title": "The Release Report: November 2026",
-        "url": "https://www.clio.com/blog/the-release-report-november-2026/",
-        "source": "Clio Blog",
-        "publishedAt": "2026-12-03T00:00:00.000Z",
-        "summary": "November brings updates to both Vincent and Clio Operate that make the work easier to pull together, review, and account for.",
-        "category": "tools",
-        "region": "na"
-      },
-      {
         "id": "LawSites:www.lawnext.com/2026/12/spellbook-unveils-new-brand-identity-positions-itself-as-infrastructure-for-contracts.html",
         "title": "Spellbook Unveils New Brand Identity, Positions Itself as &#8216;Infrastructure for Contracts&#8217;",
         "url": "https://www.lawnext.com/2026/12/spellbook-unveils-new-brand-identity-positions-itself-as-infrastructure-for-contracts.html",
@@ -504,16 +424,6 @@
         "source": "LawSites",
         "publishedAt": "2026-11-24T14:36:11.000Z",
         "summary": "Applications are now open for a spot in the 11th annual Startup Alley at ABA TECHSHOW, a competition that has helped catapult the success of a long list of legal technology startups and that is the featured opening event",
-        "category": "updates",
-        "region": "na"
-      },
-      {
-        "id": "Clio Blog:www.clio.com/blog/ai-value-based-pricing-small-law-firm",
-        "title": "Value-Based Legal Pricing: How One Small Firm Earns More Without Billing More Hours",
-        "url": "https://www.clio.com/blog/ai-value-based-pricing-small-law-firm/",
-        "source": "Clio Blog",
-        "publishedAt": "2026-11-24T00:00:00.000Z",
-        "summary": "See how Marlowe Law paired Clio Work and AltFee to turn AI efficiency into more profitable pricing and higher revenue.",
         "category": "updates",
         "region": "na"
       },
@@ -1206,6 +1116,96 @@
         "summary": "Last week, our Legaltech Week crew presented a live panel at ILTACON discussing our takeaways from the week and the top stories and trends we observed. I recorded it on my iPhone and that recording is now posted, and it&",
         "category": "updates",
         "region": "na"
+      },
+      {
+        "id": "LawSites:www.lawnext.com/2026/09/iltacon-news-round-up-part-3-documents-data-and-ai-imanage-netdocuments-entegrata-wolters-kluwer-thomson-reuters-clio-avvoka.html",
+        "title": "ILTACON News Round-Up Part 3, Documents, Data and AI: iManage, NetDocuments, Entegrata, Wolters Kluwer, Thomson Reuters, Clio, Avvoka",
+        "url": "https://www.lawnext.com/2026/09/iltacon-news-round-up-part-3-documents-data-and-ai-imanage-netdocuments-entegrata-wolters-kluwer-thomson-reuters-clio-avvoka.html",
+        "source": "LawSites",
+        "publishedAt": "2026-09-04T13:04:14.000Z",
+        "summary": "Last week&#8217;s ILTACON, the annual conference of the International Legal Technology Association, brought what may have been the busiest news cycle I can remember for this conference, with a torrent of product announce",
+        "category": "tools",
+        "region": "na"
+      },
+      {
+        "id": "LawSites:www.lawnext.com/2026/09/iltacon-news-round-up-part-2-litigation-lawtoolbox-opus-2-clarra-eve.html",
+        "title": "ILTACON News Round-Up Part 2, Litigation: LawToolBox, Opus 2, Clarra, Eve",
+        "url": "https://www.lawnext.com/2026/09/iltacon-news-round-up-part-2-litigation-lawtoolbox-opus-2-clarra-eve.html",
+        "source": "LawSites",
+        "publishedAt": "2026-09-03T18:44:49.000Z",
+        "summary": "Last week&#8217;s ILTACON, the annual conference of the International Legal Technology Association, brought what may have been the busiest news cycle I can remember for this conference, with a torrent of product announce",
+        "category": "tools",
+        "region": "na"
+      },
+      {
+        "id": "LawSites:www.lawnext.com/2026/09/iltacon-news-round-up-part-1-e-discovery-disco-everlaw-nuix-relativity-reveal.html",
+        "title": "ILTACON News Round-Up Part 1, E-Discovery: DISCO, Everlaw, Nuix, Relativity, Reveal",
+        "url": "https://www.lawnext.com/2026/09/iltacon-news-round-up-part-1-e-discovery-disco-everlaw-nuix-relativity-reveal.html",
+        "source": "LawSites",
+        "publishedAt": "2026-09-03T12:45:14.000Z",
+        "summary": "Last week&#8217;s ILTACON, the annual conference of the International Legal Technology Association, brought what may have been the busiest news cycle I can remember for this conference, with a torrent of product announce",
+        "category": "tools",
+        "region": "na"
+      },
+      {
+        "id": "LawSites:www.lawnext.com/2026/09/filevine-takes-on-shepards-and-keycite-with-its-own-ai-case-law-citator-and-hallucination-checker.html",
+        "title": "Filevine Takes On Shepard’s and KeyCite With Its Own AI Case Law Citator and Hallucination Checker",
+        "url": "https://www.lawnext.com/2026/09/filevine-takes-on-shepards-and-keycite-with-its-own-ai-case-law-citator-and-hallucination-checker.html",
+        "source": "LawSites",
+        "publishedAt": "2026-09-02T14:24:33.000Z",
+        "summary": "The legal technology company Filevine has launched an AI-native citator and a companion brief-checking tool inside LOIS, its Legal Operating Intelligence System AI platform, that its CEO says perform as well as or better",
+        "category": "tools",
+        "region": "na"
+      },
+      {
+        "id": "LawSites:www.lawnext.com/2026/08/series-a-round-for-newcode-an-ai-harness-for-legal-brings-its-funding-to-20m-and-fuels-u-s-expansion.html",
+        "title": "Series A Round for Newcode, An AI Harness for Legal, Brings Its Funding To $20M and Fuels U.S. Expansion",
+        "url": "https://www.lawnext.com/2026/08/series-a-round-for-newcode-an-ai-harness-for-legal-brings-its-funding-to-20m-and-fuels-u-s-expansion.html",
+        "source": "LawSites",
+        "publishedAt": "2026-08-31T17:17:47.000Z",
+        "summary": "Newcode, an Oslo-based legal AI company that sells law firms a configurable AI harness rather than a finished assistant, has raised a Series A led by OnDean Forward, the investment firm founded by Relativity founder Andr",
+        "category": "tools",
+        "region": "na"
+      },
+      {
+        "id": "LawSites:www.lawnext.com/2026/08/have-we-reached-peak-legal-tech-sure-felt-that-way-at-iltacon-this-week.html",
+        "title": "Have We Reached ‘Peak Legal Tech?’ Sure Felt That Way At ILTACON this Week",
+        "url": "https://www.lawnext.com/2026/08/have-we-reached-peak-legal-tech-sure-felt-that-way-at-iltacon-this-week.html",
+        "source": "LawSites",
+        "publishedAt": "2026-08-28T16:54:10.000Z",
+        "summary": "“We’ve reached peak legal tech.” That was the takeaway of a veteran legal tech CEO while attending this week’s ILTACON, the annual conference of the International Legal Technology Association. The conference was in Nashv",
+        "category": "updates",
+        "region": "na"
+      },
+      {
+        "id": "LawSites:www.lawnext.com/2026/08/harvey-and-pacerpro-announce-partnership-to-connect-docket-data-with-ai-litigation-workflows.html",
+        "title": "Harvey and PacerPro Announce Partnership To Connect Docket Data with AI Litigation Workflows",
+        "url": "https://www.lawnext.com/2026/08/harvey-and-pacerpro-announce-partnership-to-connect-docket-data-with-ai-litigation-workflows.html",
+        "source": "LawSites",
+        "publishedAt": "2026-08-24T16:11:46.000Z",
+        "summary": "The legal AI company Harvey and the court data company PacerPro have announced an integration partnership that gives litigation teams working in Harvey access to their firm&#8217;s complete litigation record, including t",
+        "category": "updates",
+        "region": "na"
+      },
+      {
+        "id": "OpenAI News:openai.com/index/gpt-5-6-preferred-model-microsoft-365-copilot",
+        "title": "GPT-5.6 is now the preferred model in Microsoft 365 Copilot",
+        "url": "https://openai.com/index/gpt-5-6-preferred-model-microsoft-365-copilot",
+        "source": "OpenAI News",
+        "publishedAt": "2026-07-09T13:00:00.000Z",
+        "summary": "Learn how GPT-5.6 powers Microsoft 365 Copilot with stronger AI capabilities across Word, Excel, PowerPoint, Chat, and Cowork for faster, higher-quality work.",
+        "category": "tools",
+        "region": "na"
+      },
+      {
+        "id": "OpenAI News:openai.com/index/gpt-5-cursor",
+        "title": "How Cursor uses GPT-5",
+        "url": "https://openai.com/index/gpt-5-cursor",
+        "source": "OpenAI News",
+        "publishedAt": "2025-08-07T00:00:00.000Z",
+        "summary": "Learn how Cursor uses GPT-5.",
+        "category": "updates",
+        "region": "na"
       }
     ],
     "cn": [
@@ -1261,16 +1261,6 @@
       }
     ],
     "cn_en": [
-      {
-        "id": "SCMP China Business:www.scmp.com/tech/tech-war/article/3379765/china-eyes-ai-breakthrough-chip-design-us-models-remain-crucial-progress",
-        "title": "China eyes AI breakthrough in chip design, but US models remain crucial to progress",
-        "url": "https://www.scmp.com/tech/tech-war/article/3379765/china-eyes-ai-breakthrough-chip-design-us-models-remain-crucial-progress",
-        "source": "SCMP China Business",
-        "publishedAt": "2026-12-30T09:00:09.000Z",
-        "summary": "Chinese researchers are increasingly turning to artificial intelligence agents to write chip-design software in a push to work around tightening US tech curbs, even as new studies reveal that domestic AI models still dep",
-        "category": "updates",
-        "region": "cn_en"
-      },
       {
         "id": "SCMP China Business:www.scmp.com/business/banking-finance/article/3379776/ai-vs-ai-hong-kong-plans-cyber-defence-trials-financial-security-threats-grow",
         "title": "‘AI vs AI’: Hong Kong plans cyber defence trials as financial security threats grow",
