@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T22:57:26.770Z",
+  "generatedAt": "2026-12-30T04:19:27.533Z",
   "highlights": {
     "na": [],
     "cn": [],
@@ -1209,6 +1209,56 @@
       }
     ],
     "cn": [
+      {
+        "id": "InfoQ China:www.infoq.cn/article/yrjlvqzs8esh5rdwia7b",
+        "title": "TanStack Start 1.0 稳定版发布，主打显式 API 及 5.5 倍的 SSR 吞吐量提升",
+        "url": "https://www.infoq.cn/article/YrjlVQZS8Esh5rDwIa7b?utm_source=rss&utm_medium=article",
+        "source": "InfoQ China",
+        "publishedAt": "2026-12-30T12:00:00.000Z",
+        "summary": "点击查看原文>",
+        "category": "updates",
+        "region": "cn"
+      },
+      {
+        "id": "InfoQ China:www.infoq.cn/article/6i20fatniyxglvf8xflm",
+        "title": "还不卸载 Claude？为抓账号倒卖，Anthropic偷塞“间谍软件”：OpenAI也动过这念头",
+        "url": "https://www.infoq.cn/article/6I20FatNIYxGLVf8XfLM?utm_source=rss&utm_medium=article",
+        "source": "InfoQ China",
+        "publishedAt": "2026-12-30T11:04:22.000Z",
+        "summary": "点击查看原文>",
+        "category": "updates",
+        "region": "cn"
+      },
+      {
+        "id": "InfoQ China:www.infoq.cn/article/jj44jytqbyumhkpvbpk9",
+        "title": "昔日废弃数据，明日AI资产：2027年，企业如何重新规划数据与人才？",
+        "url": "https://www.infoq.cn/article/jJ44jytQByUMHKpVbPk9?utm_source=rss&utm_medium=article",
+        "source": "InfoQ China",
+        "publishedAt": "2026-12-30T11:00:59.000Z",
+        "summary": "点击查看原文>",
+        "category": "updates",
+        "region": "cn"
+      },
+      {
+        "id": "InfoQ China:www.infoq.cn/article/j2qarufr74paocoown8q",
+        "title": "Cloudflare 针对 Workers 和 Durable Object 推出了支出限额",
+        "url": "https://www.infoq.cn/article/j2qARufR74pAocOowN8q?utm_source=rss&utm_medium=article",
+        "source": "InfoQ China",
+        "publishedAt": "2026-12-30T11:00:00.000Z",
+        "summary": "点击查看原文>",
+        "category": "updates",
+        "region": "cn"
+      },
+      {
+        "id": "InfoQ China:www.infoq.cn/article/euwaqifapblcbnb44exf",
+        "title": "Devframe：一个适用于可插拔开发工具的、框架无关的基础架构",
+        "url": "https://www.infoq.cn/article/eUWaqIfApBLcBNB44exF?utm_source=rss&utm_medium=article",
+        "source": "InfoQ China",
+        "publishedAt": "2026-12-30T10:00:00.000Z",
+        "summary": "点击查看原文>",
+        "category": "updates",
+        "region": "cn"
+      },
       {
         "id": "InfoQ China:www.infoq.cn/article/b6xvwu0y7lv1wltaaz7d",
         "title": "谷歌 ML Kit Decisions API：为 Android 带来基于文本与图像的快速决策能力",
