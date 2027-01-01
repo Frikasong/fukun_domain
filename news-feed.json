@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T22:58:59.863Z",
+  "generatedAt": "2027-01-01T04:46:32.954Z",
   "highlights": {
     "na": [],
     "cn": [],
@@ -1210,6 +1210,26 @@
     ],
     "cn": [
       {
+        "id": "InfoQ China:www.infoq.cn/article/kekqctkw7yy80g924vkl",
+        "title": "深入解析 Honeycomb 从 Lambda 函数向托管实例的转型",
+        "url": "https://www.infoq.cn/article/kEKqctkW7Yy80g924VkL?utm_source=rss&utm_medium=article",
+        "source": "InfoQ China",
+        "publishedAt": "2027-01-01T12:00:00.000Z",
+        "summary": "点击查看原文>",
+        "category": "updates",
+        "region": "cn"
+      },
+      {
+        "id": "InfoQ China:www.infoq.cn/article/xujczzgryhpmiczobc2d",
+        "title": "Strands Evals 的治理框架优化在提高智能体成功率的同时减少了 token 使用量",
+        "url": "https://www.infoq.cn/article/XUJczZGryHpMICzoBc2d?utm_source=rss&utm_medium=article",
+        "source": "InfoQ China",
+        "publishedAt": "2027-01-01T11:00:00.000Z",
+        "summary": "点击查看原文>",
+        "category": "updates",
+        "region": "cn"
+      },
+      {
         "id": "InfoQ China:www.infoq.cn/article/1ccth8w6fjaap2pvqeqh",
         "title": "Claude Code 创始人想用 AI 解决祖传代码维护难题，但现实给了一记重锤",
         "url": "https://www.infoq.cn/article/1CCtH8w6FjaAp2PvQeQH?utm_source=rss&utm_medium=article",
@@ -1255,16 +1275,6 @@
         "url": "https://www.infoq.cn/article/Sa38hhtJwuwAYudziL4m?utm_source=rss&utm_medium=article",
         "source": "InfoQ China",
         "publishedAt": "2026-12-31T11:00:00.000Z",
-        "summary": "点击查看原文>",
-        "category": "updates",
-        "region": "cn"
-      },
-      {
-        "id": "InfoQ China:www.infoq.cn/article/ray62ygcuvppq8pa9auc",
-        "title": "国芯训国模！摩尔线程发布旗舰 GPU S6000：DeepSeek 跑出 480 Token/s，万亿科学模型已开训",
-        "url": "https://www.infoq.cn/article/RaY62YGCUvPPq8Pa9aUC?utm_source=rss&utm_medium=article",
-        "source": "InfoQ China",
-        "publishedAt": "2026-12-30T20:30:14.000Z",
         "summary": "点击查看原文>",
         "category": "updates",
         "region": "cn"
