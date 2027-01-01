@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T04:46:32.954Z",
+  "generatedAt": "2027-01-01T14:14:34.054Z",
   "highlights": {
     "na": [],
     "cn": [],
@@ -1209,26 +1209,6 @@
       }
     ],
     "cn": [
-      {
-        "id": "InfoQ China:www.infoq.cn/article/kekqctkw7yy80g924vkl",
-        "title": "深入解析 Honeycomb 从 Lambda 函数向托管实例的转型",
-        "url": "https://www.infoq.cn/article/kEKqctkW7Yy80g924VkL?utm_source=rss&utm_medium=article",
-        "source": "InfoQ China",
-        "publishedAt": "2027-01-01T12:00:00.000Z",
-        "summary": "点击查看原文>",
-        "category": "updates",
-        "region": "cn"
-      },
-      {
-        "id": "InfoQ China:www.infoq.cn/article/xujczzgryhpmiczobc2d",
-        "title": "Strands Evals 的治理框架优化在提高智能体成功率的同时减少了 token 使用量",
-        "url": "https://www.infoq.cn/article/XUJczZGryHpMICzoBc2d?utm_source=rss&utm_medium=article",
-        "source": "InfoQ China",
-        "publishedAt": "2027-01-01T11:00:00.000Z",
-        "summary": "点击查看原文>",
-        "category": "updates",
-        "region": "cn"
-      },
       {
         "id": "InfoQ China:www.infoq.cn/article/1ccth8w6fjaap2pvqeqh",
         "title": "Claude Code 创始人想用 AI 解决祖传代码维护难题，但现实给了一记重锤",
