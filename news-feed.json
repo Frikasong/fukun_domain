@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T23:02:24.931Z",
+  "generatedAt": "2027-01-02T04:13:52.245Z",
   "highlights": {
     "na": [],
     "cn": [],
@@ -1210,6 +1210,26 @@
     ],
     "cn": [
       {
+        "id": "InfoQ China:www.infoq.cn/article/6lj1dqd6aavzlwpocf6s",
+        "title": "AI 系统测试：新场景下的同源技术",
+        "url": "https://www.infoq.cn/article/6lJ1DQD6AAVZlWpoCf6S?utm_source=rss&utm_medium=article",
+        "source": "InfoQ China",
+        "publishedAt": "2027-01-02T11:00:00.000Z",
+        "summary": "点击查看原文>",
+        "category": "updates",
+        "region": "cn"
+      },
+      {
+        "id": "InfoQ China:www.infoq.cn/article/gmjl3ryjetjzghulm9qf",
+        "title": "Exact：面向 AI 原生的语言与框架，用于构建原生跨平台应用",
+        "url": "https://www.infoq.cn/article/gmJL3rYjeTjzGHulm9qf?utm_source=rss&utm_medium=article",
+        "source": "InfoQ China",
+        "publishedAt": "2027-01-02T10:00:00.000Z",
+        "summary": "点击查看原文>",
+        "category": "updates",
+        "region": "cn"
+      },
+      {
         "id": "InfoQ China:www.infoq.cn/article/1ccth8w6fjaap2pvqeqh",
         "title": "Claude Code 创始人想用 AI 解决祖传代码维护难题，但现实给了一记重锤",
         "url": "https://www.infoq.cn/article/1CCtH8w6FjaAp2PvQeQH?utm_source=rss&utm_medium=article",
@@ -1245,16 +1265,6 @@
         "url": "https://www.infoq.cn/article/pXItMvWoKB6dZ8u3jQeR?utm_source=rss&utm_medium=article",
         "source": "InfoQ China",
         "publishedAt": "2026-12-31T18:16:37.000Z",
-        "summary": "点击查看原文>",
-        "category": "updates",
-        "region": "cn"
-      },
-      {
-        "id": "InfoQ China:www.infoq.cn/article/sa38hhtjwuwayudzil4m",
-        "title": "Storybook 11 正式发布：新增智能体能力、CSF 4 Factory API 与无界面 CLI",
-        "url": "https://www.infoq.cn/article/Sa38hhtJwuwAYudziL4m?utm_source=rss&utm_medium=article",
-        "source": "InfoQ China",
-        "publishedAt": "2026-12-31T11:00:00.000Z",
         "summary": "点击查看原文>",
         "category": "updates",
         "region": "cn"
