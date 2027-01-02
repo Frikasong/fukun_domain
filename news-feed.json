@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T04:13:52.245Z",
+  "generatedAt": "2027-01-02T12:50:33.341Z",
   "highlights": {
     "na": [],
     "cn": [],
@@ -1209,26 +1209,6 @@
       }
     ],
     "cn": [
-      {
-        "id": "InfoQ China:www.infoq.cn/article/6lj1dqd6aavzlwpocf6s",
-        "title": "AI 系统测试：新场景下的同源技术",
-        "url": "https://www.infoq.cn/article/6lJ1DQD6AAVZlWpoCf6S?utm_source=rss&utm_medium=article",
-        "source": "InfoQ China",
-        "publishedAt": "2027-01-02T11:00:00.000Z",
-        "summary": "点击查看原文>",
-        "category": "updates",
-        "region": "cn"
-      },
-      {
-        "id": "InfoQ China:www.infoq.cn/article/gmjl3ryjetjzghulm9qf",
-        "title": "Exact：面向 AI 原生的语言与框架，用于构建原生跨平台应用",
-        "url": "https://www.infoq.cn/article/gmJL3rYjeTjzGHulm9qf?utm_source=rss&utm_medium=article",
-        "source": "InfoQ China",
-        "publishedAt": "2027-01-02T10:00:00.000Z",
-        "summary": "点击查看原文>",
-        "category": "updates",
-        "region": "cn"
-      },
       {
         "id": "InfoQ China:www.infoq.cn/article/1ccth8w6fjaap2pvqeqh",
         "title": "Claude Code 创始人想用 AI 解决祖传代码维护难题，但现实给了一记重锤",
